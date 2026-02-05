@@ -1,0 +1,274 @@
+{
+  "id": 10695,
+  "name": "Sampi",
+  "logo": "https://img-cdn.hltv.org/teamlogo/f8LhN1SIFHyICHa1OjVmvx.png?ixlib=java-2.1.0&w=50&s=33b2d597b4f6d29ca40731e77ff0bb71",
+  "twitter": "https://www.twitter.com/i/user/1037649560208859136",
+  "instagram": "https://www.instagram.com/teamsampi",
+  "country": {
+    "name": "Slovakia",
+    "code": "SK"
+  },
+  "rank": 75,
+  "players": [
+    {
+      "name": "sAvana1",
+      "id": 21299,
+      "timeOnTeam": "2 years3 months",
+      "mapsPlayed": 550,
+      "type": "Starter"
+    },
+    {
+      "name": "The eLiVe",
+      "id": 14388,
+      "timeOnTeam": "1 year7 months",
+      "mapsPlayed": 521,
+      "type": "Starter"
+    },
+    {
+      "name": "fino",
+      "id": 20839,
+      "timeOnTeam": "1 year1 month",
+      "mapsPlayed": 407,
+      "type": "Starter"
+    },
+    {
+      "name": "ZEDKO",
+      "id": 8488,
+      "timeOnTeam": "8 months",
+      "mapsPlayed": 247,
+      "type": "Starter"
+    },
+    {
+      "name": "manguss",
+      "id": 16432,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 234,
+      "type": "Starter"
+    },
+    {
+      "id": 21471,
+      "name": "Bfull",
+      "timeOnTeam": "2 years3 months",
+      "mapsPlayed": 550,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    46,
+    42,
+    44,
+    41,
+    42,
+    43,
+    46,
+    56,
+    58,
+    59,
+    63,
+    75,
+    80,
+    96,
+    86,
+    81,
+    81,
+    62,
+    67,
+    58,
+    68,
+    72,
+    73,
+    71,
+    71,
+    70,
+    86,
+    90,
+    81,
+    89,
+    82,
+    92,
+    104,
+    111,
+    81,
+    63,
+    63,
+    71,
+    64,
+    64,
+    51,
+    50,
+    54,
+    57,
+    66,
+    61,
+    65,
+    67,
+    73,
+    72,
+    72,
+    72,
+    68,
+    65,
+    67,
+    73,
+    66,
+    75
+  ],
+  "news": [
+    {
+      "name": "GuardiaN returns as coach of new BC.Game team",
+      "link": "/news/39306/guardian-returns-as-coach-of-new-bcgame-team"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "EPL S19 playoffs fantasy padding explained",
+      "link": "/news/38926/epl-s19-playoffs-fantasy-padding-explained"
+    },
+    {
+      "name": "CCT Europe Series 2 group teams revealed",
+      "link": "/news/38856/cct-europe-series-2-group-teams-revealed"
+    },
+    {
+      "name": "BLEED qualify for Thunderpick World Championship",
+      "link": "/news/38827/bleed-qualify-for-thunderpick-world-championship"
+    },
+    {
+      "name": "Participants withdraw from CSGOEmpire Cup after Major disruption",
+      "link": "/news/38657/participants-withdraw-from-csgoempire-cup-after-major-disruption"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "CSGOEmpire announces $50,000 online tournament",
+      "link": "/news/38624/csgoempire-announces-50000-online-tournament"
+    },
+    {
+      "name": "Metizport qualify for BLAST Premier Spring Showdown",
+      "link": "/news/38189/metizport-qualify-for-blast-premier-spring-showdown"
+    },
+    {
+      "name": "Rebels stun Cloud9 in IEM Katowice Play-In",
+      "link": "/news/38083/rebels-stun-cloud9-in-iem-katowice-play-in"
+    },
+    {
+      "name": "PERA qualify for ESL Pro League Season 19 over Guild Eagles",
+      "link": "/news/38053/pera-qualify-for-esl-pro-league-season-19-over-guild-eagles"
+    },
+    {
+      "name": "Compass Spring Contenders teams set",
+      "link": "/news/38051/compass-spring-contenders-teams-set"
+    },
+    {
+      "name": "SZPERO joins Rebels as head coach",
+      "link": "/news/38018/szpero-joins-rebels-as-head-coach"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "NEOFRAG returns to SINNERS",
+      "link": "/news/37784/neofrag-returns-to-sinners"
+    },
+    {
+      "name": "SINNERS part ways with KWERTZZ",
+      "link": "/news/37764/sinners-part-ways-with-kwertzz"
+    },
+    {
+      "name": "fnatic add trio including bodyy",
+      "link": "/news/37611/fnatic-add-trio-including-bodyy"
+    },
+    {
+      "name": "fnatic announce dexter benching",
+      "link": "/news/37591/fnatic-announce-dexter-benching"
+    },
+    {
+      "name": "500 revamp roster",
+      "link": "/news/37449/500-revamp-roster"
+    },
+    {
+      "name": "1WIN clinch CCT East Europe Series 3 title",
+      "link": "/news/37356/1win-clinch-cct-east-europe-series-3-title"
+    },
+    {
+      "name": "YaLLa to run $450,000 tournament series with finals in UAE",
+      "link": "/news/37237/yalla-to-run-450000-tournament-series-with-finals-in-uae"
+    },
+    {
+      "name": "Wings Up reveal European signings with \"worst announcement ever\"",
+      "link": "/news/37195/wings-up-reveal-european-signings-with-worst-announcement-ever"
+    },
+    {
+      "name": "FURIA among invites for Pinnacle Cup VI",
+      "link": "/news/37107/furia-among-invites-for-pinnacle-cup-vi"
+    },
+    {
+      "name": "NEOFRAG replaces Dytor on ECLOT",
+      "link": "/news/37035/neofrag-replaces-dytor-on-eclot"
+    },
+    {
+      "name": "00NATION claim Pinnacle Cup V title over FURIA",
+      "link": "/news/36937/00nation-claim-pinnacle-cup-v-title-over-furia"
+    },
+    {
+      "name": "Space complete underdog run to win CCT East Europe Series 1",
+      "link": "/news/36911/space-complete-underdog-run-to-win-cct-east-europe-series-1"
+    },
+    {
+      "name": "Astralis, FURIA headline Pinnacle Cup V playoffs as bracket is set",
+      "link": "/news/36904/astralis-furia-headline-pinnacle-cup-v-playoffs-as-bracket-is-set"
+    },
+    {
+      "name": "00NATION confirms signing of roster featuring syrsoN, JDC",
+      "link": "/news/36880/00nation-confirms-signing-of-roster-featuring-syrson-jdc"
+    },
+    {
+      "name": "Pompa sign Let us cook",
+      "link": "/news/36873/pompa-sign-let-us-cook"
+    },
+    {
+      "name": "MOUZ defeat BIG to win $20,000 prize in Thunderpick qualifier",
+      "link": "/news/36865/mouz-defeat-big-to-win-20000-prize-in-thunderpick-qualifier"
+    },
+    {
+      "name": "BIG, MOUZ qualify for Thunderpick World Championship",
+      "link": "/news/36861/big-mouz-qualify-for-thunderpick-world-championship"
+    },
+    {
+      "name": "GuardiaN parts ways with Sampi",
+      "link": "/news/35295/guardian-parts-ways-with-sampi"
+    },
+    {
+      "name": "OG and Heroic among pro duos who fall as amateurs win Red Bull Flick 2vs2",
+      "link": "/news/35121/og-and-heroic-among-pro-duos-who-fall-as-amateurs-win-red-bull-flick-2vs2"
+    },
+    {
+      "name": "Apeks and Copenhagen Flames out of IEM Road to Rio Open Qualifier 3",
+      "link": "/news/34462/apeks-and-copenhagen-flames-out-of-iem-road-to-rio-open-qualifier-3"
+    },
+    {
+      "name": "Day one of the European Rio open qualifier ends as final matches are rescheduled",
+      "link": "/news/34398/day-one-of-the-european-rio-open-qualifier-ends-as-final-matches-are-rescheduled"
+    },
+    {
+      "name": "GuardiaN headlines new Sampi lineup",
+      "link": "/news/33710/guardian-headlines-new-sampi-lineup"
+    },
+    {
+      "name": "Tipsport Bratislava Cup LAN set to start with ~$45,000 in prizes",
+      "link": "/news/33502/tipsport-bratislava-cup-lan-set-to-start-with-45000-in-prizes"
+    },
+    {
+      "name": "REPUBLEAGUE TIPOS Season 2 groups drawn",
+      "link": "/news/32377/republeague-tipos-season-2-groups-drawn"
+    },
+    {
+      "name": "REPUBLEAGUE TIPOS Season 2 with Eternal Fire, Entropiq in attendance",
+      "link": "/news/32182/republeague-tipos-season-2-with-eternal-fire-entropiq-in-attendance"
+    }
+  ]
+}

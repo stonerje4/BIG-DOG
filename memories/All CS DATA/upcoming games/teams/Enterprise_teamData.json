@@ -1,0 +1,418 @@
+{
+  "id": 10873,
+  "name": "Enterprise",
+  "logo": "https://img-cdn.hltv.org/teamlogo/PIBYOYg-s3HdTJbC1IhiM-.svg?ixlib=java-2.1.0&s=6f134249ea2c9edfee5eeb51d9a46f06",
+  "twitter": "https://www.twitter.com/enterprise_esp",
+  "instagram": "https://www.instagram.com/enterprise_esports",
+  "country": {
+    "name": "Poland",
+    "code": "PL"
+  },
+  "rank": 63,
+  "players": [
+    {
+      "name": "bajmi",
+      "id": 20958,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 176,
+      "type": "Starter"
+    },
+    {
+      "name": "Demho",
+      "id": 18070,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 176,
+      "type": "Starter"
+    },
+    {
+      "name": "ex1st",
+      "id": 20960,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 176,
+      "type": "Starter"
+    },
+    {
+      "name": "fr3nd",
+      "id": 20018,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 176,
+      "type": "Starter"
+    },
+    {
+      "name": "Sobol",
+      "id": 15940,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 102,
+      "type": "Starter"
+    },
+    {
+      "name": "TOAO",
+      "id": 11278,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 52,
+      "type": "Benched"
+    }
+  ],
+  "rankingDevelopment": [
+    87,
+    92,
+    89,
+    100,
+    101,
+    108,
+    85,
+    84,
+    89,
+    84,
+    77,
+    81,
+    70,
+    69,
+    60,
+    42,
+    43,
+    44,
+    46,
+    35,
+    38,
+    36,
+    56,
+    71,
+    60,
+    64,
+    66,
+    90,
+    90,
+    95,
+    80,
+    77,
+    76,
+    74,
+    70,
+    71,
+    67,
+    66,
+    66,
+    63,
+    63,
+    60,
+    68,
+    75,
+    73,
+    63
+  ],
+  "news": [
+    {
+      "name": "1WIN, Enterprise, AMKAL and Zero Tenacity eliminated as EU RMR CQ day two concludes",
+      "link": "/news/39683/1win-enterprise-amkal-and-zero-tenacity-eliminated-as-eu-rmr-cq-day-two-concludes"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Revenant, TSM among Shuffle Masters invites",
+      "link": "/news/39374/revenant-tsm-among-shuffle-masters-invites"
+    },
+    {
+      "name": "jL's golden card among most picked as EPL Groups C and D fantasy goes live",
+      "link": "/news/38867/jls-golden-card-among-most-picked-as-epl-groups-c-and-d-fantasy-goes-live"
+    },
+    {
+      "name": "CCT Europe Series 2 group teams revealed",
+      "link": "/news/38856/cct-europe-series-2-group-teams-revealed"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "CSGOEmpire announces $50,000 online tournament",
+      "link": "/news/38624/csgoempire-announces-50000-online-tournament"
+    },
+    {
+      "name": "SAW renew player contracts ahead of Copenhagen Major",
+      "link": "/news/38490/saw-renew-player-contracts-ahead-of-copenhagen-major"
+    },
+    {
+      "name": "How Portugal went from Antwerp heartbreak to fielding seven players at a Major",
+      "link": "/news/38481/how-portugal-went-from-antwerp-heartbreak-to-fielding-seven-players-at-a-major"
+    },
+    {
+      "name": "SAW stomp fnatic en route to PGL Major",
+      "link": "/news/38252/saw-stomp-fnatic-en-route-to-pgl-major"
+    },
+    {
+      "name": "Krad: \"Through all the RMR we felt so shaky\"",
+      "link": "/news/38251/krad-through-all-the-rmr-we-felt-so-shaky"
+    },
+    {
+      "name": "Round 5 matchups set at Europe RMR A",
+      "link": "/news/38243/round-5-matchups-set-at-europe-rmr-a"
+    },
+    {
+      "name": "SAW stamp Enterprise out of Europe RMR",
+      "link": "/news/38241/saw-stamp-enterprise-out-of-europe-rmr"
+    },
+    {
+      "name": "9 Pandas oust 3DMAX from Europe RMR",
+      "link": "/news/38240/9-pandas-oust-3dmax-from-europe-rmr"
+    },
+    {
+      "name": "fnatic come back to avoid 1-2 pool; BetBoom sweat to claim victory despite massive lead",
+      "link": "/news/38221/fnatic-come-back-to-avoid-1-2-pool-betboom-sweat-to-claim-victory-despite-massive-lead"
+    },
+    {
+      "name": "FaZe-G2, NAVI-VP headline Europe RMR A day two",
+      "link": "/news/38215/faze-g2-navi-vp-headline-europe-rmr-a-day-two"
+    },
+    {
+      "name": "NAVI set aside Enterprise as day one of EU RMR A concludes",
+      "link": "/news/38214/navi-set-aside-enterprise-as-day-one-of-eu-rmr-a-concludes"
+    },
+    {
+      "name": "Eternal Fire, Enterprise join favorites in 1-0 pool",
+      "link": "/news/38207/eternal-fire-enterprise-join-favorites-in-1-0-pool"
+    },
+    {
+      "name": "Europe RMR A fantasy open; poll on donk’s price for RMR B",
+      "link": "/news/38192/europe-rmr-a-fantasy-open-poll-on-donks-price-for-rmr-b"
+    },
+    {
+      "name": "PGL Major Copenhagen Europe RMR A teams, format, schedule, prizes, talent",
+      "link": "/news/38191/pgl-major-copenhagen-europe-rmr-a-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "PGL CS2 Europe RMR A opening round schedule revealed",
+      "link": "/news/38155/pgl-cs2-europe-rmr-a-opening-round-schedule-revealed"
+    },
+    {
+      "name": "Enterprise sign ex-ThunderFlash",
+      "link": "/news/38137/enterprise-sign-ex-thunderflash"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "ECLOT add kreaz and Blytz",
+      "link": "/news/37829/eclot-add-kreaz-and-blytz"
+    },
+    {
+      "name": "ECLOT recruit forsyy",
+      "link": "/news/37787/eclot-recruit-forsyy"
+    },
+    {
+      "name": "Pompa sign Let us cook",
+      "link": "/news/36873/pompa-sign-let-us-cook"
+    },
+    {
+      "name": "Pinnacle Cup V announced; to feature Apeks, Astralis in playoffs",
+      "link": "/news/36701/pinnacle-cup-v-announced-to-feature-apeks-astralis-in-playoffs"
+    },
+    {
+      "name": "Ambush place roster on transfer list; withdraw from Counter-Strike",
+      "link": "/news/36680/ambush-place-roster-on-transfer-list-withdraw-from-counter-strike"
+    },
+    {
+      "name": "Spirit sign ESL Impact team",
+      "link": "/news/35810/spirit-sign-esl-impact-team"
+    },
+    {
+      "name": "Snax on joining 'Let us cook': \"You learn more when you listen to younger players\"",
+      "link": "/news/35466/snax-on-joining-let-us-cook-you-learn-more-when-you-listen-to-younger-players"
+    },
+    {
+      "name": "Apeks return to action, qualify for CCT Europe Series 4",
+      "link": "/news/35175/apeks-return-to-action-qualify-for-cct-europe-series-4"
+    },
+    {
+      "name": "Beyond Possible set to disband as SPELLAN, Rock1nG announce impending departures",
+      "link": "/news/35169/beyond-possible-set-to-disband-as-spellan-rock1ng-announce-impending-departures"
+    },
+    {
+      "name": "Bulgarian side 500 to participate at Elisa Masters Espoo",
+      "link": "/news/34964/bulgarian-side-500-to-participate-at-elisa-masters-espoo"
+    },
+    {
+      "name": "CCT Central Europe Series 3 group stage teams confirmed",
+      "link": "/news/34819/cct-central-europe-series-3-group-stage-teams-confirmed"
+    },
+    {
+      "name": "OG among CCT Central Europe Series 2 invites",
+      "link": "/news/34653/og-among-cct-central-europe-series-2-invites"
+    },
+    {
+      "name": "Apeks withdraw from ESEA Advanced: \"We need time to reflect and evaluate\"",
+      "link": "/news/34652/apeks-withdraw-from-esea-advanced-we-need-time-to-reflect-and-evaluate"
+    },
+    {
+      "name": "CCT Central Europe Series 2 group stage invites revealed",
+      "link": "/news/34590/cct-central-europe-series-2-group-stage-invites-revealed"
+    },
+    {
+      "name": "Zero joins SINNERS from GamerLegion",
+      "link": "/news/34258/zero-joins-sinners-from-gamerlegion"
+    },
+    {
+      "name": "ENCE unveil Finnish academy roster",
+      "link": "/news/34239/ence-unveil-finnish-academy-roster"
+    },
+    {
+      "name": "GuardiaN headlines new Sampi lineup",
+      "link": "/news/33710/guardian-headlines-new-sampi-lineup"
+    },
+    {
+      "name": "Apeks claim LAN trophy at Tipsport Bratislava Cup",
+      "link": "/news/33528/apeks-claim-lan-trophy-at-tipsport-bratislava-cup"
+    },
+    {
+      "name": "Tipsport Bratislava Cup LAN set to start with ~$45,000 in prizes",
+      "link": "/news/33502/tipsport-bratislava-cup-lan-set-to-start-with-45000-in-prizes"
+    },
+    {
+      "name": "Eternal Fire, BLUEJAYS qualify for TWR Eastern European Masters Spring",
+      "link": "/news/33422/eternal-fire-bluejays-qualify-for-twr-eastern-european-masters-spring"
+    },
+    {
+      "name": "Europe RMR Open Qualifier 2 day one ends, 16 teams left alive",
+      "link": "/news/33360/europe-rmr-open-qualifier-2-day-one-ends-16-teams-left-alive"
+    },
+    {
+      "name": "Europe RMR Open Qualifier 1 day one ends, round of 16 bracket set",
+      "link": "/news/33325/europe-rmr-open-qualifier-1-day-one-ends-round-of-16-bracket-set"
+    },
+    {
+      "name": "Teams announced for Pinnacle Winter Series 2",
+      "link": "/news/33212/teams-announced-for-pinnacle-winter-series-2"
+    },
+    {
+      "name": "Spirit, ECSTATIC headline Malta Vibes Knockout Series 6 team list",
+      "link": "/news/33207/spirit-ecstatic-headline-malta-vibes-knockout-series-6-team-list"
+    },
+    {
+      "name": "REPUBLEAGUE Season 3 announced",
+      "link": "/news/33193/republeague-season-3-announced"
+    },
+    {
+      "name": "Top 20 players of 2021: sh1ro (4)",
+      "link": "/news/33137/top-20-players-of-2021-sh1ro-4"
+    },
+    {
+      "name": "Pinnacle announces Winter Series I featuring Eternal Fire, Apeks, Sprout",
+      "link": "/news/33113/pinnacle-announces-winter-series-i-featuring-eternal-fire-apeks-sprout"
+    },
+    {
+      "name": "Thunderpick Bitcoin Series set to start",
+      "link": "/news/33110/thunderpick-bitcoin-series-set-to-start"
+    },
+    {
+      "name": "fnatic, Copenhagen Flames among teams in Malta Vibes Knockout Series 5",
+      "link": "/news/33095/fnatic-copenhagen-flames-among-teams-in-malta-vibes-knockout-series-5"
+    },
+    {
+      "name": "SINNERS acquire forsyy, oskar out",
+      "link": "/news/33094/sinners-acquire-forsyy-oskar-out"
+    },
+    {
+      "name": "Elisa Invitational Winter Main Swiss Stage teams revealed",
+      "link": "/news/33090/elisa-invitational-winter-main-swiss-stage-teams-revealed"
+    },
+    {
+      "name": "Movistar Riders qualify for ESL Pro League, GODSENT to lower bracket",
+      "link": "/news/32872/movistar-riders-qualify-for-esl-pro-league-godsent-to-lower-bracket"
+    },
+    {
+      "name": "Malta Vibes Knockout Series 4 team list revealed",
+      "link": "/news/32856/malta-vibes-knockout-series-4-team-list-revealed"
+    },
+    {
+      "name": "Photos: A week of CS:GO in Budapest",
+      "link": "/news/32839/photos-a-week-of-csgo-in-budapest"
+    },
+    {
+      "name": "sh1ro earns career-third MVP at V4 Future Sports Festival",
+      "link": "/news/32835/sh1ro-earns-career-third-mvp-at-v4-future-sports-festival"
+    },
+    {
+      "name": "Gambit come back to crush Enterprise and book ticket to V4 semi-finals",
+      "link": "/news/32824/gambit-come-back-to-crush-enterprise-and-book-ticket-to-v4-semi-finals"
+    },
+    {
+      "name": "forsyy on Gambit: \"I think for every team like us, they are an idol\"",
+      "link": "/news/32821/forsyy-on-gambit-i-think-for-every-team-like-us-they-are-an-idol"
+    },
+    {
+      "name": "V4 Future Sports Festival heads to playoffs; BIG, Entropiq through to semi-finals",
+      "link": "/news/32820/v4-future-sports-festival-heads-to-playoffs-big-entropiq-through-to-semi-finals"
+    },
+    {
+      "name": "Gambit eliminate eSuba from V4 after phenomenal Mirage comeback",
+      "link": "/news/32815/gambit-eliminate-esuba-from-v4-after-phenomenal-mirage-comeback"
+    },
+    {
+      "name": "eSuba, Enterprise to main event after day two of V4 Future Sports Festival Play-In",
+      "link": "/news/32808/esuba-enterprise-to-main-event-after-day-two-of-v4-future-sports-festival-play-in"
+    },
+    {
+      "name": "Upsets galore on day one of V4 Future Sports Festival",
+      "link": "/news/32804/upsets-galore-on-day-one-of-v4-future-sports-festival"
+    },
+    {
+      "name": "HLTV.org live from Budapest",
+      "link": "/news/32796/hltvorg-live-from-budapest"
+    },
+    {
+      "name": "Gambit and Movistar Riders invited to V4 Future Sports Festival 2021",
+      "link": "/news/32607/gambit-and-movistar-riders-invited-to-v4-future-sports-festival-2021"
+    },
+    {
+      "name": "AGO qualify for ESL Pro League after strong ESEA Premier season",
+      "link": "/news/32576/ago-qualify-for-esl-pro-league-after-strong-esea-premier-season"
+    },
+    {
+      "name": "BIG confirmed for V4 Future Sports Festival LAN in Hungary",
+      "link": "/news/32524/big-confirmed-for-v4-future-sports-festival-lan-in-hungary"
+    },
+    {
+      "name": "Team list revealed for Malta Vibes Knockout Series 3",
+      "link": "/news/32513/team-list-revealed-for-malta-vibes-knockout-series-3"
+    },
+    {
+      "name": "ESEA Premier Season 38 Europe group stage comes to an end, playoff bracket set",
+      "link": "/news/32448/esea-premier-season-38-europe-group-stage-comes-to-an-end-playoff-bracket-set"
+    },
+    {
+      "name": "Rejin makes return as Entropiq Prague analyst",
+      "link": "/news/32409/rejin-makes-return-as-entropiq-prague-analyst"
+    },
+    {
+      "name": "REPUBLEAGUE TIPOS Season 2 groups drawn",
+      "link": "/news/32377/republeague-tipos-season-2-groups-drawn"
+    },
+    {
+      "name": "Malta Vibes Knockout Series 2 teams announced",
+      "link": "/news/32334/malta-vibes-knockout-series-2-teams-announced"
+    },
+    {
+      "name": "REPUBLEAGUE TIPOS Season 2 with Eternal Fire, Entropiq in attendance",
+      "link": "/news/32182/republeague-tipos-season-2-with-eternal-fire-entropiq-in-attendance"
+    },
+    {
+      "name": "DBL PONEY, SAW, SKADE, Sprout through to ESEA Premier Season 38 Europe",
+      "link": "/news/32061/dbl-poney-saw-skade-sprout-through-to-esea-premier-season-38-europe"
+    }
+  ]
+}

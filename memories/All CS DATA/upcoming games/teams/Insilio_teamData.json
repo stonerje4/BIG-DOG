@@ -1,0 +1,190 @@
+{
+  "id": 12124,
+  "name": "Insilio",
+  "logo": "https://img-cdn.hltv.org/teamlogo/_xqicJ8DEOBw-M74mVqh2-.png?ixlib=java-2.1.0&w=50&s=298cba09fc03af645dc3b8f151b4f849",
+  "twitter": "https://www.twitter.com/i/user/1635728887802937350",
+  "country": {
+    "name": "Russia",
+    "code": "RU"
+  },
+  "rank": 74,
+  "players": [
+    {
+      "name": "Pipw",
+      "id": 21630,
+      "timeOnTeam": "2 years3 months",
+      "mapsPlayed": 254,
+      "type": "Starter"
+    },
+    {
+      "name": "Polt",
+      "id": 16946,
+      "timeOnTeam": "1 year9 months",
+      "mapsPlayed": 254,
+      "type": "Starter"
+    },
+    {
+      "name": "FpSSS",
+      "id": 20201,
+      "timeOnTeam": "1 year",
+      "mapsPlayed": 194,
+      "type": "Starter"
+    },
+    {
+      "name": "faydett",
+      "id": 20197,
+      "timeOnTeam": "9 months",
+      "mapsPlayed": 161,
+      "type": "Starter"
+    },
+    {
+      "name": "sugaR",
+      "id": 18510,
+      "timeOnTeam": "9 months",
+      "mapsPlayed": 161,
+      "type": "Starter"
+    },
+    {
+      "id": 8294,
+      "name": "balblna",
+      "timeOnTeam": "5 months",
+      "mapsPlayed": 130,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    106,
+    91,
+    95,
+    96,
+    94,
+    100,
+    99,
+    100,
+    111,
+    103,
+    115,
+    115,
+    114,
+    122,
+    121,
+    134,
+    135,
+    187,
+    203,
+    207,
+    201,
+    197,
+    196,
+    113,
+    97,
+    75,
+    70,
+    64,
+    64,
+    64,
+    67,
+    66,
+    64,
+    66,
+    65,
+    63,
+    68,
+    72,
+    62,
+    58,
+    66,
+    70,
+    69,
+    75,
+    62,
+    62,
+    60,
+    60,
+    62,
+    56,
+    68,
+    76,
+    71,
+    70,
+    74
+  ],
+  "news": [
+    {
+      "name": "1WIN, Enterprise, AMKAL and Zero Tenacity eliminated as EU RMR CQ day two concludes",
+      "link": "/news/39683/1win-enterprise-amkal-and-zero-tenacity-eliminated-as-eu-rmr-cq-day-two-concludes"
+    },
+    {
+      "name": "ENCE and TSM in trouble as EU RMR CQ day 1 reaches end",
+      "link": "/news/39675/ence-and-tsm-in-trouble-as-eu-rmr-cq-day-1-reaches-end"
+    },
+    {
+      "name": "Dramatic r3salt-clax swap finalized moments before 9 Pandas' RMR qualifier campaign",
+      "link": "/news/39674/dramatic-r3salt-clax-swap-finalized-moments-before-9-pandas-rmr-qualifier-campaign"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Complexity send lackluster OG to Showdown",
+      "link": "/news/39481/complexity-send-lackluster-og-to-showdown"
+    },
+    {
+      "name": "New TSM debuts with SkinClub Summer Cup win",
+      "link": "/news/39385/new-tsm-debuts-with-skinclub-summer-cup-win"
+    },
+    {
+      "name": "fnatic, OG & more to play in CCT Series 1 playoffs",
+      "link": "/news/38876/fnatic-og-more-to-play-in-cct-series-1-playoffs"
+    },
+    {
+      "name": "CCT Europe Series 2 group teams revealed",
+      "link": "/news/38856/cct-europe-series-2-group-teams-revealed"
+    },
+    {
+      "name": "CCT Europe Series 1 group teams announced",
+      "link": "/news/38810/cct-europe-series-1-group-teams-announced"
+    },
+    {
+      "name": "Belgrade to host $500,000 BetBoom Dacha event",
+      "link": "/news/38665/belgrade-to-host-500000-betboom-dacha-event"
+    },
+    {
+      "name": "donk Fantasy picks crater as price spikes ahead of IEM Katowice playoffs",
+      "link": "/news/38160/donk-fantasy-picks-crater-as-price-spikes-ahead-of-iem-katowice-playoffs"
+    },
+    {
+      "name": "Falcons, Eternal Fire and BIG pull out of IEM Chengdu closed qualifier",
+      "link": "/news/38161/falcons-eternal-fire-and-big-pull-out-of-iem-chengdu-closed-qualifier"
+    },
+    {
+      "name": "Espionage, Nemiga clinch final IEM Chengdu EU closed qualifier spots",
+      "link": "/news/38080/espionage-nemiga-clinch-final-iem-chengdu-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "Guild Eagles, AMKAL make IEM Chengdu closed qualifier",
+      "link": "/news/37986/guild-eagles-amkal-make-iem-chengdu-closed-qualifier"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    }
+  ]
+}

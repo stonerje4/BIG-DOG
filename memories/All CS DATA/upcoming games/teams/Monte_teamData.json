@@ -1,0 +1,2034 @@
+{
+  "id": 11811,
+  "name": "Monte",
+  "logo": "https://img-cdn.hltv.org/teamlogo/2tc9n4fHkiRIX2FiJSkhgt.png?ixlib=java-2.1.0&w=50&s=7334ef0dd24ba5349b404dfd0e8c6148",
+  "twitter": "https://www.twitter.com/i/user/1588535584443826176",
+  "instagram": "https://www.instagram.com/monte_esports",
+  "country": {
+    "name": "Poland",
+    "code": "PL"
+  },
+  "rank": 58,
+  "players": [
+    {
+      "name": "DemQQ",
+      "id": 19733,
+      "timeOnTeam": "2 years",
+      "mapsPlayed": 616,
+      "type": "Starter"
+    },
+    {
+      "name": "kRaSnaL",
+      "id": 20282,
+      "timeOnTeam": "1 year9 months",
+      "mapsPlayed": 562,
+      "type": "Starter"
+    },
+    {
+      "name": "dycha",
+      "id": 16080,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 44,
+      "type": "Starter"
+    },
+    {
+      "name": "hades",
+      "id": 16848,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 44,
+      "type": "Starter"
+    },
+    {
+      "name": "KEi",
+      "id": 17504,
+      "timeOnTeam": "9 days",
+      "mapsPlayed": 14,
+      "type": "Starter"
+    },
+    {
+      "id": 300,
+      "name": "lmbt",
+      "timeOnTeam": "1 year7 months",
+      "mapsPlayed": 516,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    57,
+    54,
+    46,
+    45,
+    46,
+    58
+  ],
+  "news": [
+    {
+      "name": "1WIN, Enterprise, AMKAL and Zero Tenacity eliminated as EU RMR CQ day two concludes",
+      "link": "/news/39683/1win-enterprise-amkal-and-zero-tenacity-eliminated-as-eu-rmr-cq-day-two-concludes"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "C9, B8 secure last Rio EU closed qualifier spots",
+      "link": "/news/39657/c9-b8-secure-last-rio-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "Monte, B8 among teams through to ESL Challenger Atlanta EU closed qualifier",
+      "link": "/news/39646/monte-b8-among-teams-through-to-esl-challenger-atlanta-eu-closed-qualifier"
+    },
+    {
+      "name": "AMKAL transfer-list Sdaim",
+      "link": "/news/39636/amkal-transfer-list-sdaim"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "KEi replaces STYKO on Monte",
+      "link": "/news/39609/kei-replaces-styko-on-monte"
+    },
+    {
+      "name": "ohnePixel signs team for Shanghai Major qualifiers",
+      "link": "/news/39603/ohnepixel-signs-team-for-shanghai-major-qualifiers"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Jackinho steps back from Metizport",
+      "link": "/news/39561/jackinho-steps-back-from-metizport"
+    },
+    {
+      "name": "degster lands in Cologne",
+      "link": "/news/39552/degster-lands-in-cologne"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Editoral: HLTV writers predict IEM Cologne surprises and disappointments",
+      "link": "/news/39517/editoral-hltv-writers-predict-iem-cologne-surprises-and-disappointments"
+    },
+    {
+      "name": "Woro2k to stand in for HEROIC at IEM Cologne",
+      "link": "/news/39527/woro2k-to-stand-in-for-heroic-at-iem-cologne"
+    },
+    {
+      "name": "Sangal take down fnatic to bag CCT S2 Europe Series 6 title",
+      "link": "/news/39467/sangal-take-down-fnatic-to-bag-cct-s2-europe-series-6-title"
+    },
+    {
+      "name": "HLTV Confirmed: roster change tierlist, Fall season predictions",
+      "link": "/news/39371/hltv-confirmed-roster-change-tierlist-fall-season-predictions"
+    },
+    {
+      "name": "BOROS completes Into the Breach rebuild",
+      "link": "/news/39368/boros-completes-into-the-breach-rebuild"
+    },
+    {
+      "name": "hades and dycha join Monte",
+      "link": "/news/39364/hades-and-dycha-join-monte"
+    },
+    {
+      "name": "nettik parts ways with Rooster",
+      "link": "/news/39363/nettik-parts-ways-with-rooster"
+    },
+    {
+      "name": "hAdji's stand-in stint with Monte concludes",
+      "link": "/news/39358/hadjis-stand-in-stint-with-monte-concludes"
+    },
+    {
+      "name": "ash interview: Hardship after Paris Major and GamerLegion's bet on youth in latest overhaul",
+      "link": "/news/39352/ash-interview-hardship-after-paris-major-and-gamerlegions-bet-on-youth-in-latest-overhaul"
+    },
+    {
+      "name": "GamerLegion sign ztr",
+      "link": "/news/39349/gamerlegion-sign-ztr"
+    },
+    {
+      "name": "Monte parts ways with Woro2k",
+      "link": "/news/39348/monte-parts-ways-with-woro2k"
+    },
+    {
+      "name": "CacaNito and joel join BC.Game",
+      "link": "/news/39316/cacanito-and-joel-join-bcgame"
+    },
+    {
+      "name": "B8 tally third event win with CCT S2 EU Series 5",
+      "link": "/news/39271/b8-tally-third-event-win-with-cct-s2-eu-series-5"
+    },
+    {
+      "name": "Sangal complete heroic lower bracket run to qualify for EPL S20",
+      "link": "/news/39191/sangal-complete-heroic-lower-bracket-run-to-qualify-for-epl-s20"
+    },
+    {
+      "name": "sdy: \"ENCE was the best opportunity for me\"",
+      "link": "/news/39152/sdy-ence-was-the-best-opportunity-for-me"
+    },
+    {
+      "name": "Season’s penultimate Fantasy game underway with YaLLa Compass",
+      "link": "/news/39154/seasons-penultimate-fantasy-game-underway-with-yalla-compass"
+    },
+    {
+      "name": "apEX: \"I will have some duels against donk; I'll have to play smart, or more crazy\"",
+      "link": "/news/39124/apex-i-will-have-some-duels-against-donk-ill-have-to-play-smart-or-more-crazy"
+    },
+    {
+      "name": "STYKO: \"I can see there are bandaids being thrown around in this team\"",
+      "link": "/news/39089/styko-i-can-see-there-are-bandaids-being-thrown-around-in-this-team"
+    },
+    {
+      "name": "ENCE swap dycha and hades for sdy and podi",
+      "link": "/news/39099/ence-swap-dycha-and-hades-for-sdy-and-podi"
+    },
+    {
+      "name": "Liquid come back to oust Falcons from Dallas",
+      "link": "/news/39096/liquid-come-back-to-oust-falcons-from-dallas"
+    },
+    {
+      "name": "New Monte's LAN debut ends in last place",
+      "link": "/news/39082/new-montes-lan-debut-ends-in-last-place"
+    },
+    {
+      "name": "IEM Dallas begins with Vitality sigh of relief and HooXi-less G2 win",
+      "link": "/news/39075/iem-dallas-begins-with-vitality-sigh-of-relief-and-hooxi-less-g2-win"
+    },
+    {
+      "name": "All you need to know about IEM Dallas groups fantasy",
+      "link": "/news/39072/all-you-need-to-know-about-iem-dallas-groups-fantasy"
+    },
+    {
+      "name": "IEM Dallas 2024 teams, format, schedule, talent, prizes, fantasy",
+      "link": "/news/39061/iem-dallas-2024-teams-format-schedule-talent-prizes-fantasy"
+    },
+    {
+      "name": "Sangal steal RES title from Zero Tenacity",
+      "link": "/news/39053/sangal-steal-res-title-from-zero-tenacity"
+    },
+    {
+      "name": "Metizport announce ztr benching",
+      "link": "/news/39052/metizport-announce-ztr-benching"
+    },
+    {
+      "name": "Metizport sign Plopski",
+      "link": "/news/39023/metizport-sign-plopski"
+    },
+    {
+      "name": "5W enter CS with team headlined by Thomas and joel",
+      "link": "/news/39020/5w-enter-cs-with-team-headlined-by-thomas-and-joel"
+    },
+    {
+      "name": "IEM Dallas groups and matchups announced",
+      "link": "/news/39012/iem-dallas-groups-and-matchups-announced"
+    },
+    {
+      "name": "Monte sign STYKO, add hAdji as stand-in*",
+      "link": "/news/38984/monte-sign-styko-add-hadji-as-stand-in"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "Gizmy returns to Monte academy",
+      "link": "/news/38976/gizmy-returns-to-monte-academy"
+    },
+    {
+      "name": "ryu returns to Monte academy after EPL exit",
+      "link": "/news/38955/ryu-returns-to-monte-academy-after-epl-exit"
+    },
+    {
+      "name": "rain: \"If we beat NAVI 10 more times in a row, then I'll let the Major go\"",
+      "link": "/news/38944/rain-if-we-beat-navi-10-more-times-in-a-row-then-ill-let-the-major-go"
+    },
+    {
+      "name": "broky stars as FaZe labor to victory over Monte",
+      "link": "/news/38935/broky-stars-as-faze-labor-to-victory-over-monte"
+    },
+    {
+      "name": "EPL S19 playoffs fantasy padding explained",
+      "link": "/news/38926/epl-s19-playoffs-fantasy-padding-explained"
+    },
+    {
+      "name": "Monte reach EPL playoffs at FURIA's expense",
+      "link": "/news/38919/monte-reach-epl-playoffs-at-furias-expense"
+    },
+    {
+      "name": "SaMey signs with Sangal after stand-in spell",
+      "link": "/news/38917/samey-signs-with-sangal-after-stand-in-spell"
+    },
+    {
+      "name": "PERA and FORZE eliminated from EPL",
+      "link": "/news/38909/pera-and-forze-eliminated-from-epl"
+    },
+    {
+      "name": "Complexity and NAVI book EPL playoff spots",
+      "link": "/news/38901/complexity-and-navi-book-epl-playoff-spots"
+    },
+    {
+      "name": "MOUZ and Liquid lock in EPL playoff berths",
+      "link": "/news/38895/mouz-and-liquid-lock-in-epl-playoff-berths"
+    },
+    {
+      "name": "Liquid outlast FURIA after YEKINDAR resurgence",
+      "link": "/news/38884/liquid-outlast-furia-after-yekindar-resurgence"
+    },
+    {
+      "name": "dycha initiates role shift: \"It's disgusting when we lose matches because of me\"",
+      "link": "/news/38874/dycha-initiates-role-shift-its-disgusting-when-we-lose-matches-because-of-me"
+    },
+    {
+      "name": "jL's golden card among most picked as EPL Groups C and D fantasy goes live",
+      "link": "/news/38867/jls-golden-card-among-most-picked-as-epl-groups-c-and-d-fantasy-goes-live"
+    },
+    {
+      "name": "ESL Pro League Season 19 teams, format, schedule, talent, prizes, fantasy",
+      "link": "/news/38816/esl-pro-league-season-19-teams-format-schedule-talent-prizes-fantasy"
+    },
+    {
+      "name": "Imperial through to GET Rio grand final as day 2 ends after 19 hours of CS",
+      "link": "/news/38815/imperial-through-to-get-rio-grand-final-as-day-2-ends-after-19-hours-of-cs"
+    },
+    {
+      "name": "Tech delays, printer issues, and European struggles on day one at GET Rio",
+      "link": "/news/38808/tech-delays-printer-issues-and-european-struggles-on-day-one-at-get-rio"
+    },
+    {
+      "name": "EPL Groups A & B go live in a single fantasy game",
+      "link": "/news/38799/epl-groups-a-b-go-live-in-a-single-fantasy-game"
+    },
+    {
+      "name": "Steel Helmet replace Monte at IEM Chengdu",
+      "link": "/news/38714/steel-helmet-replace-monte-at-iem-chengdu"
+    },
+    {
+      "name": "Everything you need to know about the IEM Chengdu & Skyesports fantasy games",
+      "link": "/news/38713/everything-you-need-to-know-about-the-iem-chengdu-skyesports-fantasy-games"
+    },
+    {
+      "name": "IEM Chengdu teams, format, schedule, prizes, talent",
+      "link": "/news/38704/iem-chengdu-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "Aurora secure final ESL Challenger Jönköping spot",
+      "link": "/news/38703/aurora-secure-final-esl-challenger-jnkping-spot"
+    },
+    {
+      "name": "paiN replace Preasy at Global Esports Tour Rio",
+      "link": "/news/38691/pain-replace-preasy-at-global-esports-tour-rio"
+    },
+    {
+      "name": "NIP confirm r1nkle signing",
+      "link": "/news/38682/nip-confirm-r1nkle-signing"
+    },
+    {
+      "name": "ESL Challenger Jönköping qualifiers set to start",
+      "link": "/news/38678/esl-challenger-jnkping-qualifiers-set-to-start"
+    },
+    {
+      "name": "Team ranking: March 2024",
+      "link": "/news/38675/team-ranking-march-2024"
+    },
+    {
+      "name": "FlyQuest sign ex-Grayhound roster",
+      "link": "/news/38645/flyquest-sign-ex-grayhound-roster"
+    },
+    {
+      "name": "IEM Chengdu groups and opening matchups revealed",
+      "link": "/news/38633/iem-chengdu-groups-and-opening-matchups-revealed"
+    },
+    {
+      "name": "Liquid and Wildcard to replace Complexity and M80 at IEM Chengdu",
+      "link": "/news/38620/liquid-and-wildcard-to-replace-complexity-and-m80-at-iem-chengdu"
+    },
+    {
+      "name": "Monte promote Gizmy and ryu from academy",
+      "link": "/news/38525/monte-promote-gizmy-and-ryu-from-academy"
+    },
+    {
+      "name": "ESL Challenger Jönköping closed qualifier invites revealed",
+      "link": "/news/38520/esl-challenger-jnkping-closed-qualifier-invites-revealed"
+    },
+    {
+      "name": "From Paris to Copenhagen, what's changed?",
+      "link": "/news/38487/from-paris-to-copenhagen-whats-changed"
+    },
+    {
+      "name": "Visualized: All 24 teams at PGL Major Copenhagen",
+      "link": "/news/38488/visualized-all-24-teams-at-pgl-major-copenhagen"
+    },
+    {
+      "name": "HEROIC round out IEM Dallas list",
+      "link": "/news/38474/heroic-round-out-iem-dallas-list"
+    },
+    {
+      "name": "Meet PGL Copenhagen Major's 34 rookies",
+      "link": "/news/38463/meet-pgl-copenhagen-majors-34-rookies"
+    },
+    {
+      "name": "Spirit complete BLAST Spring Final team list",
+      "link": "/news/38460/spirit-complete-blast-spring-final-team-list"
+    },
+    {
+      "name": "Metizport ease past Monte in Showdown",
+      "link": "/news/38455/metizport-ease-past-monte-in-showdown"
+    },
+    {
+      "name": "fnatic claim RES Series 1 title over BLEED",
+      "link": "/news/38438/fnatic-claim-res-series-1-title-over-bleed"
+    },
+    {
+      "name": "38% of Fantasy players go with s1mple for BLAST Spring Showdown",
+      "link": "/news/38431/38-of-fantasy-players-go-with-s1mple-for-blast-spring-showdown"
+    },
+    {
+      "name": "BLAST Spring Showdown teams, format, schedule, prizes, talent",
+      "link": "/news/38429/blast-spring-showdown-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "When pressure meets mismatched roles and a lack of leadership, Astralis' RMR is the result",
+      "link": "/news/38366/when-pressure-meets-mismatched-roles-and-a-lack-of-leadership-astralis-rmr-is-the-result"
+    },
+    {
+      "name": "Community reacts to device taking over in-game leadership in Astralis",
+      "link": "/news/38372/community-reacts-to-device-taking-over-in-game-leadership-in-astralis"
+    },
+    {
+      "name": "Astralis sign br0 as device takes over as IGL",
+      "link": "/news/38370/astralis-sign-br0-as-device-takes-over-as-igl"
+    },
+    {
+      "name": "BLAST Spring Showdown opening matchups announced",
+      "link": "/news/38357/blast-spring-showdown-opening-matchups-announced"
+    },
+    {
+      "name": "Liquid qualify for IEM Dallas",
+      "link": "/news/38352/liquid-qualify-for-iem-dallas"
+    },
+    {
+      "name": "sdy departs Monte by mutual agreement",
+      "link": "/news/38348/sdy-departs-monte-by-mutual-agreement"
+    },
+    {
+      "name": "9z qualify for IEM Dallas",
+      "link": "/news/38337/9z-qualify-for-iem-dallas"
+    },
+    {
+      "name": "Grayhound beat Rooster to qualify for IEM Dallas",
+      "link": "/news/38332/grayhound-beat-rooster-to-qualify-for-iem-dallas"
+    },
+    {
+      "name": "salazar: \"If you said we might be the only Danish team at the Major, I wouldn't believe you\"",
+      "link": "/news/38316/salazar-if-you-said-we-might-be-the-only-danish-team-at-the-major-i-wouldnt-believe-you"
+    },
+    {
+      "name": "ENCE vs Astralis headlines Europe RMR round 5",
+      "link": "/news/38308/ence-vs-astralis-headlines-europe-rmr-round-5"
+    },
+    {
+      "name": "Apeks go 3-1 at RMR to secure Major spot",
+      "link": "/news/38300/apeks-go-3-1-at-rmr-to-secure-major-spot"
+    },
+    {
+      "name": "Astralis eliminate Monte to keep Copenhagen hopes alive",
+      "link": "/news/38299/astralis-eliminate-monte-to-keep-copenhagen-hopes-alive"
+    },
+    {
+      "name": "Round four matchups set for EU RMR B",
+      "link": "/news/38291/round-four-matchups-set-for-eu-rmr-b"
+    },
+    {
+      "name": "Guild Eagles send Nexus packing from RMR",
+      "link": "/news/38285/guild-eagles-send-nexus-packing-from-rmr"
+    },
+    {
+      "name": "Apeks, ECSTATIC enter 2-1 pool in Bucharest",
+      "link": "/news/38280/apeks-ecstatic-enter-2-1-pool-in-bucharest"
+    },
+    {
+      "name": "sdy returns to Monte lineup after illness",
+      "link": "/news/38279/sdy-returns-to-monte-lineup-after-illness"
+    },
+    {
+      "name": "Gizmy on subbing in for Monte: \"I was going to a uni lecture when my coach called me\"",
+      "link": "/news/38273/gizmy-on-subbing-in-for-monte-i-was-going-to-a-uni-lecture-when-my-coach-called-me"
+    },
+    {
+      "name": "Monte prevail over Nexus; OG beat back Preasy",
+      "link": "/news/38271/monte-prevail-over-nexus-og-beat-back-preasy"
+    },
+    {
+      "name": "Spirit trounce ENCE, ECSTATIC upset sdy-less Monte and Apeks beat OG",
+      "link": "/news/38266/spirit-trounce-ence-ecstatic-upset-sdy-less-monte-and-apeks-beat-og"
+    },
+    {
+      "name": "Monte secure final BLAST Spring Showdown spot",
+      "link": "/news/38262/monte-secure-final-blast-spring-showdown-spot"
+    },
+    {
+      "name": "Europe RMR B fantasy about to start with donk priced at $260K",
+      "link": "/news/38260/europe-rmr-b-fantasy-about-to-start-with-donk-priced-at-260k"
+    },
+    {
+      "name": "PGL Major Copenhagen Europe RMR B teams, format, schedule, prizes, talent",
+      "link": "/news/38259/pgl-major-copenhagen-europe-rmr-b-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "sdy sidelined from Europe RMR B by illness",
+      "link": "/news/38255/sdy-sidelined-from-europe-rmr-b-by-illness"
+    },
+    {
+      "name": "Spirit, G2 among final invites to IEM Dallas",
+      "link": "/news/38216/spirit-g2-among-final-invites-to-iem-dallas"
+    },
+    {
+      "name": "The EVPs and Best Five of IEM Katowice",
+      "link": "/news/38196/the-evps-and-best-five-of-iem-katowice"
+    },
+    {
+      "name": "Metizport qualify for BLAST Premier Spring Showdown",
+      "link": "/news/38189/metizport-qualify-for-blast-premier-spring-showdown"
+    },
+    {
+      "name": "Nemiga complete IEM Chengdu team list",
+      "link": "/news/38183/nemiga-complete-iem-chengdu-team-list"
+    },
+    {
+      "name": "huNter- on dip in form: \"I was never working more than I do now\"",
+      "link": "/news/38157/hunter-on-dip-in-form-i-was-never-working-more-than-i-do-now"
+    },
+    {
+      "name": "FaZe take on G2 as IEM Katowice reaches playoffs",
+      "link": "/news/38152/faze-take-on-g2-as-iem-katowice-reaches-playoffs"
+    },
+    {
+      "name": "G2 defeat Monte to reach Group B lower bracket final",
+      "link": "/news/38146/g2-defeat-monte-to-reach-group-b-lower-bracket-final"
+    },
+    {
+      "name": "ENCE romance continues as they earn Spodek spot over G2",
+      "link": "/news/38141/ence-romance-continues-as-they-earn-spodek-spot-over-g2"
+    },
+    {
+      "name": "Woro2K: \"We have a minimum goal to go to the playoffs for kRaSnaL\"",
+      "link": "/news/38136/woro2k-we-have-a-minimum-goal-to-go-to-the-playoffs-for-krasnal"
+    },
+    {
+      "name": "Monte send Cloud9 packing in Katowice",
+      "link": "/news/38135/monte-send-cloud9-packing-in-katowice"
+    },
+    {
+      "name": "MOUZ edge past Cloud9 in triple OT",
+      "link": "/news/38125/mouz-edge-past-cloud9-in-triple-ot"
+    },
+    {
+      "name": "GamerLegion walk over Monte",
+      "link": "/news/38124/gamerlegion-walk-over-monte"
+    },
+    {
+      "name": "Why sdy has been in the form of his life with Monte",
+      "link": "/news/38113/why-sdy-has-been-in-the-form-of-his-life-with-monte"
+    },
+    {
+      "name": "IEM Katowice Group Stage Fantasy set with Play-in teams",
+      "link": "/news/38108/iem-katowice-group-stage-fantasy-set-with-play-in-teams"
+    },
+    {
+      "name": "NAVI vs Spirit headlines first round of IEM Katowice group stage",
+      "link": "/news/38109/navi-vs-spirit-headlines-first-round-of-iem-katowice-group-stage"
+    },
+    {
+      "name": "IEM Katowice's Play-in and Group Stage fantasy games are live",
+      "link": "/news/38077/iem-katowices-play-in-and-group-stage-fantasy-games-are-live"
+    },
+    {
+      "name": "IEM Katowice teams, format, schedule, prizes, talent",
+      "link": "/news/38076/iem-katowice-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "The Ewing theory: When losing your best player is a good thing",
+      "link": "/news/37992/the-ewing-theory-when-losing-your-best-player-is-a-good-thing"
+    },
+    {
+      "name": "TYLOO earn spot at IEM Chengdu over TheMongolz",
+      "link": "/news/38064/tyloo-earn-spot-at-iem-chengdu-over-themongolz"
+    },
+    {
+      "name": "Bad News Kangaroos clinch final EPL S19 spot",
+      "link": "/news/38057/bad-news-kangaroos-clinch-final-epl-s19-spot"
+    },
+    {
+      "name": "PERA qualify for ESL Pro League Season 19 over Guild Eagles",
+      "link": "/news/38053/pera-qualify-for-esl-pro-league-season-19-over-guild-eagles"
+    },
+    {
+      "name": "Imperial, Sharks qualify for ESL Pro League",
+      "link": "/news/38045/imperial-sharks-qualify-for-esl-pro-league"
+    },
+    {
+      "name": "sdy on HLTV Confirmed: Individual form, CS2 results, Katowice expectations",
+      "link": "/news/38037/sdy-on-hltv-confirmed-individual-form-cs2-results-katowice-expectations"
+    },
+    {
+      "name": "BOROS: \"I want to remind everyone who I am\"",
+      "link": "/news/38033/boros-i-want-to-remind-everyone-who-i-am"
+    },
+    {
+      "name": "Grayhound qualify for IEM Chengdu",
+      "link": "/news/38031/grayhound-qualify-for-iem-chengdu"
+    },
+    {
+      "name": "PGL unveils EU RMRs team distribution",
+      "link": "/news/38014/pgl-unveils-eu-rmrs-team-distribution"
+    },
+    {
+      "name": "EU RMR team list set as Preasy, 3DMAX clinch final slots",
+      "link": "/news/38010/eu-rmr-team-list-set-as-preasy-3dmax-clinch-final-slots"
+    },
+    {
+      "name": "M80 beat Liquid to qualify for IEM Chengdu",
+      "link": "/news/38000/m80-beat-liquid-to-qualify-for-iem-chengdu"
+    },
+    {
+      "name": "Five EU RMR spots remain as closed qualifiers reach end",
+      "link": "/news/37999/five-eu-rmr-spots-remain-as-closed-qualifiers-reach-end"
+    },
+    {
+      "name": "IEM Katowice Play-in matchups and groups revealed",
+      "link": "/news/37996/iem-katowice-play-in-matchups-and-groups-revealed"
+    },
+    {
+      "name": "Cloud9, NAVI, more through to EU RMRs; Aurora, SINNERS among teams eliminated",
+      "link": "/news/37993/cloud9-navi-more-through-to-eu-rmrs-aurora-sinners-among-teams-eliminated"
+    },
+    {
+      "name": "9z qualify for IEM Chengdu",
+      "link": "/news/37989/9z-qualify-for-iem-chengdu"
+    },
+    {
+      "name": "ESL Pro League Season 19 groups announced",
+      "link": "/news/37972/esl-pro-league-season-19-groups-announced"
+    },
+    {
+      "name": "Top 10 teams of 2023",
+      "link": "/news/37941/top-10-teams-of-2023"
+    },
+    {
+      "name": "Top 20 players of 2023: ZywOo (1)",
+      "link": "/news/37943/top-20-players-of-2023-zywoo-1"
+    },
+    {
+      "name": "IEM China main event and closed qualifier invites revealed",
+      "link": "/news/37939/iem-china-main-event-and-closed-qualifier-invites-revealed"
+    },
+    {
+      "name": "Top 20 players of 2023: Spinx (5)",
+      "link": "/news/37933/top-20-players-of-2023-spinx-5"
+    },
+    {
+      "name": "Falcons, Cloud9 among EPL S19 invites",
+      "link": "/news/37934/falcons-cloud9-among-epl-s19-invites"
+    },
+    {
+      "name": "Sources: Paris Major sticker earnings exceeded $110 million",
+      "link": "/news/37930/sources-paris-major-sticker-earnings-exceeded-110-million"
+    },
+    {
+      "name": "Top 20 players of 2023: s1mple (7)",
+      "link": "/news/37921/top-20-players-of-2023-s1mple-7"
+    },
+    {
+      "name": "Top 20 players of 2023: sh1ro (8)",
+      "link": "/news/37914/top-20-players-of-2023-sh1ro-8"
+    },
+    {
+      "name": "Top 20 players of 2023: stavn (9)",
+      "link": "/news/37907/top-20-players-of-2023-stavn-9"
+    },
+    {
+      "name": "Top 20 players of 2023: NertZ (14)",
+      "link": "/news/37882/top-20-players-of-2023-nertz-14"
+    },
+    {
+      "name": "Sashi add Fessor, niko",
+      "link": "/news/37872/sashi-add-fessor-niko"
+    },
+    {
+      "name": "Top 20 players of 2023: Magisk (17)",
+      "link": "/news/37869/top-20-players-of-2023-magisk-17"
+    },
+    {
+      "name": "Top 20 players of 2023: cadiaN (18)",
+      "link": "/news/37863/top-20-players-of-2023-cadian-18"
+    },
+    {
+      "name": "Top 20 players of 2023: KSCERATO (19)",
+      "link": "/news/37859/top-20-players-of-2023-kscerato-19"
+    },
+    {
+      "name": "Top 20 players of 2023: Twistzz (20)",
+      "link": "/news/37857/top-20-players-of-2023-twistzz-20"
+    },
+    {
+      "name": "HLTV Award Show 2023 panel: Who voted and how it works",
+      "link": "/news/37850/hltv-award-show-2023-panel-who-voted-and-how-it-works"
+    },
+    {
+      "name": "PGL reveals invites for Copenhagen Major RMRs",
+      "link": "/news/37822/pgl-reveals-invites-for-copenhagen-major-rmrs"
+    },
+    {
+      "name": "ESL announce IEM Katowice 2024 invites",
+      "link": "/news/37819/esl-announce-iem-katowice-2024-invites"
+    },
+    {
+      "name": "fame named ESL Challenger Atlanta 2023 MVP",
+      "link": "/news/37812/fame-named-esl-challenger-atlanta-2023-mvp"
+    },
+    {
+      "name": "Virtus.pro secure ESL Challenger Atlanta title",
+      "link": "/news/37811/virtuspro-secure-esl-challenger-atlanta-title"
+    },
+    {
+      "name": "Monte, TheMongolz clinch ESL Challenger Atlanta playoffs; Complexity eliminated",
+      "link": "/news/37802/monte-themongolz-clinch-esl-challenger-atlanta-playoffs-complexity-eliminated"
+    },
+    {
+      "name": "Apeks, Virtus.pro advance to ESL Challenger Atlanta playoffs",
+      "link": "/news/37791/apeks-virtuspro-advance-to-esl-challenger-atlanta-playoffs"
+    },
+    {
+      "name": "Fantasy Fall season to end with BLAST World Final",
+      "link": "/news/37752/fantasy-fall-season-to-end-with-blast-world-final"
+    },
+    {
+      "name": "M80, BOSS secure ESL Pro League Season 19 spots",
+      "link": "/news/37732/m80-boss-secure-esl-pro-league-season-19-spots"
+    },
+    {
+      "name": "3DMAX and FORZE qualify for ESL Pro League Season 19",
+      "link": "/news/37731/3dmax-and-forze-qualify-for-esl-pro-league-season-19"
+    },
+    {
+      "name": "TYLOO and TheMongolz qualify for ESL Pro League 19",
+      "link": "/news/37729/tyloo-and-themongolz-qualify-for-esl-pro-league-19"
+    },
+    {
+      "name": "BESTIA duo ruled out of ESL Challenger Atlanta due to visa issues",
+      "link": "/news/37701/bestia-duo-ruled-out-of-esl-challenger-atlanta-due-to-visa-issues"
+    },
+    {
+      "name": "ESL Challenger Atlanta groups, opening matchups revealed",
+      "link": "/news/37699/esl-challenger-atlanta-groups-opening-matchups-revealed"
+    },
+    {
+      "name": "n0rb3r7: \"We're at like 50% of our maximum right now\"",
+      "link": "/news/37685/n0rb3r7-were-at-like-50-of-our-maximum-right-now"
+    },
+    {
+      "name": "Team ranking: November 2023",
+      "link": "/news/37678/team-ranking-november-2023"
+    },
+    {
+      "name": "sdy named MVP of ESL Challenger Jönköping",
+      "link": "/news/37624/sdy-named-mvp-of-esl-challenger-jnkping"
+    },
+    {
+      "name": "Monte win ESL Challenger Jönköping undefeated",
+      "link": "/news/37608/monte-win-esl-challenger-jnkping-undefeated"
+    },
+    {
+      "name": "Monte, MIBR top groups at ESL Challenger Jönköping",
+      "link": "/news/37594/monte-mibr-top-groups-at-esl-challenger-jnkping"
+    },
+    {
+      "name": "9 Pandas beat Eternal Fire to win PARI Please",
+      "link": "/news/37547/9-pandas-beat-eternal-fire-to-win-pari-please"
+    },
+    {
+      "name": "Apeks earn last ESL Challenger Atlanta spot",
+      "link": "/news/37539/apeks-earn-last-esl-challenger-atlanta-spot"
+    },
+    {
+      "name": "TheMongolz qualify for ESL Challenger Atlanta",
+      "link": "/news/37535/themongolz-qualify-for-esl-challenger-atlanta"
+    },
+    {
+      "name": "M80 qualify for ESL Challenger Atlanta",
+      "link": "/news/37529/m80-qualify-for-esl-challenger-atlanta"
+    },
+    {
+      "name": "NewHappy, ATOX through to ESL Challenger Atlanta Asia Closed Qualifier",
+      "link": "/news/37524/newhappy-atox-through-to-esl-challenger-atlanta-asia-closed-qualifier"
+    },
+    {
+      "name": "ESL Challenger Atlanta EU closed qualifier set to start",
+      "link": "/news/37522/esl-challenger-atlanta-eu-closed-qualifier-set-to-start"
+    },
+    {
+      "name": "ESL Challenger Jönköping groups determined",
+      "link": "/news/37518/esl-challenger-jnkping-groups-determined"
+    },
+    {
+      "name": "Monte announce academy squad",
+      "link": "/news/37453/monte-announce-academy-squad"
+    },
+    {
+      "name": "Virtus.pro repeat victory over Monte to book Thunderpick final spot",
+      "link": "/news/37431/virtuspro-repeat-victory-over-monte-to-book-thunderpick-final-spot"
+    },
+    {
+      "name": "FaZe through to Thunderpick final over Cloud9",
+      "link": "/news/37430/faze-through-to-thunderpick-final-over-cloud9"
+    },
+    {
+      "name": "Virtus.pro beat Heroic in postponed Thunderpick World Championship quarter-final",
+      "link": "/news/37428/virtuspro-beat-heroic-in-postponed-thunderpick-world-championship-quarter-final"
+    },
+    {
+      "name": "Monte hold off Spirit to secure Thunderpick semi-final spot",
+      "link": "/news/37418/monte-hold-off-spirit-to-secure-thunderpick-semi-final-spot"
+    },
+    {
+      "name": "Virtus.pro win Roobet Cup 2023 over Monte",
+      "link": "/news/37414/virtuspro-win-roobet-cup-2023-over-monte"
+    },
+    {
+      "name": "VP lock in Roobet Cup grand final spot over FURIA",
+      "link": "/news/37408/vp-lock-in-roobet-cup-grand-final-spot-over-furia"
+    },
+    {
+      "name": "Monte through to Roobet Cup final over Aurora",
+      "link": "/news/37405/monte-through-to-roobet-cup-final-over-aurora"
+    },
+    {
+      "name": "FURIA through to Roobet Cup semis over Apeks",
+      "link": "/news/37389/furia-through-to-roobet-cup-semis-over-apeks"
+    },
+    {
+      "name": "Heroic through to Thunderpick playoffs as dupreeh shines in BIG victory",
+      "link": "/news/37388/heroic-through-to-thunderpick-playoffs-as-dupreeh-shines-in-big-victory"
+    },
+    {
+      "name": "Krad returns to FORZE, gokushima takes El1an's place in starting five**",
+      "link": "/news/37385/krad-returns-to-forze-gokushima-takes-el1ans-place-in-starting-five"
+    },
+    {
+      "name": "Monte dismantle Movistar Riders to advance to Roobet Cup semis",
+      "link": "/news/37377/monte-dismantle-movistar-riders-to-advance-to-roobet-cup-semis"
+    },
+    {
+      "name": "Aurora earn Roobet Cup semi-final spot over BIG",
+      "link": "/news/37375/aurora-earn-roobet-cup-semi-final-spot-over-big"
+    },
+    {
+      "name": "Roobet Cup playoff bracket set",
+      "link": "/news/37371/roobet-cup-playoff-bracket-set"
+    },
+    {
+      "name": "Monte advance to Thunderpick playoffs over SAW",
+      "link": "/news/37372/monte-advance-to-thunderpick-playoffs-over-saw"
+    },
+    {
+      "name": "TYLOO qualify for ESL Challenger Jönköping",
+      "link": "/news/37366/tyloo-qualify-for-esl-challenger-jnkping"
+    },
+    {
+      "name": "FaZe make Thunderpick playoffs, Wildcard eliminated",
+      "link": "/news/37362/faze-make-thunderpick-playoffs-wildcard-eliminated"
+    },
+    {
+      "name": "BIG, Monte qualify for Roobet Cup playoffs",
+      "link": "/news/37361/big-monte-qualify-for-roobet-cup-playoffs"
+    },
+    {
+      "name": "sh1ro-less Cloud9 begin Thunderpick campaign with fnatic victory",
+      "link": "/news/37354/sh1ro-less-cloud9-begin-thunderpick-campaign-with-fnatic-victory"
+    },
+    {
+      "name": "NIP best fnatic despite stand-in as Roobet Cup group stage continues",
+      "link": "/news/37345/nip-best-fnatic-despite-stand-in-as-roobet-cup-group-stage-continues"
+    },
+    {
+      "name": "Thunderpick World Championship teams, format, schedule, prizes, talent",
+      "link": "/news/37326/thunderpick-world-championship-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "Roobet, Thunderpick Fantasy games go live with changes",
+      "link": "/news/37322/roobet-thunderpick-fantasy-games-go-live-with-changes"
+    },
+    {
+      "name": "Monte replace Liquid at Thunderpick World Championship",
+      "link": "/news/37318/monte-replace-liquid-at-thunderpick-world-championship"
+    },
+    {
+      "name": "Roobet Cup teams, format, schedule, prizes, talent",
+      "link": "/news/37314/roobet-cup-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "m0NESY's aggression, pistol rounds in MR12, and other stats from Sydney so far",
+      "link": "/news/37288/m0nesys-aggression-pistol-rounds-in-mr12-and-other-stats-from-sydney-so-far"
+    },
+    {
+      "name": "Complexity and Virtus.pro headline ESL Challenger Atlanta invites",
+      "link": "/news/37290/complexity-and-virtuspro-headline-esl-challenger-atlanta-invites"
+    },
+    {
+      "name": "Complexity eliminate Monte to reach playoffs in Sydney",
+      "link": "/news/37282/complexity-eliminate-monte-to-reach-playoffs-in-sydney"
+    },
+    {
+      "name": "MOUZ qualify for IEM Sydney semi-finals",
+      "link": "/news/37280/mouz-qualify-for-iem-sydney-semi-finals"
+    },
+    {
+      "name": "Complexity send Cloud9 packing",
+      "link": "/news/37275/complexity-send-cloud9-packing"
+    },
+    {
+      "name": "Monte eliminate fnatic from playoff contention",
+      "link": "/news/37276/monte-eliminate-fnatic-from-playoff-contention"
+    },
+    {
+      "name": "ENCE secure playoffs over fnatic",
+      "link": "/news/37267/ence-secure-playoffs-over-fnatic"
+    },
+    {
+      "name": "Monte eliminate hometown squad Grayhound",
+      "link": "/news/37264/monte-eliminate-hometown-squad-grayhound"
+    },
+    {
+      "name": "Five rounds from IEM Sydney day 1 that wouldn't have happened in CS:GO",
+      "link": "/news/37261/five-rounds-from-iem-sydney-day-1-that-wouldnt-have-happened-in-csgo"
+    },
+    {
+      "name": "floppy: \"The game isn't in its most polished state and it doesn't feel as rewarding\"",
+      "link": "/news/37256/floppy-the-game-isnt-in-its-most-polished-state-and-it-doesnt-feel-as-rewarding"
+    },
+    {
+      "name": "Complexity defeat Monte in IEM Sydney opener",
+      "link": "/news/37255/complexity-defeat-monte-in-iem-sydney-opener"
+    },
+    {
+      "name": "G2 edge past Grayhound in Sydney",
+      "link": "/news/37254/g2-edge-past-grayhound-in-sydney"
+    },
+    {
+      "name": "Four key talking points ahead of IEM Sydney",
+      "link": "/news/37243/four-key-talking-points-ahead-of-iem-sydney"
+    },
+    {
+      "name": "Boosters updated ahead of IEM Sydney group stage Fantasy game",
+      "link": "/news/37245/boosters-updated-ahead-of-iem-sydney-group-stage-fantasy-game"
+    },
+    {
+      "name": "IEM Sydney teams, format, schedule, prizes, talent",
+      "link": "/news/37242/iem-sydney-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "Nouns beat EG to qualify for ESL Jönköping",
+      "link": "/news/37230/nouns-beat-eg-to-qualify-for-esl-jnkping"
+    },
+    {
+      "name": "Looking4Org qualify for ESL Challenger Jönköping",
+      "link": "/news/37227/looking4org-qualify-for-esl-challenger-jnkping"
+    },
+    {
+      "name": "Complexity withdraw from ESL Jönköping NA closed qualifier",
+      "link": "/news/37219/complexity-withdraw-from-esl-jnkping-na-closed-qualifier"
+    },
+    {
+      "name": "Cloud9 qualify for BLAST Fall Final over BIG",
+      "link": "/news/37215/cloud9-qualify-for-blast-fall-final-over-big"
+    },
+    {
+      "name": "Heroic among latest invites for Roobet Cup 2023",
+      "link": "/news/37185/heroic-among-latest-invites-for-roobet-cup-2023"
+    },
+    {
+      "name": "Monte, VP among ESL Challenger Jönköping invitees",
+      "link": "/news/37181/monte-vp-among-esl-challenger-jnkping-invitees"
+    },
+    {
+      "name": "Team ranking: September 2023",
+      "link": "/news/37179/team-ranking-september-2023"
+    },
+    {
+      "name": "MOUZ continue upset rampage at EPL with ENCE scalp",
+      "link": "/news/37166/mouz-continue-upset-rampage-at-epl-with-ence-scalp"
+    },
+    {
+      "name": "iM: \"All of us are more comfortable with our goals, positions, and strats\"",
+      "link": "/news/37164/im-all-of-us-are-more-comfortable-with-our-goals-positions-and-strats"
+    },
+    {
+      "name": "NAVI reach first grand final following international move",
+      "link": "/news/37162/navi-reach-first-grand-final-following-international-move"
+    },
+    {
+      "name": "ESL Pro League semi-finals highlights",
+      "link": "/news/37161/esl-pro-league-semi-finals-highlights"
+    },
+    {
+      "name": "jL: \"We understand Anubis on a new level compared to the other teams\"",
+      "link": "/news/37151/jl-we-understand-anubis-on-a-new-level-compared-to-the-other-teams"
+    },
+    {
+      "name": "NAVI end Eternal Fire's Cinderella Pro League run",
+      "link": "/news/37149/navi-end-eternal-fires-cinderella-pro-league-run"
+    },
+    {
+      "name": "br0: \"The culture [in Monte] is different from the Danish teams\"",
+      "link": "/news/37148/br0-the-culture-in-monte-is-different-from-the-danish-teams"
+    },
+    {
+      "name": "Monte end Vitality's 17-map Nuke streak to eliminate them from EPL",
+      "link": "/news/37147/monte-end-vitalitys-17-map-nuke-streak-to-eliminate-them-from-epl"
+    },
+    {
+      "name": "ESL Pro League quarter-finals day 1 highlights",
+      "link": "/news/37142/esl-pro-league-quarter-finals-day-1-highlights"
+    },
+    {
+      "name": "Monte prevail over Complexity in delayed EPL series",
+      "link": "/news/37137/monte-prevail-over-complexity-in-delayed-epl-series"
+    },
+    {
+      "name": "ESL Pro League playoffs round 2 highlights",
+      "link": "/news/37126/esl-pro-league-playoffs-round-2-highlights"
+    },
+    {
+      "name": "ESL Pro League playoffs round 1 highlights",
+      "link": "/news/37114/esl-pro-league-playoffs-round-1-highlights"
+    },
+    {
+      "name": "Monte move past fnatic in EPL playoffs",
+      "link": "/news/37118/monte-move-past-fnatic-in-epl-playoffs"
+    },
+    {
+      "name": "1WIN triumph in CCT Online Finals 3 over MIBR",
+      "link": "/news/37111/1win-triumph-in-cct-online-finals-3-over-mibr"
+    },
+    {
+      "name": "The season’s most puzzling fantasy is set to start for the EPL playoffs",
+      "link": "/news/37108/the-seasons-most-puzzling-fantasy-is-set-to-start-for-the-epl-playoffs"
+    },
+    {
+      "name": "mantuu: \"I feel like we haven't even remotely reached our peak\"",
+      "link": "/news/37106/mantuu-i-feel-like-we-havent-even-remotely-reached-our-peak"
+    },
+    {
+      "name": "How many teams are practicing Counter-Strike 2?",
+      "link": "/news/37101/how-many-teams-are-practicing-counter-strike-2"
+    },
+    {
+      "name": "ESL Pro League playoffs bracket set",
+      "link": "/news/37104/esl-pro-league-playoffs-bracket-set"
+    },
+    {
+      "name": "Hussar Cup new dates, invites announced",
+      "link": "/news/37091/hussar-cup-new-dates-invites-announced"
+    },
+    {
+      "name": "AGO returns with international roster",
+      "link": "/news/37081/ago-returns-with-international-roster"
+    },
+    {
+      "name": "Ex-GODSENT player joel suspended by ESIC over match-fixing allegations*",
+      "link": "/news/37072/ex-godsent-player-joel-suspended-by-esic-over-match-fixing-allegations"
+    },
+    {
+      "name": "Cloud9 clinch final BLAST Fall Showdown spot",
+      "link": "/news/37061/cloud9-clinch-final-blast-fall-showdown-spot"
+    },
+    {
+      "name": "HooXi is again a go-to despite +$10K price adjustment in EPL Group D fantasy",
+      "link": "/news/37060/hooxi-is-again-a-go-to-despite-10k-price-adjustment-in-epl-group-d-fantasy"
+    },
+    {
+      "name": "MOUZ miss out on BLAST Showdown after losses to two sub-top-50 teams",
+      "link": "/news/37050/mouz-miss-out-on-blast-showdown-after-losses-to-two-sub-top-50-teams"
+    },
+    {
+      "name": "Monte, MIBR, OG among teams taking part in CCT Online Finals 3; BESTIA snubbed",
+      "link": "/news/37047/monte-mibr-og-among-teams-taking-part-in-cct-online-finals-3-bestia-snubbed"
+    },
+    {
+      "name": "Cloud9, MOUZ favorites in last BLAST Showdown qualifiers",
+      "link": "/news/37044/cloud9-mouz-favorites-in-last-blast-showdown-qualifiers"
+    },
+    {
+      "name": "s1mple, ropz, both, or neither: the user base is equally split in EPL Group C fantasy",
+      "link": "/news/37034/s1mple-ropz-both-or-neither-the-user-base-is-equally-split-in-epl-group-c-fantasy"
+    },
+    {
+      "name": "EPL Group C: Three facts and quotes from each team",
+      "link": "/news/37031/epl-group-c-three-facts-and-quotes-from-each-team"
+    },
+    {
+      "name": "Monte maul MIBR to grab EPL playoff berth",
+      "link": "/news/37019/monte-maul-mibr-to-grab-epl-playoff-berth"
+    },
+    {
+      "name": "ESL Pro League Group B highlights",
+      "link": "/news/36994/esl-pro-league-group-b-highlights"
+    },
+    {
+      "name": "ENCE defeat BIG to claim top seed in Group B",
+      "link": "/news/37017/ence-defeat-big-to-claim-top-seed-in-group-b"
+    },
+    {
+      "name": "MIBR knock Evil Geniuses out in Malta, advance to last chance bracket final",
+      "link": "/news/37015/mibr-knock-evil-geniuses-out-in-malta-advance-to-last-chance-bracket-final"
+    },
+    {
+      "name": "Monte eliminate Heroic from EPL group stage",
+      "link": "/news/37014/monte-eliminate-heroic-from-epl-group-stage"
+    },
+    {
+      "name": "EG eliminate Rooster from EPL",
+      "link": "/news/37012/eg-eliminate-rooster-from-epl"
+    },
+    {
+      "name": "MOUZ put Heroic on brink of elimination at EPL",
+      "link": "/news/37010/mouz-put-heroic-on-brink-of-elimination-at-epl"
+    },
+    {
+      "name": "MIBR send Monte to Last Chance bracket in Malta",
+      "link": "/news/37008/mibr-send-monte-to-last-chance-bracket-in-malta"
+    },
+    {
+      "name": "ENCE survive MIBR scare to clinch EPL playoff berth",
+      "link": "/news/37007/ence-survive-mibr-scare-to-clinch-epl-playoff-berth"
+    },
+    {
+      "name": "Monte survive Rooster in Group B lower bracket",
+      "link": "/news/37003/monte-survive-rooster-in-group-b-lower-bracket"
+    },
+    {
+      "name": "BIG defeat Monte in EPL group opener",
+      "link": "/news/36997/big-defeat-monte-in-epl-group-opener"
+    },
+    {
+      "name": "Heroic trounce Rooster in EPL Group B opener",
+      "link": "/news/36996/heroic-trounce-rooster-in-epl-group-b-opener"
+    },
+    {
+      "name": "EPL Group B fantasy is about to start",
+      "link": "/news/36993/epl-group-b-fantasy-is-about-to-start"
+    },
+    {
+      "name": "ESL Pro League Group B preview",
+      "link": "/news/36990/esl-pro-league-group-b-preview"
+    },
+    {
+      "name": "Woro2k: \"I'm never tired of playing officials, I could play three matches a day\"",
+      "link": "/news/36988/woro2k-im-never-tired-of-playing-officials-i-could-play-three-matches-a-day"
+    },
+    {
+      "name": "ESL Pro League Group A preview",
+      "link": "/news/36947/esl-pro-league-group-a-preview"
+    },
+    {
+      "name": "ESL Pro League Season 18 teams, format, schedule, talent, prizes",
+      "link": "/news/36941/esl-pro-league-season-18-teams-format-schedule-talent-prizes"
+    },
+    {
+      "name": "BIG beat Monte to win CCT North Europe Series 7",
+      "link": "/news/36938/big-beat-monte-to-win-cct-north-europe-series-7"
+    },
+    {
+      "name": "00NATION claim Pinnacle Cup V title over FURIA",
+      "link": "/news/36937/00nation-claim-pinnacle-cup-v-title-over-furia"
+    },
+    {
+      "name": "Complexity secure final IEM Sydney spot",
+      "link": "/news/36934/complexity-secure-final-iem-sydney-spot"
+    },
+    {
+      "name": "Lynn Vision edge past 5yclone to qualify for IEM Sydney",
+      "link": "/news/36932/lynn-vision-edge-past-5yclone-to-qualify-for-iem-sydney"
+    },
+    {
+      "name": "BetBoom claim IEM Sydney berth",
+      "link": "/news/36931/betboom-claim-iem-sydney-berth"
+    },
+    {
+      "name": "Apeks qualify for IEM Sydney",
+      "link": "/news/36928/apeks-qualify-for-iem-sydney"
+    },
+    {
+      "name": "VERTEX qualify for IEM Sydney over LFO",
+      "link": "/news/36920/vertex-qualify-for-iem-sydney-over-lfo"
+    },
+    {
+      "name": "PARI Dunav Party among Fantasy games about to start",
+      "link": "/news/36917/pari-dunav-party-among-fantasy-games-about-to-start"
+    },
+    {
+      "name": "Opening matchups for ESL Pro League Season 18 announced",
+      "link": "/news/36914/opening-matchups-for-esl-pro-league-season-18-announced"
+    },
+    {
+      "name": "Space complete underdog run to win CCT East Europe Series 1",
+      "link": "/news/36911/space-complete-underdog-run-to-win-cct-east-europe-series-1"
+    },
+    {
+      "name": "Astralis, FURIA headline Pinnacle Cup V playoffs as bracket is set",
+      "link": "/news/36904/astralis-furia-headline-pinnacle-cup-v-playoffs-as-bracket-is-set"
+    },
+    {
+      "name": "Gamers8 teams, format, schedule, talent, prizes",
+      "link": "/news/36869/gamers8-teams-format-schedule-talent-prizes"
+    },
+    {
+      "name": "MOUZ defeat BIG to win $20,000 prize in Thunderpick qualifier",
+      "link": "/news/36865/mouz-defeat-big-to-win-20000-prize-in-thunderpick-qualifier"
+    },
+    {
+      "name": "BIG, MOUZ qualify for Thunderpick World Championship",
+      "link": "/news/36861/big-mouz-qualify-for-thunderpick-world-championship"
+    },
+    {
+      "name": "Fantasy games for Gamers8, CCT Central Europe 7 Playoffs open to play",
+      "link": "/news/36860/fantasy-games-for-gamers8-cct-central-europe-7-playoffs-open-to-play"
+    },
+    {
+      "name": "BetBoom, Victory Zigzag secure IEM Sydney closed qualifier spots; FURIA, Spirit lose out",
+      "link": "/news/36854/betboom-victory-zigzag-secure-iem-sydney-closed-qualifier-spots-furia-spirit-lose-out"
+    },
+    {
+      "name": "IEM Sydney invites revealed",
+      "link": "/news/36843/iem-sydney-invites-revealed"
+    },
+    {
+      "name": "Ax1Le returns to Cloud9 for IEM Cologne playoffs",
+      "link": "/news/36806/ax1le-returns-to-cloud9-for-iem-cologne-playoffs"
+    },
+    {
+      "name": "electroNic: \"I've never seen a guy who works as much as sh1ro\"",
+      "link": "/news/36800/electronic-ive-never-seen-a-guy-who-works-as-much-as-sh1ro"
+    },
+    {
+      "name": "TeSeS: \"Trash talk is a part of every sport\"",
+      "link": "/news/36783/teses-trash-talk-is-a-part-of-every-sport"
+    },
+    {
+      "name": "The biggest stories and plays from day three of the IEM Cologne group stage",
+      "link": "/news/36788/the-biggest-stories-and-plays-from-day-three-of-the-iem-cologne-group-stage"
+    },
+    {
+      "name": "sh1ro stars as Cloud9 oust Monte from IEM Cologne",
+      "link": "/news/36785/sh1ro-stars-as-cloud9-oust-monte-from-iem-cologne"
+    },
+    {
+      "name": "The biggest stories and plays from day two of the IEM Cologne group stage",
+      "link": "/news/36771/the-biggest-stories-and-plays-from-day-two-of-the-iem-cologne-group-stage"
+    },
+    {
+      "name": "Heroic make IEM Cologne playoffs with win over Monte",
+      "link": "/news/36769/heroic-make-iem-cologne-playoffs-with-win-over-monte"
+    },
+    {
+      "name": "ENCE secure first IEM Cologne playoff spot over fnatic",
+      "link": "/news/36765/ence-secure-first-iem-cologne-playoff-spot-over-fnatic"
+    },
+    {
+      "name": "Cloud9 eliminate 9INE from IEM Cologne",
+      "link": "/news/36764/cloud9-eliminate-9ine-from-iem-cologne"
+    },
+    {
+      "name": "Heroic fend off TheMongolz to earn first win at IEM Cologne",
+      "link": "/news/36758/heroic-fend-off-themongolz-to-earn-first-win-at-iem-cologne"
+    },
+    {
+      "name": "volt: \"GamerLegion have a better plan for the future compared to what we had in ITB\"",
+      "link": "/news/36750/volt-gamerlegion-have-a-better-plan-for-the-future-compared-to-what-we-had-in-itb"
+    },
+    {
+      "name": "Monte breeze past new-look GamerLegion in IEM Cologne group stage opener",
+      "link": "/news/36749/monte-breeze-past-new-look-gamerlegion-in-iem-cologne-group-stage-opener"
+    },
+    {
+      "name": "hasteka goes for $143K in IEM Cologne group stage Fantasy game",
+      "link": "/news/36746/hasteka-goes-for-143k-in-iem-cologne-group-stage-fantasy-game"
+    },
+    {
+      "name": "The biggest stories and plays from the IEM Cologne Play-In",
+      "link": "/news/36744/the-biggest-stories-and-plays-from-the-iem-cologne-play-in"
+    },
+    {
+      "name": "sdy: \"Now we have more structure, I can rely on people not dying when they don't need to\"",
+      "link": "/news/36731/sdy-now-we-have-more-structure-i-can-rely-on-people-not-dying-when-they-dont-need-to"
+    },
+    {
+      "name": "Monte beat FURIA to advance to IEM Cologne group stage",
+      "link": "/news/36728/monte-beat-furia-to-advance-to-iem-cologne-group-stage"
+    },
+    {
+      "name": "VINI: \"Being IGL means a lot of new things are happening\"",
+      "link": "/news/36725/vini-being-igl-means-a-lot-of-new-things-are-happening"
+    },
+    {
+      "name": "Imperial send Grayhound packing from Cologne",
+      "link": "/news/36724/imperial-send-grayhound-packing-from-cologne"
+    },
+    {
+      "name": "Into the Breach exit IEM Cologne Play-In at the hands of TheMongolz",
+      "link": "/news/36718/into-the-breach-exit-iem-cologne-play-in-at-the-hands-of-themongolz"
+    },
+    {
+      "name": "arT: \"We're putting FalleN in some spots where he can be more aggressive\"",
+      "link": "/news/36712/art-were-putting-fallen-in-some-spots-where-he-can-be-more-aggressive"
+    },
+    {
+      "name": "Astralis, Monte pick up opening wins in Cologne",
+      "link": "/news/36710/astralis-monte-pick-up-opening-wins-in-cologne"
+    },
+    {
+      "name": "IEM Cologne teams, format, schedule, talent, prizes",
+      "link": "/news/36697/iem-cologne-teams-format-schedule-talent-prizes"
+    },
+    {
+      "name": "alexsomfan becomes new Astralis Talent coach",
+      "link": "/news/36696/alexsomfan-becomes-new-astralis-talent-coach"
+    },
+    {
+      "name": "Eternal Fire, ORKS clinch final ESL Pro League Season 18 slots",
+      "link": "/news/36667/eternal-fire-orks-clinch-final-esl-pro-league-season-18-slots"
+    },
+    {
+      "name": "IEM Cologne group distribution and opening matchups revealed",
+      "link": "/news/36652/iem-cologne-group-distribution-and-opening-matchups-revealed"
+    },
+    {
+      "name": "9z qualify for ESL Pro League Season 18",
+      "link": "/news/36636/9z-qualify-for-esl-pro-league-season-18"
+    },
+    {
+      "name": "Monte sign br0",
+      "link": "/news/36634/monte-sign-br0"
+    },
+    {
+      "name": "Rooster qualify for ESL Pro League Season 18",
+      "link": "/news/36629/rooster-qualify-for-esl-pro-league-season-18"
+    },
+    {
+      "name": "OG replace FORZE at IEM Cologne Play-in",
+      "link": "/news/36627/og-replace-forze-at-iem-cologne-play-in"
+    },
+    {
+      "name": "paiN announce zevy departure",
+      "link": "/news/36610/pain-announce-zevy-departure"
+    },
+    {
+      "name": "Complexity to replace paiN at IEM Cologne Play-in",
+      "link": "/news/36601/complexity-to-replace-pain-at-iem-cologne-play-in"
+    },
+    {
+      "name": "Team ranking: June 2023",
+      "link": "/news/36581/team-ranking-june-2023"
+    },
+    {
+      "name": "ESL Pro League Season 18 groups set",
+      "link": "/news/36528/esl-pro-league-season-18-groups-set"
+    },
+    {
+      "name": "Official: Falcons announce lauNX, mhL, BOROS additions",
+      "link": "/news/36502/official-falcons-announce-launx-mhl-boros-additions"
+    },
+    {
+      "name": "Media: FalleN chooses FURIA as negotiations begin",
+      "link": "/news/36501/media-fallen-chooses-furia-as-negotiations-begin"
+    },
+    {
+      "name": "Free agents and transfer-listed players of the 2023 off-season",
+      "link": "/news/36487/free-agents-and-transfer-listed-players-of-the-2023-off-season"
+    },
+    {
+      "name": "Sources: Falcons sign mhL, lauNX; target BOROS",
+      "link": "/news/36488/sources-falcons-sign-mhl-launx-target-boros"
+    },
+    {
+      "name": "ESL confirm IEM Cologne invites",
+      "link": "/news/36478/esl-confirm-iem-cologne-invites"
+    },
+    {
+      "name": "Grayhound qualify for ESL Pro League Season 18",
+      "link": "/news/36466/grayhound-qualify-for-esl-pro-league-season-18"
+    },
+    {
+      "name": "sdy to miss Monte's upcoming matches, Marix to step in*",
+      "link": "/news/36427/sdy-to-miss-montes-upcoming-matches-marix-to-step-in"
+    },
+    {
+      "name": "GamerLegion, Apeks join Gamers8 team list",
+      "link": "/news/36428/gamerlegion-apeks-join-gamers8-team-list"
+    },
+    {
+      "name": "Is the Challengers Stage buff real?",
+      "link": "/news/36389/is-the-challengers-stage-buff-real"
+    },
+    {
+      "name": "Endpoint part ways with Fessor",
+      "link": "/news/36405/endpoint-part-ways-with-fessor"
+    },
+    {
+      "name": "Apeks triumph in tight battle with Spirit Academy to qualify for ESL Pro League",
+      "link": "/news/36371/apeks-triumph-in-tight-battle-with-spirit-academy-to-qualify-for-esl-pro-league"
+    },
+    {
+      "name": "nawwk shines as Apeks advance to ESL Challenger League S45 grand final over Monte",
+      "link": "/news/36367/nawwk-shines-as-apeks-advance-to-esl-challenger-league-s45-grand-final-over-monte"
+    },
+    {
+      "name": "ECSTATIC qualify for ESL Challenger Katowice",
+      "link": "/news/36349/ecstatic-qualify-for-esl-challenger-katowice"
+    },
+    {
+      "name": "Monte, GamerLegion, and Apeks climb into top 10 after Paris Major results",
+      "link": "/news/36348/monte-gamerlegion-and-apeks-climb-into-top-10-after-paris-major-results"
+    },
+    {
+      "name": "GamerLegion seek to squash Vitality's party in Paris",
+      "link": "/news/36339/gamerlegion-seek-to-squash-vitalitys-party-in-paris"
+    },
+    {
+      "name": "GamerLegion make it to Paris Major semi-final over Monte",
+      "link": "/news/36328/gamerlegion-make-it-to-paris-major-semi-final-over-monte"
+    },
+    {
+      "name": "cadiaN: \"The crowd can cheer for who they want, we're just going to play and win\"",
+      "link": "/news/36324/cadian-the-crowd-can-cheer-for-who-they-want-were-just-going-to-play-and-win"
+    },
+    {
+      "name": "Heroic eliminate FaZe to secure semi-final berth in Paris",
+      "link": "/news/36323/heroic-eliminate-faze-to-secure-semi-final-berth-in-paris"
+    },
+    {
+      "name": "HLTV Confirmed live with audience from Espot Paris with shox, sdy, CYPHER",
+      "link": "/news/36315/hltv-confirmed-live-with-audience-from-espot-paris-with-shox-sdy-cypher"
+    },
+    {
+      "name": "Bracket set for the BLAST.tv Paris Major playoffs: Heroic take on FaZe in quarters",
+      "link": "/news/36312/bracket-set-for-the-blasttv-paris-major-playoffs-heroic-take-on-faze-in-quarters"
+    },
+    {
+      "name": "Into the Breach beat fnatic to secure Major playoffs spot",
+      "link": "/news/36308/into-the-breach-beat-fnatic-to-secure-major-playoffs-spot"
+    },
+    {
+      "name": "FaZe eliminate NAVI and clinch Paris Major playoffs spot",
+      "link": "/news/36306/faze-eliminate-navi-and-clinch-paris-major-playoffs-spot"
+    },
+    {
+      "name": "The biggest stories and plays from day three of BLAST.tv Paris Major Legends Stage",
+      "link": "/news/36298/the-biggest-stories-and-plays-from-day-three-of-blasttv-paris-major-legends-stage"
+    },
+    {
+      "name": "Paris Major Legends Stage round 5 matchups decided",
+      "link": "/news/36303/paris-major-legends-stage-round-5-matchups-decided"
+    },
+    {
+      "name": "Woro2k: \"First we need to believe and after that you can do everything\"",
+      "link": "/news/36297/woro2k-first-we-need-to-believe-and-after-that-you-can-do-everything"
+    },
+    {
+      "name": "Monte maul NAVI to secure BLAST Paris Major playoff berth",
+      "link": "/news/36295/monte-maul-navi-to-secure-blast-paris-major-playoff-berth"
+    },
+    {
+      "name": "The biggest stories and plays from day two of the BLAST.tv Paris Major Legends Stage",
+      "link": "/news/36286/the-biggest-stories-and-plays-from-day-two-of-the-blasttv-paris-major-legends-stage"
+    },
+    {
+      "name": "Paris Major Legends Stage round 4 matchups determined",
+      "link": "/news/36289/paris-major-legends-stage-round-4-matchups-determined"
+    },
+    {
+      "name": "ZywOo: \"When I play in front of the French crowd it will be the best feeling\"",
+      "link": "/news/36284/zywoo-when-i-play-in-front-of-the-french-crowd-it-will-be-the-best-feeling"
+    },
+    {
+      "name": "Vitality earn Paris Major playoff berth over Monte",
+      "link": "/news/36283/vitality-earn-paris-major-playoff-berth-over-monte"
+    },
+    {
+      "name": "Into the Breach claim another upset to close Legends Stage 1-1 matches",
+      "link": "/news/36282/into-the-breach-claim-another-upset-to-close-legends-stage-1-1-matches"
+    },
+    {
+      "name": "The biggest stories and plays from day one of the BLAST.tv Paris Major Legends Stage",
+      "link": "/news/36273/the-biggest-stories-and-plays-from-day-one-of-the-blasttv-paris-major-legends-stage"
+    },
+    {
+      "name": "G2 vs. FURIA elimination series headlines Legends Stage round 3 matches",
+      "link": "/news/36277/g2-vs-furia-elimination-series-headlines-legends-stage-round-3-matches"
+    },
+    {
+      "name": "FURIA in Paris: Zero T-side rounds after two maps",
+      "link": "/news/36274/furia-in-paris-zero-t-side-rounds-after-two-maps"
+    },
+    {
+      "name": "Monte, Heroic, Vitality move into 2-0 pool",
+      "link": "/news/36272/monte-heroic-vitality-move-into-2-0-pool"
+    },
+    {
+      "name": "Paris Major Legends Stage round 2 matchups set",
+      "link": "/news/36268/paris-major-legends-stage-round-2-matchups-set"
+    },
+    {
+      "name": "Monte punish FURIA’s slow start to continue impressive form",
+      "link": "/news/36265/monte-punish-furias-slow-start-to-continue-impressive-form"
+    },
+    {
+      "name": "KSCERATO on FURIA's new style: \"I like to play like this because I'm not a guy who goes aggressive so much\"",
+      "link": "/news/36261/kscerato-on-furias-new-style-i-like-to-play-like-this-because-im-not-a-guy-who-goes-aggressive-so-much"
+    },
+    {
+      "name": "BLAST.tv Paris Major 2023 Legends Stage Fantasy game open to play",
+      "link": "/news/36260/blasttv-paris-major-2023-legends-stage-fantasy-game-open-to-play"
+    },
+    {
+      "name": "DemQQ: \"Our goal is to make the playoffs and show what we can do\"",
+      "link": "/news/36253/demqq-our-goal-is-to-make-the-playoffs-and-show-what-we-can-do"
+    },
+    {
+      "name": "The biggest stories and plays from day four of BLAST.tv Paris Major",
+      "link": "/news/36252/the-biggest-stories-and-plays-from-day-four-of-blasttv-paris-major"
+    },
+    {
+      "name": "Liquid breeze past Grayhound to qualify for Legends Stage",
+      "link": "/news/36255/liquid-breeze-past-grayhound-to-qualify-for-legends-stage"
+    },
+    {
+      "name": "kRaSnaL: \"FORZE wrote something like, 'what're they doing, they're only running,' but suddenly they are running to airport and we're in Legends\"",
+      "link": "/news/36254/krasnal-forze-wrote-something-like-whatre-they-doing-theyre-only-running-but-suddenly-they-are-running-to-airport-and-were-in-legends"
+    },
+    {
+      "name": "sdy shines as Monte secure penultimate Legends Stage spot over paiN",
+      "link": "/news/36251/sdy-shines-as-monte-secure-penultimate-legends-stage-spot-over-pain"
+    },
+    {
+      "name": "GamerLegion send FORZE home; secure Legends Stage spot",
+      "link": "/news/36249/gamerlegion-send-forze-home-secure-legends-stage-spot"
+    },
+    {
+      "name": "The biggest stories and plays from day three of the BLAST.tv Paris Major",
+      "link": "/news/36242/the-biggest-stories-and-plays-from-day-three-of-the-blasttv-paris-major"
+    },
+    {
+      "name": "Paris Major Challengers Stage round 5 matches set",
+      "link": "/news/36245/paris-major-challengers-stage-round-5-matches-set"
+    },
+    {
+      "name": "rain on retirement rumors: \"I'm not going anywhere\"",
+      "link": "/news/36243/rain-on-retirement-rumors-im-not-going-anywhere"
+    },
+    {
+      "name": "rain dazzles FORZE on Overpass to earn FaZe a Legends Stage berth",
+      "link": "/news/36241/rain-dazzles-forze-on-overpass-to-earn-faze-a-legends-stage-berth"
+    },
+    {
+      "name": "Liquid demolish Complexity to stay alive in Paris",
+      "link": "/news/36239/liquid-demolish-complexity-to-stay-alive-in-paris"
+    },
+    {
+      "name": "Monte eliminate TheMongolz from the Paris Major",
+      "link": "/news/36237/monte-eliminate-themongolz-from-the-paris-major"
+    },
+    {
+      "name": "The biggest stories and plays from day two of the BLAST.tv Paris Major",
+      "link": "/news/36228/the-biggest-stories-and-plays-from-day-two-of-the-blasttv-paris-major"
+    },
+    {
+      "name": "Paris Major Challengers Stage round 4 matches determined",
+      "link": "/news/36234/paris-major-challengers-stage-round-4-matches-determined"
+    },
+    {
+      "name": "Jerry on Monte revenge: \"Here in a higher stage we are over them, so I'm feeling pretty good\"",
+      "link": "/news/36225/jerry-on-monte-revenge-here-in-a-higher-stage-we-are-over-them-so-im-feeling-pretty-good"
+    },
+    {
+      "name": "NIP close in on Legends Stage berth as 1-1 pool concludes",
+      "link": "/news/36224/nip-close-in-on-legends-stage-berth-as-1-1-pool-concludes"
+    },
+    {
+      "name": "The biggest stories and plays from day one of the BLAST.tv Paris Major",
+      "link": "/news/36213/the-biggest-stories-and-plays-from-day-one-of-the-blasttv-paris-major"
+    },
+    {
+      "name": "Matchups determined for Paris Major Challengers Stage round 3",
+      "link": "/news/36218/matchups-determined-for-paris-major-challengers-stage-round-3"
+    },
+    {
+      "name": "Liquid and MOUZ relegated to 0-2 pool as first day in Paris concludes",
+      "link": "/news/36219/liquid-and-mouz-relegated-to-0-2-pool-as-first-day-in-paris-concludes"
+    },
+    {
+      "name": "sdy: \"Overall I was already mid-round calling a lot before we switched the roles\"",
+      "link": "/news/36217/sdy-overall-i-was-already-mid-round-calling-a-lot-before-we-switched-the-roles"
+    },
+    {
+      "name": "Favorites deliver: FaZe and G2 enter qualification matches on Paris Major day one",
+      "link": "/news/36214/favorites-deliver-faze-and-g2-enter-qualification-matches-on-paris-major-day-one"
+    },
+    {
+      "name": "Paris Major Challengers Stage round 2 matchups set",
+      "link": "/news/36211/paris-major-challengers-stage-round-2-matchups-set"
+    },
+    {
+      "name": "Twistzz: \"I'm just happy to be here because people say we shouldn't even be here\"",
+      "link": "/news/36208/twistzz-im-just-happy-to-be-here-because-people-say-we-shouldnt-even-be-here"
+    },
+    {
+      "name": "FaZe survive Monte scare to get BLAST Paris Major underway",
+      "link": "/news/36206/faze-survive-monte-scare-to-get-blast-paris-major-underway"
+    },
+    {
+      "name": "NertZ, Israel's latest sensation, is living a dream as he gears up for his first Major",
+      "link": "/news/36203/nertz-israels-latest-sensation-is-living-a-dream-as-he-gears-up-for-his-first-major"
+    },
+    {
+      "name": "karrigan: \"We have to break all of the records and make sure CS:GO goes out with a bang\"",
+      "link": "/news/36198/karrigan-we-have-to-break-all-of-the-records-and-make-sure-csgo-goes-out-with-a-bang"
+    },
+    {
+      "name": "After withdrawing from competition 9 months ago, Apeks show no signs of slowing down",
+      "link": "/news/36181/after-withdrawing-from-competition-9-months-ago-apeks-show-no-signs-of-slowing-down"
+    },
+    {
+      "name": "BLAST Paris Major teams, schedule, talent, prizes",
+      "link": "/news/36194/blast-paris-major-teams-schedule-talent-prizes"
+    },
+    {
+      "name": "BOROS proved doubters wrong at the RMR, now he's taking aim at the Major",
+      "link": "/news/36192/boros-proved-doubters-wrong-at-the-rmr-now-hes-taking-aim-at-the-major"
+    },
+    {
+      "name": "Visualized: Every team at the Paris Major",
+      "link": "/news/36185/visualized-every-team-at-the-paris-major"
+    },
+    {
+      "name": "lmbt to miss Paris Major",
+      "link": "/news/36193/lmbt-to-miss-paris-major"
+    },
+    {
+      "name": "SAW best ENCE in Brazy Party opening round",
+      "link": "/news/36157/saw-best-ence-in-brazy-party-opening-round"
+    },
+    {
+      "name": "Academy teams head to the Arctic Circle for Heroes of Lofoten",
+      "link": "/news/36150/academy-teams-head-to-the-arctic-circle-for-heroes-of-lofoten"
+    },
+    {
+      "name": "Heroic rise to No. 1 in world rankings",
+      "link": "/news/36143/heroic-rise-to-no-1-in-world-rankings"
+    },
+    {
+      "name": "Cloud9 lock in semi-final berth at IEM Rio; FURIA to start from quarter-finals",
+      "link": "/news/36120/cloud9-lock-in-semi-final-berth-at-iem-rio-furia-to-start-from-quarter-finals"
+    },
+    {
+      "name": "Spinx dismantles FaZe to put Vitality within reach of IEM Rio playoffs",
+      "link": "/news/36113/spinx-dismantles-faze-to-put-vitality-within-reach-of-iem-rio-playoffs"
+    },
+    {
+      "name": "All 24 Paris Major-qualifying moments in photos",
+      "link": "/news/36080/all-24-paris-major-qualifying-moments-in-photos"
+    },
+    {
+      "name": "BLAST Paris Major team list complete; opening matchups set",
+      "link": "/news/36073/blast-paris-major-team-list-complete-opening-matchups-set"
+    },
+    {
+      "name": "FaZe best Cloud9 to secure final Paris Major spot",
+      "link": "/news/36072/faze-best-cloud9-to-secure-final-paris-major-spot"
+    },
+    {
+      "name": "EU RMR B and LCQ: Day five as it happened",
+      "link": "/news/36069/eu-rmr-b-and-lcq-day-five-as-it-happened"
+    },
+    {
+      "name": "Vitality beat Monte to round out BLAST.tv Paris Major Legends list",
+      "link": "/news/36070/vitality-beat-monte-to-round-out-blasttv-paris-major-legends-list"
+    },
+    {
+      "name": "Biggest stories and top plays from day 8 of Paris Major qualifiers",
+      "link": "/news/36066/biggest-stories-and-top-plays-from-day-8-of-paris-major-qualifiers"
+    },
+    {
+      "name": "Cloud9, FaZe, and BIG set to play for last Paris Major spot on last day of qualifiers",
+      "link": "/news/36067/cloud9-faze-and-big-set-to-play-for-last-paris-major-spot-on-last-day-of-qualifiers"
+    },
+    {
+      "name": "EU RMR B day four & LCQ day one: As it happened",
+      "link": "/news/36053/eu-rmr-b-day-four-lcq-day-one-as-it-happened"
+    },
+    {
+      "name": "Europe RMR Last Chance Qualifier matchups decided",
+      "link": "/news/36060/europe-rmr-last-chance-qualifier-matchups-decided"
+    },
+    {
+      "name": "ENCE secure penultimate Paris Major spot; Cloud9 go to last-chance qualifier",
+      "link": "/news/36061/ence-secure-penultimate-paris-major-spot-cloud9-go-to-last-chance-qualifier"
+    },
+    {
+      "name": "Ninjas in Pyjamas secure spot at the BLAST Paris Major",
+      "link": "/news/36056/ninjas-in-pyjamas-secure-spot-at-the-blast-paris-major"
+    },
+    {
+      "name": "FORZE beat Aurora to secure BLAST.tv Paris Major spot",
+      "link": "/news/36055/forze-beat-aurora-to-secure-blasttv-paris-major-spot"
+    },
+    {
+      "name": "jks: \"When we play super well we just have to back ourselves and say that we are No. 1\"",
+      "link": "/news/36054/jks-when-we-play-super-well-we-just-have-to-back-ourselves-and-say-that-we-are-no-1"
+    },
+    {
+      "name": "Biggest stories and top plays from day 7 of Paris Major qualifiers",
+      "link": "/news/36052/biggest-stories-and-top-plays-from-day-7-of-paris-major-qualifiers"
+    },
+    {
+      "name": "Europe RMR B round 5 matches set; Cloud9 and ENCE set to clash for Major spot",
+      "link": "/news/36051/europe-rmr-b-round-5-matches-set-cloud9-and-ence-set-to-clash-for-major-spot"
+    },
+    {
+      "name": "lmbt: \"Nothing could affect us because we knew who's standing there in the front lines. We're doing this for them\"",
+      "link": "/news/36047/lmbt-nothing-could-affect-us-because-we-knew-whos-standing-there-in-the-front-lines-were-doing-this-for-them"
+    },
+    {
+      "name": "G2 defeat Cloud9 to secure Paris Major berth",
+      "link": "/news/36050/g2-defeat-cloud9-to-secure-paris-major-berth"
+    },
+    {
+      "name": "EU RMR B: Day three as it happened",
+      "link": "/news/36041/eu-rmr-b-day-three-as-it-happened"
+    },
+    {
+      "name": "Vitality qualify for BLAST Paris Major",
+      "link": "/news/36048/vitality-qualify-for-blast-paris-major"
+    },
+    {
+      "name": "Monte earn BLAST Paris Major berth over FORZE",
+      "link": "/news/36046/monte-earn-blast-paris-major-berth-over-forze"
+    },
+    {
+      "name": "ENCE beat 500 to keep Major hopes alive",
+      "link": "/news/36044/ence-beat-500-to-keep-major-hopes-alive"
+    },
+    {
+      "name": "Biggest stories and top plays from day 6 of Paris Major qualifiers",
+      "link": "/news/36038/biggest-stories-and-top-plays-from-day-6-of-paris-major-qualifiers"
+    },
+    {
+      "name": "cadiaN on RMRs: \"If you come here to not fuck it up, you're already one step behind\"",
+      "link": "/news/36034/cadian-on-rmrs-if-you-come-here-to-not-fuck-it-up-youre-already-one-step-behind"
+    },
+    {
+      "name": "Astralis-NIP to face in elimination game as round 4 matchups for Europe RMR B set",
+      "link": "/news/36035/astralis-nip-to-face-in-elimination-game-as-round-4-matchups-for-europe-rmr-b-set"
+    },
+    {
+      "name": "EU RMR B: Day two as it happened",
+      "link": "/news/36025/eu-rmr-b-day-two-as-it-happened"
+    },
+    {
+      "name": "Heroic qualify for BLAST Paris Major",
+      "link": "/news/36032/heroic-qualify-for-blast-paris-major"
+    },
+    {
+      "name": "SunPayus: \"The EPL honeymoon died down and now it's more about the work we put in\"",
+      "link": "/news/36030/sunpayus-the-epl-honeymoon-died-down-and-now-its-more-about-the-work-we-put-in"
+    },
+    {
+      "name": "Astralis eliminate Spirit from Paris Major contention",
+      "link": "/news/36031/astralis-eliminate-spirit-from-paris-major-contention"
+    },
+    {
+      "name": "iNation eliminated by ENCE from Europe RMR B",
+      "link": "/news/36029/ination-eliminated-by-ence-from-europe-rmr-b"
+    },
+    {
+      "name": "Biggest stories and top plays from day 5 of Paris Major qualifiers",
+      "link": "/news/36023/biggest-stories-and-top-plays-from-day-5-of-paris-major-qualifiers"
+    },
+    {
+      "name": "Round 3 matches confirmed for Europe RMR B",
+      "link": "/news/36022/round-3-matches-confirmed-for-europe-rmr-b"
+    },
+    {
+      "name": "EU RMR B: Day one as it happened",
+      "link": "/news/36009/eu-rmr-b-day-one-as-it-happened"
+    },
+    {
+      "name": "ENCE and Spirit on verge of elimination from Europe RMR B",
+      "link": "/news/36020/ence-and-spirit-on-verge-of-elimination-from-europe-rmr-b"
+    },
+    {
+      "name": "9INE, Vitality, Heroic join 2-0 pool at EU RMR B",
+      "link": "/news/36018/9ine-vitality-heroic-join-2-0-pool-at-eu-rmr-b"
+    },
+    {
+      "name": "sdy: \"We told BOROS: 'nafany plays con, you have two legs, go win'\"",
+      "link": "/news/36017/sdy-we-told-boros-nafany-plays-con-you-have-two-legs-go-win"
+    },
+    {
+      "name": "Monte one win away from BLAST Paris Major",
+      "link": "/news/36016/monte-one-win-away-from-blast-paris-major"
+    },
+    {
+      "name": "nawrot: \"It feels good to beat G2 on their best map\"",
+      "link": "/news/36015/nawrot-it-feels-good-to-beat-g2-on-their-best-map"
+    },
+    {
+      "name": "Europe RMR B round 2 matchups determined",
+      "link": "/news/36014/europe-rmr-b-round-2-matchups-determined"
+    },
+    {
+      "name": "Monte defeat ENCE to add to round 1 surprises at the RMR",
+      "link": "/news/36012/monte-defeat-ence-to-add-to-round-1-surprises-at-the-rmr"
+    },
+    {
+      "name": "Europe RMR B in bullet points: Three things to know about each team",
+      "link": "/news/36004/europe-rmr-b-in-bullet-points-three-things-to-know-about-each-team"
+    },
+    {
+      "name": "Main takeaways from official Paris Major RMR rosters",
+      "link": "/news/35918/main-takeaways-from-official-paris-major-rmr-rosters"
+    },
+    {
+      "name": "Monte win CCT Central Europe Series 5",
+      "link": "/news/35892/monte-win-cct-central-europe-series-5"
+    },
+    {
+      "name": "NIP, GODSENT secure final IEM Dallas Europe closed qualifier spots",
+      "link": "/news/35881/nip-godsent-secure-final-iem-dallas-europe-closed-qualifier-spots"
+    },
+    {
+      "name": "MIBR, Monte qualify for ESL Pro League Season 18",
+      "link": "/news/35871/mibr-monte-qualify-for-esl-pro-league-season-18"
+    },
+    {
+      "name": "CCT West Europe 2 playoffs set; BIG headline invite list",
+      "link": "/news/35809/cct-west-europe-2-playoffs-set-big-headline-invite-list"
+    },
+    {
+      "name": "Let us cook upset fnatic in CCT North Europe Series 4",
+      "link": "/news/35793/let-us-cook-upset-fnatic-in-cct-north-europe-series-4"
+    },
+    {
+      "name": "Aurora defeat Bad News Eagles to win CCT South Europe Series 3",
+      "link": "/news/35761/aurora-defeat-bad-news-eagles-to-win-cct-south-europe-series-3"
+    },
+    {
+      "name": "Team lists for RES European Masters Spring events finalized",
+      "link": "/news/35723/team-lists-for-res-european-masters-spring-events-finalized"
+    },
+    {
+      "name": "Endpoint announce Fessor signing",
+      "link": "/news/35708/endpoint-announce-fessor-signing"
+    },
+    {
+      "name": "doto steps down from HAVU",
+      "link": "/news/35690/doto-steps-down-from-havu"
+    },
+    {
+      "name": "500, SAW complete BLAST Paris Major EU RMR team list",
+      "link": "/news/35667/500-saw-complete-blast-paris-major-eu-rmr-team-list"
+    },
+    {
+      "name": "Further six teams advance to Paris Major EU RMR as qualifiers reach last chance stage",
+      "link": "/news/35661/further-six-teams-advance-to-paris-major-eu-rmr-as-qualifiers-reach-last-chance-stage"
+    },
+    {
+      "name": "Astralis, Falcons among next six teams to qualify for Paris Major EU RMR",
+      "link": "/news/35657/astralis-falcons-among-next-six-teams-to-qualify-for-paris-major-eu-rmr"
+    },
+    {
+      "name": "Copenhagen Flames' Major hopes quashed as RMR qualifiers reach round 4",
+      "link": "/news/35650/copenhagen-flames-major-hopes-quashed-as-rmr-qualifiers-reach-round-4"
+    },
+    {
+      "name": "Paris Major EU RMR closed qualifiers reach round three",
+      "link": "/news/35635/paris-major-eu-rmr-closed-qualifiers-reach-round-three"
+    },
+    {
+      "name": "HEET, Eternal Fire headline final eight teams to advance to BLAST.tv EU RMR closed qualifiers",
+      "link": "/news/35617/heet-eternal-fire-headline-final-eight-teams-to-advance-to-blasttv-eu-rmr-closed-qualifiers"
+    },
+    {
+      "name": "nexa steps back from OG's active lineup temporarily",
+      "link": "/news/35616/nexa-steps-back-from-ogs-active-lineup-temporarily"
+    },
+    {
+      "name": "shox to miss BLAST.tv Paris Major as day one of EU RMR open qualifier 2 concludes",
+      "link": "/news/35610/shox-to-miss-blasttv-paris-major-as-day-one-of-eu-rmr-open-qualifier-2-concludes"
+    },
+    {
+      "name": "EYEBALLERS, HONORIS among eight teams to advance to BLAST.tv EU RMR closed qualifiers",
+      "link": "/news/35611/eyeballers-honoris-among-eight-teams-to-advance-to-blasttv-eu-rmr-closed-qualifiers"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "BLAST confirm EU RMR closed qualifier invites & distribution",
+      "link": "/news/35606/blast-confirm-eu-rmr-closed-qualifier-invites-distribution"
+    },
+    {
+      "name": "Valve Regional Ranking list locked ahead of RMR closed qualifier invites",
+      "link": "/news/35598/valve-regional-ranking-list-locked-ahead-of-rmr-closed-qualifier-invites"
+    },
+    {
+      "name": "9INE qualify for IEM Brazil",
+      "link": "/news/35577/9ine-qualify-for-iem-brazil"
+    },
+    {
+      "name": "syrsoN steps down from BIG's starting lineup - Report",
+      "link": "/news/35569/syrson-steps-down-from-bigs-starting-lineup-report"
+    },
+    {
+      "name": "Into the Breach sign new roster featuring Thomas",
+      "link": "/news/35502/into-the-breach-sign-new-roster-featuring-thomas"
+    },
+    {
+      "name": "TaZ's HONORIS among four teams to reach IEM Brazil closed qualifier",
+      "link": "/news/35486/tazs-honoris-among-four-teams-to-reach-iem-brazil-closed-qualifier"
+    },
+    {
+      "name": "lmbt named Monte's head coach",
+      "link": "/news/35394/lmbt-named-montes-head-coach"
+    },
+    {
+      "name": "sdy joins Monte",
+      "link": "/news/35393/sdy-joins-monte"
+    },
+    {
+      "name": "GODSENT announce new roster",
+      "link": "/news/35363/godsent-announce-new-roster"
+    },
+    {
+      "name": "Monte bench Fessor",
+      "link": "/news/35370/monte-bench-fessor"
+    },
+    {
+      "name": "Top 20 players of 2022: Jame (20)",
+      "link": "/news/35314/top-20-players-of-2022-jame-20"
+    },
+    {
+      "name": "Apeks complete roster with kyxsan",
+      "link": "/news/35307/apeks-complete-roster-with-kyxsan"
+    },
+    {
+      "name": "Apeks win ESEA Advanced Season 43",
+      "link": "/news/35257/apeks-win-esea-advanced-season-43"
+    },
+    {
+      "name": "Copenhagen Flames secure CCT South Europe Series 1 title over Monte",
+      "link": "/news/34885/copenhagen-flames-secure-cct-south-europe-series-1-title-over-monte"
+    },
+    {
+      "name": "BOROS benched from Monte",
+      "link": "/news/34805/boros-benched-from-monte"
+    },
+    {
+      "name": "BIG edge past K23 to secure IEM Rio Major spot",
+      "link": "/news/34781/big-edge-past-k23-to-secure-iem-rio-major-spot"
+    },
+    {
+      "name": "Spinx: \"On CT-side Mirage the team wanted me to be kind of an IGL\"",
+      "link": "/news/34770/spinx-on-ct-side-mirage-the-team-wanted-me-to-be-kind-of-an-igl"
+    },
+    {
+      "name": "Illuminar, Monte eliminated from Europe RMR",
+      "link": "/news/34769/illuminar-monte-eliminated-from-europe-rmr"
+    },
+    {
+      "name": "Vitality qualify for Rio Major",
+      "link": "/news/34764/vitality-qualify-for-rio-major"
+    },
+    {
+      "name": "FANTASY and SAW eliminated from Europe RMRs",
+      "link": "/news/34748/fantasy-and-saw-eliminated-from-europe-rmrs"
+    },
+    {
+      "name": "MOUZ, OG move to 2-1 pool; K23 and Falcons with backs against the wall",
+      "link": "/news/34735/mouz-og-move-to-2-1-pool-k23-and-falcons-with-backs-against-the-wall"
+    },
+    {
+      "name": "1WIN upset G2; Monte and Sangal face elimination following day 3 losses",
+      "link": "/news/34734/1win-upset-g2-monte-and-sangal-face-elimination-following-day-3-losses"
+    },
+    {
+      "name": "Monte and OG to 1-1 pool following dominant wins; SAW and Illuminar one loss from elimination",
+      "link": "/news/34715/monte-and-og-to-1-1-pool-following-dominant-wins-saw-and-illuminar-one-loss-from-elimination"
+    },
+    {
+      "name": "Favorites continue to deliver as Outsiders and Vitality go 1-0",
+      "link": "/news/34700/favorites-continue-to-deliver-as-outsiders-and-vitality-go-1-0"
+    },
+    {
+      "name": "IEM Road to Rio RMRs viewer's guide",
+      "link": "/news/34690/iem-road-to-rio-rmrs-viewers-guide"
+    },
+    {
+      "name": "These are the underdogs who will fight the odds at the IEM Rio Europe RMR",
+      "link": "/news/34670/these-are-the-underdogs-who-will-fight-the-odds-at-the-iem-rio-europe-rmr"
+    },
+    {
+      "name": "s1mple bolsters Edward's Team for Kinguin Legends final",
+      "link": "/news/34609/s1mple-bolsters-edwards-team-for-kinguin-legends-final"
+    },
+    {
+      "name": "Endpoint bench CRUC1AL",
+      "link": "/news/34571/endpoint-bench-cruc1al"
+    },
+    {
+      "name": "MIBR edge past 1WIN to win CCT Central Europe Series 1",
+      "link": "/news/34544/mibr-edge-past-1win-to-win-cct-central-europe-series-1"
+    },
+    {
+      "name": "Europe and Asia RMR groups revealed",
+      "link": "/news/34511/europe-and-asia-rmr-groups-revealed"
+    },
+    {
+      "name": "Benched Heroes, GamerLegion through to Europe RMR",
+      "link": "/news/34506/benched-heroes-gamerlegion-through-to-europe-rmr"
+    },
+    {
+      "name": "Astralis, SAW, 1WIN, HEET qualify for Europe RMR",
+      "link": "/news/34500/astralis-saw-1win-heet-qualify-for-europe-rmr"
+    },
+    {
+      "name": "Movistar Riders to miss IEM Rio RMR after falling short in open qualifier",
+      "link": "/news/34487/movistar-riders-to-miss-iem-rio-rmr-after-falling-short-in-open-qualifier"
+    },
+    {
+      "name": "ECSTATIC lock in spot at IEM Rio Europe RMR",
+      "link": "/news/34477/ecstatic-lock-in-spot-at-iem-rio-europe-rmr"
+    },
+    {
+      "name": "Eternal Fire, Sangal, B8, and FANTASY secure Europe RMR spots",
+      "link": "/news/34471/eternal-fire-sangal-b8-and-fantasy-secure-europe-rmr-spots"
+    },
+    {
+      "name": "Apeks and Copenhagen Flames out of IEM Road to Rio Open Qualifier 3",
+      "link": "/news/34462/apeks-and-copenhagen-flames-out-of-iem-road-to-rio-open-qualifier-3"
+    },
+    {
+      "name": "fnatic, forZe, K23, and Monte qualify for Europe RMR",
+      "link": "/news/34456/fnatic-forze-k23-and-monte-qualify-for-europe-rmr"
+    },
+    {
+      "name": "Day one of the European Rio open qualifier ends as final matches are rescheduled",
+      "link": "/news/34398/day-one-of-the-european-rio-open-qualifier-ends-as-final-matches-are-rescheduled"
+    }
+  ]
+}

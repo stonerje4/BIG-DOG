@@ -1,0 +1,44 @@
+# ── Videos ──
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# ── Node modules (reinstall with npm install) ──
+**/node_modules/
+package-lock.json
+
+# ── Python cache ──
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.pyc
+*.pyo
+
+# ── Model binaries (too large, regenerate from pipeline) ──
+*.joblib
+*.pkl
+
+# ── Excel temp / lock files ──
+~$*
+
+# ── Large data directories ──
+storage/
+memories/aasd/
+memories/All CS DATA/flaresolverr/
+memories/All CS DATA/model_outputs/
+memories/All CS DATA/GAMES ALREADY TO EXCEL/
+memories/All CS DATA/Match Data/
+
+# ── Scraped JSON date folders (huge, keep the CSVs alongside them) ──
+memories/All CS DATA/All_Games_Json/[0-9]*/
+
+# ── Misc ──
+.env
+*.log
+.DS_Store
+Thumbs.db
+nul
+
+# ── Claude Code local settings ──
+.claude/

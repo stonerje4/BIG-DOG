@@ -1,0 +1,292 @@
+{
+  "id": 12009,
+  "name": "Permitta",
+  "logo": "https://img-cdn.hltv.org/teamlogo/vHZtmGu5T9miL5KLF_1S1e.png?ixlib=java-2.1.0&w=50&s=f5254450f4e7c2db204ff4a927a58d02",
+  "twitter": "https://www.twitter.com/i/user/1542211022014095360",
+  "country": {
+    "name": "Poland",
+    "code": "PL"
+  },
+  "rank": 57,
+  "players": [
+    {
+      "name": "bnox",
+      "id": 20309,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 320,
+      "type": "Starter"
+    },
+    {
+      "name": "maaryy",
+      "id": 20284,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 315,
+      "type": "Starter"
+    },
+    {
+      "name": "mASKED",
+      "id": 21142,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 320,
+      "type": "Starter"
+    },
+    {
+      "name": "tomiko",
+      "id": 20283,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 141,
+      "type": "Starter"
+    },
+    {
+      "name": "SpavaQu",
+      "id": 24179,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 107,
+      "type": "Starter"
+    },
+    {
+      "id": 15697,
+      "name": "Sidney",
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 320,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    111,
+    79,
+    68,
+    64,
+    59,
+    66,
+    62,
+    62,
+    64,
+    63,
+    61,
+    61,
+    63,
+    58,
+    57,
+    52,
+    52,
+    66,
+    75,
+    78,
+    68,
+    74,
+    83,
+    77,
+    76,
+    76,
+    76,
+    74,
+    77,
+    69,
+    68,
+    59,
+    57
+  ],
+  "news": [
+    {
+      "name": "SAW, Cloud9, SINNERS and Sangal qualify for Europe RMRs",
+      "link": "/news/39681/saw-cloud9-sinners-and-sangal-qualify-for-europe-rmrs"
+    },
+    {
+      "name": "ENCE and TSM in trouble as EU RMR CQ day 1 reaches end",
+      "link": "/news/39675/ence-and-tsm-in-trouble-as-eu-rmr-cq-day-1-reaches-end"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Sangal secure consecutive titles with CCT S2 EU Series 7 victory",
+      "link": "/news/39539/sangal-secure-consecutive-titles-with-cct-s2-eu-series-7-victory"
+    },
+    {
+      "name": "Sangal take down fnatic to bag CCT S2 Europe Series 6 title",
+      "link": "/news/39467/sangal-take-down-fnatic-to-bag-cct-s2-europe-series-6-title"
+    },
+    {
+      "name": "Sashi complete 32-map campaign to qualify for YaLLa Compass 2024",
+      "link": "/news/38900/sashi-complete-32-map-campaign-to-qualify-for-yalla-compass-2024"
+    },
+    {
+      "name": "jL's golden card among most picked as EPL Groups C and D fantasy goes live",
+      "link": "/news/38867/jls-golden-card-among-most-picked-as-epl-groups-c-and-d-fantasy-goes-live"
+    },
+    {
+      "name": "CCT Europe Series 2 group teams revealed",
+      "link": "/news/38856/cct-europe-series-2-group-teams-revealed"
+    },
+    {
+      "name": "CCT Europe Series 1 group teams announced",
+      "link": "/news/38810/cct-europe-series-1-group-teams-announced"
+    },
+    {
+      "name": "Participants withdraw from CSGOEmpire Cup after Major disruption",
+      "link": "/news/38657/participants-withdraw-from-csgoempire-cup-after-major-disruption"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "CSGOEmpire announces $50,000 online tournament",
+      "link": "/news/38624/csgoempire-announces-50000-online-tournament"
+    },
+    {
+      "name": "Compass Spring Contenders teams set",
+      "link": "/news/38051/compass-spring-contenders-teams-set"
+    },
+    {
+      "name": "BIG, FORZE among teams eliminated with 1-3 record from European RMR closed qualifier",
+      "link": "/news/37995/big-forze-among-teams-eliminated-with-1-3-record-from-european-rmr-closed-qualifier"
+    },
+    {
+      "name": "Cloud9, NAVI, more through to EU RMRs; Aurora, SINNERS among teams eliminated",
+      "link": "/news/37993/cloud9-navi-more-through-to-eu-rmrs-aurora-sinners-among-teams-eliminated"
+    },
+    {
+      "name": "PGL Copenhagen EU Closed Qualifiers team list finalized*",
+      "link": "/news/37971/pgl-copenhagen-eu-closed-qualifiers-team-list-finalized"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "9INE rebuild roster around KEi, mynio",
+      "link": "/news/37906/9ine-rebuild-roster-around-kei-mynio"
+    },
+    {
+      "name": "Top 20 players of 2023: blameF (16)",
+      "link": "/news/37874/top-20-players-of-2023-blamef-16"
+    },
+    {
+      "name": "Top 20 players of 2023: KSCERATO (19)",
+      "link": "/news/37859/top-20-players-of-2023-kscerato-19"
+    },
+    {
+      "name": "Into the Breach tie rallen & CRUC1AL down to new deals",
+      "link": "/news/37658/into-the-breach-tie-rallen-cruc1al-down-to-new-deals"
+    },
+    {
+      "name": "tomiko joins Into the Breach on loan",
+      "link": "/news/37623/tomiko-joins-into-the-breach-on-loan"
+    },
+    {
+      "name": "Paloma beat 9INE to qualify for IEM Katowice 2024 Play-In",
+      "link": "/news/37607/paloma-beat-9ine-to-qualify-for-iem-katowice-2024-play-in"
+    },
+    {
+      "name": "dav1g returns to Movistar Riders' starting lineup",
+      "link": "/news/37442/dav1g-returns-to-movistar-riders-starting-lineup"
+    },
+    {
+      "name": "69% of players going double FaZe in CS Asia Championships fantasy",
+      "link": "/news/37440/69-of-players-going-double-faze-in-cs-asia-championships-fantasy"
+    },
+    {
+      "name": "1WIN clinch CCT East Europe Series 3 title",
+      "link": "/news/37356/1win-clinch-cct-east-europe-series-3-title"
+    },
+    {
+      "name": "BIG beat Spirit to win CCT North Europe Series 8",
+      "link": "/news/37329/big-beat-spirit-to-win-cct-north-europe-series-8"
+    },
+    {
+      "name": "ESL Pro League Group A preview",
+      "link": "/news/36947/esl-pro-league-group-a-preview"
+    },
+    {
+      "name": "Ignis Serpens announce signing of ex-Permitta roster",
+      "link": "/news/36083/ignis-serpens-announce-signing-of-ex-permitta-roster"
+    },
+    {
+      "name": "AGO complete los kogutos signing",
+      "link": "/news/35724/ago-complete-los-kogutos-signing"
+    },
+    {
+      "name": "Permitta to parts ways with lineup",
+      "link": "/news/35700/permitta-to-parts-ways-with-lineup"
+    },
+    {
+      "name": "shox to miss BLAST.tv Paris Major as day one of EU RMR open qualifier 2 concludes",
+      "link": "/news/35610/shox-to-miss-blasttv-paris-major-as-day-one-of-eu-rmr-open-qualifier-2-concludes"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "floppy: \"We're definitely seeing the progress for future events\"",
+      "link": "/news/35508/floppy-were-definitely-seeing-the-progress-for-future-events"
+    },
+    {
+      "name": "Complexity demolish Permitta to keep Katowice group stage dream alive",
+      "link": "/news/35507/complexity-demolish-permitta-to-keep-katowice-group-stage-dream-alive"
+    },
+    {
+      "name": "Cloud9 secure IEM Katowice group stage berth",
+      "link": "/news/35498/cloud9-secure-iem-katowice-group-stage-berth"
+    },
+    {
+      "name": "BIG, FURIA emerge victorious as opening round of IEM Katowice Play-In concludes",
+      "link": "/news/35493/big-furia-emerge-victorious-as-opening-round-of-iem-katowice-play-in-concludes"
+    },
+    {
+      "name": "IEM Katowice viewer's guide",
+      "link": "/news/35470/iem-katowice-viewers-guide"
+    },
+    {
+      "name": "hAdji becomes free agent following removal from Falcons' active roster",
+      "link": "/news/35443/hadji-becomes-free-agent-following-removal-from-falcons-active-roster"
+    },
+    {
+      "name": "9INE sign hades",
+      "link": "/news/35372/9ine-sign-hades"
+    },
+    {
+      "name": "ESL Pro League expands to 32 teams, introduces new format",
+      "link": "/news/35282/esl-pro-league-expands-to-32-teams-introduces-new-format"
+    },
+    {
+      "name": "SAW win ESL Challenger S43 Europe; Spirit qualify for EPL S17 Conference",
+      "link": "/news/35279/saw-win-esl-challenger-s43-europe-spirit-qualify-for-epl-s17-conference"
+    },
+    {
+      "name": "IEM Katowice 2023 teams decided",
+      "link": "/news/35277/iem-katowice-2023-teams-decided"
+    },
+    {
+      "name": "IHC, Sprout secure ESL Pro League Season 17 Conference spots*",
+      "link": "/news/35271/ihc-sprout-secure-esl-pro-league-season-17-conference-spots"
+    },
+    {
+      "name": "00NATION secure ESL Pro League Season 17 Conference spot",
+      "link": "/news/35225/00nation-secure-esl-pro-league-season-17-conference-spot"
+    },
+    {
+      "name": "Permitta qualify for ESL Pro League Season 17 Conference and IEM Katowice 2023 Play-In*",
+      "link": "/news/35222/permitta-qualify-for-esl-pro-league-season-17-conference-and-iem-katowice-2023-play-in"
+    }
+  ]
+}

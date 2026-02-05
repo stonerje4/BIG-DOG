@@ -1,0 +1,1651 @@
+{
+  "id": 4501,
+  "name": "ALTERNATE aTTaX",
+  "logo": "https://img-cdn.hltv.org/teamlogo/JoPCUmjz0PcCiCPqNHIyR3.svg?ixlib=java-2.1.0&s=24f23b651e49eaab76bae4945b19d7ec",
+  "twitter": "https://www.twitter.com/ATNattax",
+  "instagram": "https://www.instagram.com/ATNattax",
+  "country": {
+    "name": "Germany",
+    "code": "DE"
+  },
+  "rank": 95,
+  "players": [
+    {
+      "name": "awzek",
+      "id": 14061,
+      "timeOnTeam": "2 years7 months",
+      "mapsPlayed": 668,
+      "type": "Starter"
+    },
+    {
+      "name": "FreeZe",
+      "id": 20122,
+      "timeOnTeam": "2 years7 months",
+      "mapsPlayed": 678,
+      "type": "Starter"
+    },
+    {
+      "name": "PerX",
+      "id": 12290,
+      "timeOnTeam": "2 years",
+      "mapsPlayed": 537,
+      "type": "Starter"
+    },
+    {
+      "name": "ArroW",
+      "id": 21500,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 208,
+      "type": "Starter"
+    },
+    {
+      "name": "hyped",
+      "id": 21468,
+      "timeOnTeam": "5 months",
+      "mapsPlayed": 203,
+      "type": "Starter"
+    },
+    {
+      "name": "PANIX",
+      "id": 19283,
+      "timeOnTeam": "9 months",
+      "mapsPlayed": 98,
+      "type": "Benched"
+    },
+    {
+      "id": 8801,
+      "name": "xenn",
+      "timeOnTeam": "2 years",
+      "mapsPlayed": 613,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    214,
+    226,
+    225,
+    212,
+    143,
+    141,
+    98,
+    99,
+    99,
+    102,
+    93,
+    89,
+    84,
+    82,
+    84,
+    108,
+    106,
+    87,
+    86,
+    88,
+    88,
+    113,
+    94,
+    91,
+    87,
+    98,
+    94,
+    89,
+    89,
+    74,
+    76,
+    74,
+    76,
+    75,
+    75,
+    74,
+    77,
+    83,
+    80,
+    78,
+    75,
+    69,
+    56,
+    61,
+    56,
+    47,
+    39,
+    35,
+    35,
+    33,
+    38,
+    39,
+    33,
+    34,
+    39,
+    43,
+    40,
+    42,
+    42,
+    51,
+    60,
+    62,
+    57,
+    53,
+    55,
+    52,
+    55,
+    54,
+    58,
+    64,
+    58,
+    56,
+    62,
+    60,
+    96,
+    147,
+    103,
+    97,
+    96,
+    84,
+    90,
+    77,
+    71,
+    57,
+    59,
+    62,
+    67,
+    67,
+    71,
+    80,
+    81,
+    80,
+    81,
+    77,
+    78,
+    91,
+    97,
+    96,
+    92,
+    95
+  ],
+  "news": [
+    {
+      "name": "Magisk: \"It's definitely going to be a confidence boost for SunPayus\"",
+      "link": "/news/39570/magisk-its-definitely-going-to-be-a-confidence-boost-for-sunpayus"
+    },
+    {
+      "name": "ElIGE powers COL to group stage; Falcons limp on",
+      "link": "/news/39562/elige-powers-col-to-group-stage-falcons-limp-on"
+    },
+    {
+      "name": "EliGE: \"We need to start becoming that team that is at minimum playoffs\"",
+      "link": "/news/39546/elige-we-need-to-start-becoming-that-team-that-is-at-minimum-playoffs"
+    },
+    {
+      "name": "Eternal Fire outlast Falcons in messy Play-in start",
+      "link": "/news/39548/eternal-fire-outlast-falcons-in-messy-play-in-start"
+    },
+    {
+      "name": "3DMAX replacing BetBoom spices up IEM Cologne Play-in Fantasy",
+      "link": "/news/39535/3dmax-replacing-betboom-spices-up-iem-cologne-play-in-fantasy"
+    },
+    {
+      "name": "Editoral: HLTV writers predict IEM Cologne surprises and disappointments",
+      "link": "/news/39517/editoral-hltv-writers-predict-iem-cologne-surprises-and-disappointments"
+    },
+    {
+      "name": "IEM Cologne teams, format, schedule, talent, prizes, fantasy",
+      "link": "/news/39524/iem-cologne-teams-format-schedule-talent-prizes-fantasy"
+    },
+    {
+      "name": "EspiranTo returns in 9INE Academy",
+      "link": "/news/39471/espiranto-returns-in-9ine-academy"
+    },
+    {
+      "name": "Swani interview: G2 almost kicked HooXi before Cologne 2023, anti-strat examples, coaching G2",
+      "link": "/news/39345/swani-interview-g2-almost-kicked-hooxi-before-cologne-2023-anti-strat-examples-coaching-g2"
+    },
+    {
+      "name": "ALTERNATE aTTaX finalize IEM Cologne team list",
+      "link": "/news/39228/alternate-attax-finalize-iem-cologne-team-list"
+    },
+    {
+      "name": "Sangal steal RES title from Zero Tenacity",
+      "link": "/news/39053/sangal-steal-res-title-from-zero-tenacity"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "Swani retires from Counter-Strike: \"I have gradually lost passion for [the game]\"",
+      "link": "/news/38697/swani-retires-from-counter-strike-i-have-gradually-lost-passion-for-the-game"
+    },
+    {
+      "name": "AMKAL bench NickelBack, Sdaim joins as stand-in",
+      "link": "/news/38680/amkal-bench-nickelback-sdaim-joins-as-stand-in"
+    },
+    {
+      "name": "Participants withdraw from CSGOEmpire Cup after Major disruption",
+      "link": "/news/38657/participants-withdraw-from-csgoempire-cup-after-major-disruption"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "M80 confirm s1n signing",
+      "link": "/news/38631/m80-confirm-s1n-signing"
+    },
+    {
+      "name": "fnatic claim RES Series 1 title over BLEED",
+      "link": "/news/38438/fnatic-claim-res-series-1-title-over-bleed"
+    },
+    {
+      "name": "ALTERNATE aTTaX secure BIG Academy duo on loan",
+      "link": "/news/38328/alternate-attax-secure-big-academy-duo-on-loan"
+    },
+    {
+      "name": "PERA qualify for ESL Pro League Season 19 over Guild Eagles",
+      "link": "/news/38053/pera-qualify-for-esl-pro-league-season-19-over-guild-eagles"
+    },
+    {
+      "name": "Compass Spring Contenders teams set",
+      "link": "/news/38051/compass-spring-contenders-teams-set"
+    },
+    {
+      "name": "SZPERO joins Rebels as head coach",
+      "link": "/news/38018/szpero-joins-rebels-as-head-coach"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "Road to PGL Major Copenhagen set to begin with spree of open qualifiers",
+      "link": "/news/37909/road-to-pgl-major-copenhagen-set-to-begin-with-spree-of-open-qualifiers"
+    },
+    {
+      "name": "Spiidi announces retirement",
+      "link": "/news/37871/spiidi-announces-retirement"
+    },
+    {
+      "name": "G2 eliminated from CCT Online Finals 5",
+      "link": "/news/37698/g2-eliminated-from-cct-online-finals-5"
+    },
+    {
+      "name": "Sangal sign xfl0ud, Ganginho",
+      "link": "/news/37616/sangal-sign-xfl0ud-ganginho"
+    },
+    {
+      "name": "nexa to debut for G2 in CCT Online Finals 5",
+      "link": "/news/37585/nexa-to-debut-for-g2-in-cct-online-finals-5"
+    },
+    {
+      "name": "IKLA bench draken and xicoz*",
+      "link": "/news/37553/ikla-bench-draken-and-xicoz"
+    },
+    {
+      "name": "M80 qualify for ESL Challenger Atlanta",
+      "link": "/news/37529/m80-qualify-for-esl-challenger-atlanta"
+    },
+    {
+      "name": "Official: slaxz- joins M80",
+      "link": "/news/37507/official-slaxz-joins-m80"
+    },
+    {
+      "name": "PANIX returns to ALTERNATE aTTaX",
+      "link": "/news/37505/panix-returns-to-alternate-attax"
+    },
+    {
+      "name": "WolfY departs M80",
+      "link": "/news/37497/wolfy-departs-m80"
+    },
+    {
+      "name": "Sources: M80 set to unveil slaxz-",
+      "link": "/news/37480/sources-m80-set-to-unveil-slaxz"
+    },
+    {
+      "name": "BIG extend prosus' contract",
+      "link": "/news/37411/big-extend-prosus-contract"
+    },
+    {
+      "name": "1WIN clinch CCT East Europe Series 3 title",
+      "link": "/news/37356/1win-clinch-cct-east-europe-series-3-title"
+    },
+    {
+      "name": "Heroic sign ScrunK as assistant coach*",
+      "link": "/news/37236/heroic-sign-scrunk-as-assistant-coach"
+    },
+    {
+      "name": "MIBR beat Alliance to win MEO XL Cup LAN",
+      "link": "/news/37173/mibr-beat-alliance-to-win-meo-xl-cup-lan"
+    },
+    {
+      "name": "Alliance signs Counter-Strike team",
+      "link": "/news/37145/alliance-signs-counter-strike-team"
+    },
+    {
+      "name": "The season’s most puzzling fantasy is set to start for the EPL playoffs",
+      "link": "/news/37108/the-seasons-most-puzzling-fantasy-is-set-to-start-for-the-epl-playoffs"
+    },
+    {
+      "name": "mantuu: \"I feel like we haven't even remotely reached our peak\"",
+      "link": "/news/37106/mantuu-i-feel-like-we-havent-even-remotely-reached-our-peak"
+    },
+    {
+      "name": "FURIA among invites for Pinnacle Cup VI",
+      "link": "/news/37107/furia-among-invites-for-pinnacle-cup-vi"
+    },
+    {
+      "name": "HooXi is again a go-to despite +$10K price adjustment in EPL Group D fantasy",
+      "link": "/news/37060/hooxi-is-again-a-go-to-despite-10k-price-adjustment-in-epl-group-d-fantasy"
+    },
+    {
+      "name": "Monte, MIBR, OG among teams taking part in CCT Online Finals 3; BESTIA snubbed",
+      "link": "/news/37047/monte-mibr-og-among-teams-taking-part-in-cct-online-finals-3-bestia-snubbed"
+    },
+    {
+      "name": "EPL Group C: Three facts and quotes from each team",
+      "link": "/news/37031/epl-group-c-three-facts-and-quotes-from-each-team"
+    },
+    {
+      "name": "9INE secure attendance at BLAST Fall Showdown",
+      "link": "/news/37018/9ine-secure-attendance-at-blast-fall-showdown"
+    },
+    {
+      "name": "EPL Group B fantasy is about to start",
+      "link": "/news/36993/epl-group-b-fantasy-is-about-to-start"
+    },
+    {
+      "name": "PARI Dunav Party among Fantasy games about to start",
+      "link": "/news/36917/pari-dunav-party-among-fantasy-games-about-to-start"
+    },
+    {
+      "name": "MOUZ defeat BIG to win $20,000 prize in Thunderpick qualifier",
+      "link": "/news/36865/mouz-defeat-big-to-win-20000-prize-in-thunderpick-qualifier"
+    },
+    {
+      "name": "BIG, MOUZ qualify for Thunderpick World Championship",
+      "link": "/news/36861/big-mouz-qualify-for-thunderpick-world-championship"
+    },
+    {
+      "name": "Fantasy games for Gamers8, CCT Central Europe 7 Playoffs open to play",
+      "link": "/news/36860/fantasy-games-for-gamers8-cct-central-europe-7-playoffs-open-to-play"
+    },
+    {
+      "name": "ALTERNATE aTTaX upset Apeks in Thunderpick World Championship Europe Series 1",
+      "link": "/news/36849/alternate-attax-upset-apeks-in-thunderpick-world-championship-europe-series-1"
+    },
+    {
+      "name": "Eternal Fire, ORKS clinch final ESL Pro League Season 18 slots",
+      "link": "/news/36667/eternal-fire-orks-clinch-final-esl-pro-league-season-18-slots"
+    },
+    {
+      "name": "BIG part ways with tiziaN",
+      "link": "/news/36580/big-part-ways-with-tizian"
+    },
+    {
+      "name": "BIG: \"We will call in English\"",
+      "link": "/news/36515/big-we-will-call-in-english"
+    },
+    {
+      "name": "ESL confirm IEM Cologne invites",
+      "link": "/news/36478/esl-confirm-iem-cologne-invites"
+    },
+    {
+      "name": "Sangal replace phzy with PANIX",
+      "link": "/news/36081/sangal-replace-phzy-with-panix"
+    },
+    {
+      "name": "kRYSTAL joins BNE as assistant coach for Major cycle",
+      "link": "/news/35885/krystal-joins-bne-as-assistant-coach-for-major-cycle"
+    },
+    {
+      "name": "9INE qualify for BLAST Premier Spring Showdown Europe",
+      "link": "/news/35750/9ine-qualify-for-blast-premier-spring-showdown-europe"
+    },
+    {
+      "name": "Team lists for RES European Masters Spring events finalized",
+      "link": "/news/35723/team-lists-for-res-european-masters-spring-events-finalized"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "Into the Breach sign new roster featuring Thomas",
+      "link": "/news/35502/into-the-breach-sign-new-roster-featuring-thomas"
+    },
+    {
+      "name": "ALTERNATE aTTaX sign Spiidi, slaxz-",
+      "link": "/news/35359/alternate-attax-sign-spiidi-slaxz"
+    },
+    {
+      "name": "kRYSTAL transitions to coaching",
+      "link": "/news/35182/krystal-transitions-to-coaching"
+    },
+    {
+      "name": "Copenhagen Flames secure CCT South Europe Series 1 title over Monte",
+      "link": "/news/34885/copenhagen-flames-secure-cct-south-europe-series-1-title-over-monte"
+    },
+    {
+      "name": "schadE halt disqualified from Elisa Invitational Fall amid match-fixing suspicions *",
+      "link": "/news/34528/schade-halt-disqualified-from-elisa-invitational-fall-amid-match-fixing-suspicions"
+    },
+    {
+      "name": "West Europe BLAST Showdown qualifier announced",
+      "link": "/news/34469/west-europe-blast-showdown-qualifier-announced"
+    },
+    {
+      "name": "crisby to coach new OG academy team",
+      "link": "/news/33698/crisby-to-coach-new-og-academy-team"
+    },
+    {
+      "name": "Pinnacle Cup IV groups teams announced",
+      "link": "/news/33666/pinnacle-cup-iv-groups-teams-announced"
+    },
+    {
+      "name": "BIG promote Krimbo to main squad",
+      "link": "/news/33403/big-promote-krimbo-to-main-squad"
+    },
+    {
+      "name": "BIG to field Krimbo in place of k1to for second Europe RMR open qualifier",
+      "link": "/news/33358/big-to-field-krimbo-in-place-of-k1to-for-second-europe-rmr-open-qualifier"
+    },
+    {
+      "name": "Teams announced for Pinnacle Winter Series 2",
+      "link": "/news/33212/teams-announced-for-pinnacle-winter-series-2"
+    },
+    {
+      "name": "Top 20 players of 2021: YEKINDAR (8)",
+      "link": "/news/33116/top-20-players-of-2021-yekindar-8"
+    },
+    {
+      "name": "fnatic, Copenhagen Flames among teams in Malta Vibes Knockout Series 5",
+      "link": "/news/33095/fnatic-copenhagen-flames-among-teams-in-malta-vibes-knockout-series-5"
+    },
+    {
+      "name": "BIG Academy undergo core changes ahead of WePlay League kick-off",
+      "link": "/news/33052/big-academy-undergo-core-changes-ahead-of-weplay-league-kick-off"
+    },
+    {
+      "name": "ex-ALTERNATE aTTaX sign with cowana",
+      "link": "/news/32165/ex-alternate-attax-sign-with-cowana"
+    },
+    {
+      "name": "ALTERNATE aTTaX release team",
+      "link": "/news/32018/alternate-attax-release-team"
+    },
+    {
+      "name": "Pinnacle Cup II to feature $100,000 prize pool; Entropiq, MIBR among invitees",
+      "link": "/news/31934/pinnacle-cup-ii-to-feature-100000-prize-pool-entropiq-mibr-among-invitees"
+    },
+    {
+      "name": "faveN: \"The amount of experience we gain through playing against higher-ranked teams is already a win for us\"",
+      "link": "/news/31730/faven-the-amount-of-experience-we-gain-through-playing-against-higher-ranked-teams-is-already-a-win-for-us"
+    },
+    {
+      "name": "MAD Lions, Tricked replace Anonymo, Sprout in BLAST Rising",
+      "link": "/news/31681/mad-lions-tricked-replace-anonymo-sprout-in-blast-rising"
+    },
+    {
+      "name": "BLAST Rising 2021 teams and groups announced",
+      "link": "/news/31656/blast-rising-2021-teams-and-groups-announced"
+    },
+    {
+      "name": "DBL PONEY invited to Elisa Invitational Spring",
+      "link": "/news/31488/dbl-poney-invited-to-elisa-invitational-spring"
+    },
+    {
+      "name": "BIG unveil new academy team",
+      "link": "/news/31147/big-unveil-new-academy-team"
+    },
+    {
+      "name": "GODSENT announce transfer of CS:GO roster",
+      "link": "/news/30985/godsent-announce-transfer-of-csgo-roster"
+    },
+    {
+      "name": "Top 20 players of 2020: syrsoN (10)",
+      "link": "/news/30946/top-20-players-of-2020-syrson-10"
+    },
+    {
+      "name": "kRYSTAL transferred to ALTERNATE aTTaX",
+      "link": "/news/30947/krystal-transferred-to-alternate-attax"
+    },
+    {
+      "name": "Sprout add kressy, slaxz-",
+      "link": "/news/30918/sprout-add-kressy-slaxz"
+    },
+    {
+      "name": "Krimbo, PANIX join ALTERNATE aTTaX",
+      "link": "/news/30905/krimbo-panix-join-alternate-attax"
+    },
+    {
+      "name": "Sprout release snatchie",
+      "link": "/news/30895/sprout-release-snatchie"
+    },
+    {
+      "name": "kressy to leave ALTERNATE aTTaX",
+      "link": "/news/30871/kressy-to-leave-alternate-attax"
+    },
+    {
+      "name": "mirbit to leave ALTERNATE aTTaX",
+      "link": "/news/30843/mirbit-to-leave-alternate-attax"
+    },
+    {
+      "name": "European Development Championship Season 1 teams announced",
+      "link": "/news/30736/european-development-championship-season-1-teams-announced"
+    },
+    {
+      "name": "dycha, snatchie placed on transfer list by Sprout",
+      "link": "/news/30734/dycha-snatchie-placed-on-transfer-list-by-sprout"
+    },
+    {
+      "name": "Nemiga replace Sprout in DreamHack Masters Winter",
+      "link": "/news/30718/nemiga-replace-sprout-in-dreamhack-masters-winter"
+    },
+    {
+      "name": "Cyber.Bet Golden League reaches playoffs",
+      "link": "/news/30689/cyberbet-golden-league-reaches-playoffs"
+    },
+    {
+      "name": "Betway Nine to Five 5 Swiss Stage Fantasy live with prizes",
+      "link": "/news/30515/betway-nine-to-five-5-swiss-stage-fantasy-live-with-prizes"
+    },
+    {
+      "name": "TOBIZ returns to activity in Singularity",
+      "link": "/news/30465/tobiz-returns-to-activity-in-singularity"
+    },
+    {
+      "name": "Apeks bench truth",
+      "link": "/news/30461/apeks-bench-truth"
+    },
+    {
+      "name": "betway Nine to Five 5 announced with $50,000 prize pool",
+      "link": "/news/30421/betway-nine-to-five-5-announced-with-50000-prize-pool"
+    },
+    {
+      "name": "BIG sign DuDe as assistant coach",
+      "link": "/news/30410/big-sign-dude-as-assistant-coach"
+    },
+    {
+      "name": "smooya, Spinx to trial for c0ntact",
+      "link": "/news/30178/smooya-spinx-to-trial-for-c0ntact"
+    },
+    {
+      "name": "AVEZ, Nexus, Secret top ESEA MDL Europe Relegation; finalize Season 35 team list",
+      "link": "/news/30177/avez-nexus-secret-top-esea-mdl-europe-relegation-finalize-season-35-team-list"
+    },
+    {
+      "name": "Eden Arena: Malta Vibes Cup 5 Fantasy live with prizes",
+      "link": "/news/30023/eden-arena-malta-vibes-cup-5-fantasy-live-with-prizes"
+    },
+    {
+      "name": "Fantasy game for Eden Arena: Malta Vibes Cup 4 live with prizes",
+      "link": "/news/29991/fantasy-game-for-eden-arena-malta-vibes-cup-4-live-with-prizes"
+    },
+    {
+      "name": "mirbit: \"If we keep up the hard work, I have no doubt that we will reach the top 30 with this lineup\"",
+      "link": "/news/29974/mirbit-if-we-keep-up-the-hard-work-i-have-no-doubt-that-we-will-reach-the-top-30-with-this-lineup"
+    },
+    {
+      "name": "SKADE bench Rock1nG and rafftu; add Duplicate and Oxygen",
+      "link": "/news/29802/skade-bench-rock1ng-and-rafftu-add-duplicate-and-oxygen"
+    },
+    {
+      "name": "Singularity sign Remoy",
+      "link": "/news/29794/singularity-sign-remoy"
+    },
+    {
+      "name": "LOOT.BET Season 7 announced",
+      "link": "/news/29750/lootbet-season-7-announced"
+    },
+    {
+      "name": "HAVU win BLAST Rising 2020 over Endpoint",
+      "link": "/news/29686/havu-win-blast-rising-2020-over-endpoint"
+    },
+    {
+      "name": "Former FATE roster seeks new organization",
+      "link": "/news/29557/former-fate-roster-seeks-new-organization"
+    },
+    {
+      "name": "sycrone joins Tricked; torben benched",
+      "link": "/news/29554/sycrone-joins-tricked-torben-benched"
+    },
+    {
+      "name": "BLAST Rising groups revealed",
+      "link": "/news/29549/blast-rising-groups-revealed"
+    },
+    {
+      "name": "BLAST Rising invites revealed",
+      "link": "/news/29538/blast-rising-invites-revealed"
+    },
+    {
+      "name": "mithR to coach Renegades in ESL One: Road to Rio - Oceania",
+      "link": "/news/29511/mithr-to-coach-renegades-in-esl-one-road-to-rio-oceania"
+    },
+    {
+      "name": "Spirit, AVEZ, FATE, LDLC through to DreamHack Masters Spring closed qualifier",
+      "link": "/news/29478/spirit-avez-fate-ldlc-through-to-dreamhack-masters-spring-closed-qualifier"
+    },
+    {
+      "name": "ALTERNATE aTTaX move DuDe to analyst role; ScrunK to fill IGL position temporarily",
+      "link": "/news/29174/alternate-attax-move-dude-to-analyst-role-scrunk-to-fill-igl-position-temporarily"
+    },
+    {
+      "name": "EU Minor Open Qualifier 4 day 1 comes to an end; quarter-final brackets set",
+      "link": "/news/29035/eu-minor-open-qualifier-4-day-1-comes-to-an-end-quarter-final-brackets-set"
+    },
+    {
+      "name": "EU Minor Open Qualifier 3 day 1 concluded; GamerLegion fall at final hurdle",
+      "link": "/news/29013/eu-minor-open-qualifier-3-day-1-concluded-gamerlegion-fall-at-final-hurdle"
+    },
+    {
+      "name": "EU Minor Open Qualifier 2 - day one complete, four Polish teams through to quarter-finals",
+      "link": "/news/28985/eu-minor-open-qualifier-2-day-one-complete-four-polish-teams-through-to-quarter-finals"
+    },
+    {
+      "name": "EU Minor Open Qualifier 1 - first day concluded",
+      "link": "/news/28943/eu-minor-open-qualifier-1-first-day-concluded"
+    },
+    {
+      "name": "CMD368 Championship announced with $20,000 prize pool",
+      "link": "/news/28842/cmd368-championship-announced-with-20000-prize-pool"
+    },
+    {
+      "name": "mirbit joins ALTERNATE aTTaX; ScrunK takes charge as coach",
+      "link": "/news/28774/mirbit-joins-alternate-attax-scrunk-takes-charge-as-coach"
+    },
+    {
+      "name": "syrsoN leaves Sprout",
+      "link": "/news/28718/syrson-leaves-sprout"
+    },
+    {
+      "name": "mantuu on joining OG: \"It relit the fire inside me and gave me the opportunity I always wanted\"",
+      "link": "/news/28625/mantuu-on-joining-og-it-relit-the-fire-inside-me-and-gave-me-the-opportunity-i-always-wanted"
+    },
+    {
+      "name": "The story of mantuu, the AWPer who is reinventing himself",
+      "link": "/news/28614/the-story-of-mantuu-the-awper-who-is-reinventing-himself"
+    },
+    {
+      "name": "Official: OG unveil new lineup led by Aleksib",
+      "link": "/news/28560/official-og-unveil-new-lineup-led-by-aleksib"
+    },
+    {
+      "name": "mantuu set to join OG - Report",
+      "link": "/news/28441/mantuu-set-to-join-og-report"
+    },
+    {
+      "name": "Unicorns of Love sign trio",
+      "link": "/news/27898/unicorns-of-love-sign-trio"
+    },
+    {
+      "name": "enkay J joins Sprout as coach",
+      "link": "/news/27569/enkay-j-joins-sprout-as-coach"
+    },
+    {
+      "name": "BIG unveil tow b as coach",
+      "link": "/news/27562/big-unveil-tow-b-as-coach"
+    },
+    {
+      "name": "ALTERNATE aTTaX part ways with enkay J",
+      "link": "/news/27537/alternate-attax-part-ways-with-enkay-j"
+    },
+    {
+      "name": "LOOT.BET Season 3 announced with $30,000 prize pool",
+      "link": "/news/27438/lootbet-season-3-announced-with-30000-prize-pool"
+    },
+    {
+      "name": "Tricked defeat NoChance; close out Good Game League team list",
+      "link": "/news/27225/tricked-defeat-nochance-close-out-good-game-league-team-list"
+    },
+    {
+      "name": "Games Clash Masters EU qualifier announced",
+      "link": "/news/27147/games-clash-masters-eu-qualifier-announced"
+    },
+    {
+      "name": "ALTERNATE aTTaX win Esportal Global Finals",
+      "link": "/news/27032/alternate-attax-win-esportal-global-finals"
+    },
+    {
+      "name": "Esportal Global Finals set to start",
+      "link": "/news/27006/esportal-global-finals-set-to-start"
+    },
+    {
+      "name": "Tricked, Nordavind secure Europe Minor Closed Qualifier spots",
+      "link": "/news/26956/tricked-nordavind-secure-europe-minor-closed-qualifier-spots"
+    },
+    {
+      "name": "EU Minor Open Qualifier 3 down to 16 teams as day one reaches end",
+      "link": "/news/26947/eu-minor-open-qualifier-3-down-to-16-teams-as-day-one-reaches-end"
+    },
+    {
+      "name": "EU Minor Open Qualifier 2 day one over; top 16 teams found",
+      "link": "/news/26909/eu-minor-open-qualifier-2-day-one-over-top-16-teams-found"
+    },
+    {
+      "name": "EU Minor Open Qualifier 1 day one concluded; top 16 teams found",
+      "link": "/news/26881/eu-minor-open-qualifier-1-day-one-concluded-top-16-teams-found"
+    },
+    {
+      "name": "Sprout sign k1to",
+      "link": "/news/26844/sprout-sign-k1to"
+    },
+    {
+      "name": "Vitality qualify for ESL One Cologne 2019",
+      "link": "/news/26767/vitality-qualify-for-esl-one-cologne-2019"
+    },
+    {
+      "name": "LOOT.BET HotShot Series Season 3 announced with $20,000 prize pool",
+      "link": "/news/26642/lootbet-hotshot-series-season-3-announced-with-20000-prize-pool"
+    },
+    {
+      "name": "VulkanBet Invitational announced with $20,000 prize pool",
+      "link": "/news/26544/vulkanbet-invitational-announced-with-20000-prize-pool"
+    },
+    {
+      "name": "LOOT.BET Season 2 details revealed",
+      "link": "/news/26408/lootbet-season-2-details-revealed"
+    },
+    {
+      "name": "devils.one qualify for Good Game League 2019",
+      "link": "/news/26387/devilsone-qualify-for-good-game-league-2019"
+    },
+    {
+      "name": "Good Game League returns in 2019 with ~$110,000 in prize money",
+      "link": "/news/26240/good-game-league-returns-in-2019-with-110000-in-prize-money"
+    },
+    {
+      "name": "Sprout win DreamHack Leipzig WinterNational",
+      "link": "/news/26090/sprout-win-dreamhack-leipzig-winternational"
+    },
+    {
+      "name": "LOOT.BET HotShot Series S2 announced with $20,000 prize pool",
+      "link": "/news/26084/lootbet-hotshot-series-s2-announced-with-20000-prize-pool"
+    },
+    {
+      "name": "ave steps down as North coach",
+      "link": "/news/25993/ave-steps-down-as-north-coach"
+    },
+    {
+      "name": "ENCE beat HAVU 2-0 to win ASUS ROG Winter 2019",
+      "link": "/news/25984/ence-beat-havu-2-0-to-win-asus-rog-winter-2019"
+    },
+    {
+      "name": "LOOT.BET HotShot Series S1 groups determined",
+      "link": "/news/25962/lootbet-hotshot-series-s1-groups-determined"
+    },
+    {
+      "name": "Unicorns of Love qualify for DreamHack Leipzig Winternational",
+      "link": "/news/25945/unicorns-of-love-qualify-for-dreamhack-leipzig-winternational"
+    },
+    {
+      "name": "Dreamhack Leipzig Winternational with ~$11,400 prize pool, open qualifier spot",
+      "link": "/news/25899/dreamhack-leipzig-winternational-with-11400-prize-pool-open-qualifier-spot"
+    },
+    {
+      "name": "LOOT.BET HotShot Series S1 with $20,000 prize pool",
+      "link": "/news/25775/lootbet-hotshot-series-s1-with-20000-prize-pool"
+    },
+    {
+      "name": "ALTERNATE aTTaX finalise roster with four new players",
+      "link": "/news/25769/alternate-attax-finalise-roster-with-four-new-players"
+    },
+    {
+      "name": "Tricked add PERCY and HUNDEN",
+      "link": "/news/25764/tricked-add-percy-and-hunden"
+    },
+    {
+      "name": "syrsoN, mirbit complete Sprout roster",
+      "link": "/news/25756/syrson-mirbit-complete-sprout-roster"
+    },
+    {
+      "name": "One for the future: poizon",
+      "link": "/news/25730/one-for-the-future-poizon"
+    },
+    {
+      "name": "ALTERNATE aTTaX release quartet",
+      "link": "/news/25731/alternate-attax-release-quartet"
+    },
+    {
+      "name": "HUNDEN and PERCY set to join Tricked",
+      "link": "/news/25696/hunden-and-percy-set-to-join-tricked"
+    },
+    {
+      "name": "syrsoN set to leave ALTERNATE aTTaX",
+      "link": "/news/25684/syrson-set-to-leave-alternate-attax"
+    },
+    {
+      "name": "HUNDEN set to leave ALTERNATE aTTaX",
+      "link": "/news/25542/hunden-set-to-leave-alternate-attax"
+    },
+    {
+      "name": "HLTV Confirmed episode 14 VOD",
+      "link": "/news/25541/hltv-confirmed-episode-14-vod"
+    },
+    {
+      "name": "HLTV Confirmed guest profile: HUNDEN",
+      "link": "/news/25538/hltv-confirmed-guest-profile-hunden"
+    },
+    {
+      "name": "Rogue target TENZKI for EPL relegation",
+      "link": "/news/25488/rogue-target-tenzki-for-epl-relegation"
+    },
+    {
+      "name": "Final EU Minor open qualifier reaches end",
+      "link": "/news/25456/final-eu-minor-open-qualifier-reaches-end"
+    },
+    {
+      "name": "United Masters League set to start",
+      "link": "/news/25411/united-masters-league-set-to-start"
+    },
+    {
+      "name": "United Masters League announced with $150,000 prize pool",
+      "link": "/news/25375/united-masters-league-announced-with-150000-prize-pool"
+    },
+    {
+      "name": "EU Minor open qualifier #3 reaches end",
+      "link": "/news/25332/eu-minor-open-qualifier-3-reaches-end"
+    },
+    {
+      "name": "Tricked part ways with glace, LOMME",
+      "link": "/news/25310/tricked-part-ways-with-glace-lomme"
+    },
+    {
+      "name": "Grand Hotshots ~$17,000 tournament announced",
+      "link": "/news/25112/grand-hotshots-17000-tournament-announced"
+    },
+    {
+      "name": "LDLC win ESL Pro European Championship over AGO",
+      "link": "/news/25091/ldlc-win-esl-pro-european-championship-over-ago"
+    },
+    {
+      "name": "enkay J joins ALTERNATE aTTaX as coach",
+      "link": "/news/25048/enkay-j-joins-alternate-attax-as-coach"
+    },
+    {
+      "name": "CSGOFAST.COM CUP 4 to feature $10,000 prize pool",
+      "link": "/news/25037/csgofastcom-cup-4-to-feature-10000-prize-pool"
+    },
+    {
+      "name": "mithR steps down from ALTERNATE aTTaX",
+      "link": "/news/25001/mithr-steps-down-from-alternate-attax"
+    },
+    {
+      "name": "Hellcase Cup 7 to continue in early October",
+      "link": "/news/24930/hellcase-cup-7-to-continue-in-early-october"
+    },
+    {
+      "name": "TENZKI joins ALTERNATE aTTaX",
+      "link": "/news/24905/tenzki-joins-alternate-attax"
+    },
+    {
+      "name": "ESEA MDL Season 29 EU & NA set to kick off",
+      "link": "/news/24827/esea-mdl-season-29-eu-na-set-to-kick-off"
+    },
+    {
+      "name": "Tricked beat ALTERNATE aTTaX to win Cross Border Esport 2018",
+      "link": "/news/24724/tricked-beat-alternate-attax-to-win-cross-border-esport-2018"
+    },
+    {
+      "name": "GG.BET Shuffle with IEM Chicago spot, $10,000 prize pool on offer",
+      "link": "/news/24659/ggbet-shuffle-with-iem-chicago-spot-10000-prize-pool-on-offer"
+    },
+    {
+      "name": "EURONICS go international; add znajder and kolor",
+      "link": "/news/24514/euronics-go-international-add-znajder-and-kolor"
+    },
+    {
+      "name": "ALTERNATE aTTaX win 99Damage League S9",
+      "link": "/news/24488/alternate-attax-win-99damage-league-s9"
+    },
+    {
+      "name": "Three GG.BET Summer tournaments revealed",
+      "link": "/news/24469/three-ggbet-summer-tournaments-revealed"
+    },
+    {
+      "name": "OGA Counter PIT announced with $40,000 prize pool",
+      "link": "/news/24420/oga-counter-pit-announced-with-40000-prize-pool"
+    },
+    {
+      "name": "ESEA MDL Season 28 reaches playoffs",
+      "link": "/news/24366/esea-mdl-season-28-reaches-playoffs"
+    },
+    {
+      "name": "Europe Minor preview",
+      "link": "/news/24285/europe-minor-preview"
+    },
+    {
+      "name": "Chaos sign ex-Japaleno trio; Devilwalk joins as coach",
+      "link": "/news/24204/chaos-sign-ex-japaleno-trio-devilwalk-joins-as-coach"
+    },
+    {
+      "name": "Player stock shift: June",
+      "link": "/news/24096/player-stock-shift-june"
+    },
+    {
+      "name": "LDLC win PMU Challenge 2018 Finals",
+      "link": "/news/24058/ldlc-win-pmu-challenge-2018-finals"
+    },
+    {
+      "name": "PMU Challenge 2018 Finals set to start",
+      "link": "/news/24044/pmu-challenge-2018-finals-set-to-start"
+    },
+    {
+      "name": "x-kom win Good Game League 2018",
+      "link": "/news/23984/x-kom-win-good-game-league-2018"
+    },
+    {
+      "name": "Good Game League groups, format announced",
+      "link": "/news/23931/good-game-league-groups-format-announced"
+    },
+    {
+      "name": "ENCE qualify for ESL One Cologne over Spirit",
+      "link": "/news/23864/ence-qualify-for-esl-one-cologne-over-spirit"
+    },
+    {
+      "name": "Spirit qualify for GG.BET Majestic",
+      "link": "/news/23739/spirit-qualify-for-ggbet-majestic"
+    },
+    {
+      "name": "ALTERNATE aTTaX qualify for GG.BET Majestic over EnVyUs",
+      "link": "/news/23668/alternate-attax-qualify-for-ggbet-majestic-over-envyus"
+    },
+    {
+      "name": "Tricked sign trio; AnJ moved to bench",
+      "link": "/news/23594/tricked-sign-trio-anj-moved-to-bench"
+    },
+    {
+      "name": "GG.BET Majestic with $25,000 prize and ESL One Cologne 2018 spot",
+      "link": "/news/23574/ggbet-majestic-with-25000-prize-and-esl-one-cologne-2018-spot"
+    },
+    {
+      "name": "ESEA Season 28 announced with increased prize pool; no Global Challenge LAN",
+      "link": "/news/23523/esea-season-28-announced-with-increased-prize-pool-no-global-challenge-lan"
+    },
+    {
+      "name": "ESL One Cologne open qualifiers reach end",
+      "link": "/news/23492/esl-one-cologne-open-qualifiers-reach-end"
+    },
+    {
+      "name": "M.Game League #2 announced with $10,000 prize pool, LAN final in Moscow",
+      "link": "/news/23428/mgame-league-2-announced-with-10000-prize-pool-lan-final-in-moscow"
+    },
+    {
+      "name": "ALTERNATE aTTaX sign Console",
+      "link": "/news/23401/alternate-attax-sign-console"
+    },
+    {
+      "name": "Space Soldiers and BIG through to ESL One Belo Horizonte",
+      "link": "/news/23296/space-soldiers-and-big-through-to-esl-one-belo-horizonte"
+    },
+    {
+      "name": "Spirit and aTTaX through to ESL One Belo Horizonte closed qualifier",
+      "link": "/news/23283/spirit-and-attax-through-to-esl-one-belo-horizonte-closed-qualifier"
+    },
+    {
+      "name": "esportsbetting.com Launch Invitational announced with a $10,000 prize pool",
+      "link": "/news/23275/esportsbettingcom-launch-invitational-announced-with-a-10000-prize-pool"
+    },
+    {
+      "name": "Fusion.bet Masters announced with $10,000 prize-pool",
+      "link": "/news/23269/fusionbet-masters-announced-with-10000-prize-pool"
+    },
+    {
+      "name": "Copenhagen Games BYOC qualifier set to start",
+      "link": "/news/23156/copenhagen-games-byoc-qualifier-set-to-start"
+    },
+    {
+      "name": "Valiance round off GG:Origin team list",
+      "link": "/news/23062/valiance-round-off-ggorigin-team-list"
+    },
+    {
+      "name": "North to miss GG:Origin; NOREG confirmed as replacement",
+      "link": "/news/23052/north-to-miss-ggorigin-noreg-confirmed-as-replacement"
+    },
+    {
+      "name": "North finalise GG:Origin invite list; groups drawn",
+      "link": "/news/23040/north-finalise-ggorigin-invite-list-groups-drawn"
+    },
+    {
+      "name": "GG:Origin announced with $10,000 and IEM Sydney spot",
+      "link": "/news/23028/ggorigin-announced-with-10000-and-iem-sydney-spot"
+    },
+    {
+      "name": "X-Bet.co Invitational 2 revealed; Prize pool increased  ",
+      "link": "/news/22940/x-betco-invitational-2-revealed-prize-pool-increased"
+    },
+    {
+      "name": "ECS Season 5 Europe Closed Qualifier team list finalized",
+      "link": "/news/22794/ecs-season-5-europe-closed-qualifier-team-list-finalized"
+    },
+    {
+      "name": "ALTERNATE aTTaX sign k1to",
+      "link": "/news/22792/alternate-attax-sign-k1to"
+    },
+    {
+      "name": "BIG sign tiziaN",
+      "link": "/news/22768/big-sign-tizian"
+    },
+    {
+      "name": "Farmskins Championship #2 reaches playoff stage",
+      "link": "/news/22725/farmskins-championship-2-reaches-playoff-stage"
+    },
+    {
+      "name": "HAVU win Assembly Winter 2018",
+      "link": "/news/22695/havu-win-assembly-winter-2018"
+    },
+    {
+      "name": "Hellcase Cup 7 announced",
+      "link": "/news/22689/hellcase-cup-7-announced"
+    },
+    {
+      "name": "AnJ to trial for North Academy",
+      "link": "/news/22687/anj-to-trial-for-north-academy"
+    },
+    {
+      "name": "Assembly Winter 2018 set to start",
+      "link": "/news/22680/assembly-winter-2018-set-to-start"
+    },
+    {
+      "name": "AnJ, Basso to play for North Academy at Assembly Winter",
+      "link": "/news/22677/anj-basso-to-play-for-north-academy-at-assembly-winter"
+    },
+    {
+      "name": "Heroic and Singularity earn IEM Katowice Closed Qualifier spots",
+      "link": "/news/22608/heroic-and-singularity-earn-iem-katowice-closed-qualifier-spots"
+    },
+    {
+      "name": "Farmskins Championship #2 to award a spot at IEM Katowice 2018",
+      "link": "/news/22503/farmskins-championship-2-to-award-a-spot-at-iem-katowice-2018"
+    },
+    {
+      "name": "Assembly Winter invites revealed",
+      "link": "/news/22488/assembly-winter-invites-revealed"
+    },
+    {
+      "name": "Teams for ESEA S27 MDL announced",
+      "link": "/news/22452/teams-for-esea-s27-mdl-announced"
+    },
+    {
+      "name": "CSGOFAST.COM CUP 2 set to start, with $10,000 on offer",
+      "link": "/news/22307/csgofastcom-cup-2-set-to-start-with-10000-on-offer"
+    },
+    {
+      "name": "LOOT.BET Cup 2 to qualify team for $150,000 US event",
+      "link": "/news/22261/lootbet-cup-2-to-qualify-team-for-150000-us-event"
+    },
+    {
+      "name": "DaddySkins Western League with $10,000",
+      "link": "/news/22022/daddyskins-western-league-with-10000"
+    },
+    {
+      "name": "CSGOFAST.COM CUP #1 with $10,000 prize pool",
+      "link": "/news/21772/csgofastcom-cup-1-with-10000-prize-pool"
+    },
+    {
+      "name": "ropz: \"ELEAGUE group exit affected our minds; we are starting to climb back\"",
+      "link": "/news/21756/ropz-eleague-group-exit-affected-our-minds-we-are-starting-to-climb-back"
+    },
+    {
+      "name": "Four teams advance to semis at ROG Masters EMEA Finals",
+      "link": "/news/21749/four-teams-advance-to-semis-at-rog-masters-emea-finals"
+    },
+    {
+      "name": "HUNDEN: \"Last two years were pretty rough for me\"",
+      "link": "/news/21744/hunden-last-two-years-were-pretty-rough-for-me"
+    },
+    {
+      "name": "ROG Masters EMEA Finals preview",
+      "link": "/news/21733/rog-masters-emea-finals-preview"
+    },
+    {
+      "name": "ROG Masters EMEA Finals viewer's guide",
+      "link": "/news/21737/rog-masters-emea-finals-viewers-guide"
+    },
+    {
+      "name": "Match-ups for ROG Masters EMEA Finals revealed",
+      "link": "/news/21717/match-ups-for-rog-masters-emea-finals-revealed"
+    },
+    {
+      "name": "PANTHERS replace HAVU at ROG Masters EMEA Finals",
+      "link": "/news/21694/panthers-replace-havu-at-rog-masters-emea-finals"
+    },
+    {
+      "name": "Tricked beat AGO to win NGC Masters 2017",
+      "link": "/news/21678/tricked-beat-ago-to-win-ngc-masters-2017"
+    },
+    {
+      "name": "dignitas & Space Soldiers withdraw from ROG Masters EMEA Finals ",
+      "link": "/news/21669/dignitas-space-soldiers-withdraw-from-rog-masters-emea-finals"
+    },
+    {
+      "name": "NGC Masters 2017 set to start",
+      "link": "/news/21659/ngc-masters-2017-set-to-start"
+    },
+    {
+      "name": "Team list for NGC Masters 2017 finalised",
+      "link": "/news/21617/team-list-for-ngc-masters-2017-finalised"
+    },
+    {
+      "name": "North Academy sign sycrone",
+      "link": "/news/21610/north-academy-sign-sycrone"
+    },
+    {
+      "name": "Registration for Skinhub Season 2 qualifiers open",
+      "link": "/news/21605/registration-for-skinhub-season-2-qualifiers-open"
+    },
+    {
+      "name": "SL i-League Invitational Shanghai EU qualifier announced",
+      "link": "/news/21579/sl-i-league-invitational-shanghai-eu-qualifier-announced"
+    },
+    {
+      "name": "Teams for ROG Masters EMEA Finals revealed",
+      "link": "/news/21563/teams-for-rog-masters-emea-finals-revealed"
+    },
+    {
+      "name": "HUNDEN joins ALTERNATE aTTaX",
+      "link": "/news/21533/hunden-joins-alternate-attax"
+    },
+    {
+      "name": "Teams for ESEA S26 MDL determined",
+      "link": "/news/21479/teams-for-esea-s26-mdl-determined"
+    },
+    {
+      "name": "peet & oskarish return in attackiereN",
+      "link": "/news/21228/peet-oskarish-return-in-attackieren"
+    },
+    {
+      "name": "ROG Masters EMEA qualifier sign-ups open",
+      "link": "/news/21154/rog-masters-emea-qualifier-sign-ups-open"
+    },
+    {
+      "name": "Europe Minor preview",
+      "link": "/news/20688/europe-minor-preview"
+    },
+    {
+      "name": "Teams for ESEA S25 Premier set",
+      "link": "/news/20638/teams-for-esea-s25-premier-set"
+    },
+    {
+      "name": "BIG win ESL Meisterschaft Spring",
+      "link": "/news/20417/big-win-esl-meisterschaft-spring"
+    },
+    {
+      "name": "CPH Games groups set",
+      "link": "/news/20240/cph-games-groups-set"
+    },
+    {
+      "name": "CPH Games BYOC group draw",
+      "link": "/news/20220/cph-games-byoc-group-draw"
+    },
+    {
+      "name": "CPH Games talent revealed",
+      "link": "/news/20070/cph-games-talent-revealed"
+    },
+    {
+      "name": "$20k for Binary Dragons csgopolygon",
+      "link": "/news/20020/20k-for-binary-dragons-csgopolygon"
+    },
+    {
+      "name": "PENTA win eSportsArcadeTV Cup #2",
+      "link": "/news/19992/penta-win-esportsarcadetv-cup-2"
+    },
+    {
+      "name": "eSportsArcadeTV Cup 2 announced",
+      "link": "/news/19876/esportsarcadetv-cup-2-announced"
+    },
+    {
+      "name": "SL i-League S3 qualifiers revealed",
+      "link": "/news/19828/sl-i-league-s3-qualifiers-revealed"
+    },
+    {
+      "name": "IEM Katowice EU open qual. #2 over",
+      "link": "/news/19787/iem-katowice-eu-open-qual-2-over"
+    },
+    {
+      "name": "ESEA Premier Season 24 set to start",
+      "link": "/news/19756/esea-premier-season-24-set-to-start"
+    },
+    {
+      "name": "Two teams to IEM closed EU qual.",
+      "link": "/news/19643/two-teams-to-iem-closed-eu-qual"
+    },
+    {
+      "name": "Top 20 players of 2016: Kjaerbye (16)",
+      "link": "/news/19575/top-20-players-of-2016-kjaerbye-16"
+    },
+    {
+      "name": "Top 20 players of 2016: GuardiaN (17)",
+      "link": "/news/19570/top-20-players-of-2016-guardian-17"
+    },
+    {
+      "name": "aTTaX add oskarish and ecfN",
+      "link": "/news/19546/attax-add-oskarish-and-ecfn"
+    },
+    {
+      "name": "DH Las Vegas EU open qual. finished",
+      "link": "/news/19441/dh-las-vegas-eu-open-qual-finished"
+    },
+    {
+      "name": "Team Ranking: November 2016",
+      "link": "/news/19406/team-ranking-november-2016"
+    },
+    {
+      "name": "What we learned from ELEAGUE",
+      "link": "/news/19392/what-we-learned-from-eleague"
+    },
+    {
+      "name": "OpTic win ELEAGUE Season 2",
+      "link": "/news/19387/optic-win-eleague-season-2"
+    },
+    {
+      "name": "eSportsArcadeTV Cup with $5,000",
+      "link": "/news/19352/esportsarcadetv-cup-with-5000"
+    },
+    {
+      "name": "ALTERNATE aTTaX down to three",
+      "link": "/news/19349/alternate-attax-down-to-three"
+    },
+    {
+      "name": "ELEAGUE playoffs preview",
+      "link": "/news/19344/eleague-playoffs-preview"
+    },
+    {
+      "name": "Epsilon and iGame to WCA 2016 finals",
+      "link": "/news/19292/epsilon-and-igame-to-wca-2016-finals"
+    },
+    {
+      "name": "IEM Oakland preview",
+      "link": "/news/19239/iem-oakland-preview"
+    },
+    {
+      "name": "Na`Vi on to decider over aTTaX",
+      "link": "/news/19212/navi-on-to-decider-over-attax"
+    },
+    {
+      "name": "Astralis and SK to winners' match",
+      "link": "/news/19202/astralis-and-sk-to-winners-match"
+    },
+    {
+      "name": "ELEAGUE S2 Group C preview",
+      "link": "/news/19182/eleague-s2-group-c-preview"
+    },
+    {
+      "name": "GODSENT edge HR to win EU Minor",
+      "link": "/news/19158/godsent-edge-hr-to-win-eu-minor"
+    },
+    {
+      "name": "NiP over G2 to ELEAGUE playoffs",
+      "link": "/news/19151/nip-over-g2-to-eleague-playoffs"
+    },
+    {
+      "name": "Video: keev vs. Space Soldiers",
+      "link": "/news/19148/video-keev-vs-space-soldiers"
+    },
+    {
+      "name": "Lekr0: \"Swapped almost everything\"",
+      "link": "/news/19141/lekr0-swapped-almost-everything"
+    },
+    {
+      "name": "kzy: \"Need to get our heads clear\"",
+      "link": "/news/19139/kzy-need-to-get-our-heads-clear"
+    },
+    {
+      "name": "HellRaisers and GODSENT to deciders",
+      "link": "/news/19140/hellraisers-and-godsent-to-deciders"
+    },
+    {
+      "name": "First round in Bucharest over",
+      "link": "/news/19133/first-round-in-bucharest-over"
+    },
+    {
+      "name": "TuGuX: \"Our default didn't work\"",
+      "link": "/news/19134/tugux-our-default-didnt-work"
+    },
+    {
+      "name": "HLTV.org live from Bucharest",
+      "link": "/news/19132/hltvorg-live-from-bucharest"
+    },
+    {
+      "name": "Road to the ELEAGUE Major pt. 1",
+      "link": "/news/19131/road-to-the-eleague-major-pt-1"
+    },
+    {
+      "name": "PGL EU Minor viewer's guide",
+      "link": "/news/19125/pgl-eu-minor-viewers-guide"
+    },
+    {
+      "name": "PGL EU Minor preview",
+      "link": "/news/19117/pgl-eu-minor-preview"
+    },
+    {
+      "name": "PGL Minor groups, schedule revealed",
+      "link": "/news/19123/pgl-minor-groups-schedule-revealed"
+    },
+    {
+      "name": "Team Ranking: October 2016",
+      "link": "/news/19114/team-ranking-october-2016"
+    },
+    {
+      "name": "ALTERNATE aTTaX win ESWC 2016",
+      "link": "/news/19105/alternate-attax-win-eswc-2016"
+    },
+    {
+      "name": "Karus & Bååten: \"Proved ourselves\"",
+      "link": "/news/19106/karus-bten-proved-ourselves"
+    },
+    {
+      "name": "LDLC and aTTaX to ESWC final",
+      "link": "/news/19101/ldlc-and-attax-to-eswc-final"
+    },
+    {
+      "name": "ESWC Round of 8 recap",
+      "link": "/news/19089/eswc-round-of-8-recap"
+    },
+    {
+      "name": "kzy: \"Communication is key\"",
+      "link": "/news/19087/kzy-communication-is-key"
+    },
+    {
+      "name": "ESWC Round of 16 recap",
+      "link": "/news/19085/eswc-round-of-16-recap"
+    },
+    {
+      "name": "ESWC group stage recap",
+      "link": "/news/19071/eswc-group-stage-recap"
+    },
+    {
+      "name": "ESWC day 1 recap",
+      "link": "/news/19055/eswc-day-1-recap"
+    },
+    {
+      "name": "aTTaX, LDLC complete EU Minor list",
+      "link": "/news/19013/attax-ldlc-complete-eu-minor-list"
+    },
+    {
+      "name": "Tengri, Temp.no drop out of ESWC",
+      "link": "/news/19009/tengri-tempno-drop-out-of-eswc"
+    },
+    {
+      "name": "Video: keev vs. BLUEJAYS",
+      "link": "/news/19001/video-keev-vs-bluejays"
+    },
+    {
+      "name": "DHW closed qualifier teams found",
+      "link": "/news/18963/dhw-closed-qualifier-teams-found"
+    },
+    {
+      "name": "ESWC group draw",
+      "link": "/news/18962/eswc-group-draw"
+    },
+    {
+      "name": "DH Winter closed qual. invites",
+      "link": "/news/18951/dh-winter-closed-qual-invites"
+    },
+    {
+      "name": "Final ESWC invites revealed",
+      "link": "/news/18947/final-eswc-invites-revealed"
+    },
+    {
+      "name": "European teams protest Minor invites",
+      "link": "/news/18942/european-teams-protest-minor-invites"
+    },
+    {
+      "name": "dignitas win WESG EU & CIS Regional",
+      "link": "/news/18911/dignitas-win-wesg-eu-cis-regional"
+    },
+    {
+      "name": "EnVyUs top Group B in Kiev",
+      "link": "/news/18878/envyus-top-group-b-in-kiev"
+    },
+    {
+      "name": "EnVyUs win two in Group B matches",
+      "link": "/news/18867/envyus-win-two-in-group-b-matches"
+    },
+    {
+      "name": "WESG EU & CIS Finals preview",
+      "link": "/news/18853/wesg-eu-cis-finals-preview"
+    },
+    {
+      "name": "3 more teams for APM 3 announced",
+      "link": "/news/18859/3-more-teams-for-apm-3-announced"
+    },
+    {
+      "name": "WESG EU & CIS viewer's guide",
+      "link": "/news/18854/wesg-eu-cis-viewers-guide"
+    },
+    {
+      "name": "Team Ranking: September 2016",
+      "link": "/news/18842/team-ranking-september-2016"
+    },
+    {
+      "name": "Seven more teams invited to ESWC",
+      "link": "/news/18843/seven-more-teams-invited-to-eswc"
+    },
+    {
+      "name": "WESG EU & CIS groups revealed",
+      "link": "/news/18841/wesg-eu-cis-groups-revealed"
+    },
+    {
+      "name": "WESG EU & CIS Finals team list",
+      "link": "/news/18789/wesg-eu-cis-finals-team-list"
+    },
+    {
+      "name": "Video: keev vs. EURONICS",
+      "link": "/news/18784/video-keev-vs-euronics"
+    },
+    {
+      "name": "Event guide for the rest of 2016",
+      "link": "/news/18590/event-guide-for-the-rest-of-2016"
+    },
+    {
+      "name": "ELEAGUE Season 2 groups announced",
+      "link": "/news/18748/eleague-season-2-groups-announced"
+    },
+    {
+      "name": "ESWC announces five invites",
+      "link": "/news/18742/eswc-announces-five-invites"
+    },
+    {
+      "name": "ELEAGUE S2 NA teams found",
+      "link": "/news/18689/eleague-s2-na-teams-found"
+    },
+    {
+      "name": "ELEAGUE S2 EU teams found",
+      "link": "/news/18634/eleague-s2-eu-teams-found"
+    },
+    {
+      "name": "ELEAGUE open qualifiers finished",
+      "link": "/news/18603/eleague-open-qualifiers-finished"
+    },
+    {
+      "name": "Team Ranking: August 2016",
+      "link": "/news/18599/team-ranking-august-2016"
+    },
+    {
+      "name": "Wizards, DenDD to EU Dew League",
+      "link": "/news/18596/wizards-dendd-to-eu-dew-league"
+    },
+    {
+      "name": "ELEAGUE open qualifier #2 finished",
+      "link": "/news/18592/eleague-open-qualifier-2-finished"
+    },
+    {
+      "name": "First ELEAGUE open qualifier over",
+      "link": "/news/18583/first-eleague-open-qualifier-over"
+    },
+    {
+      "name": "Teams for Dew Leagues out *",
+      "link": "/news/18572/teams-for-dew-leagues-out"
+    },
+    {
+      "name": "Northern Arena Group A & B preview *",
+      "link": "/news/18546/northern-arena-group-a-b-preview"
+    },
+    {
+      "name": "MK win ESEA S22 Global Challenge",
+      "link": "/news/18538/mk-win-esea-s22-global-challenge"
+    },
+    {
+      "name": "MK, Crowns to Global Challenge final",
+      "link": "/news/18534/mk-crowns-to-global-challenge-final"
+    },
+    {
+      "name": "Echo Fox, MK fill up GC semi-finals",
+      "link": "/news/18527/echo-fox-mk-fill-up-gc-semi-finals"
+    },
+    {
+      "name": "ALTERNATE, Crowns to GC semis",
+      "link": "/news/18526/alternate-crowns-to-gc-semis"
+    },
+    {
+      "name": "ESEA GC groups first round over",
+      "link": "/news/18520/esea-gc-groups-first-round-over"
+    },
+    {
+      "name": "First photos from ESEA S22 GC",
+      "link": "/news/18521/first-photos-from-esea-s22-gc"
+    },
+    {
+      "name": "ESEA reveal Global Challenge groups",
+      "link": "/news/18512/esea-reveal-global-challenge-groups"
+    },
+    {
+      "name": "ESEA S22 Global Challenge preview",
+      "link": "/news/18496/esea-s22-global-challenge-preview"
+    },
+    {
+      "name": "VG, Bravado miss ESEA S22 GC",
+      "link": "/news/18489/vg-bravado-miss-esea-s22-gc"
+    },
+    {
+      "name": "PENTA win ESL Meisterschaft Summer",
+      "link": "/news/18457/penta-win-esl-meisterschaft-summer"
+    },
+    {
+      "name": "g3x qualify for ESEA GC LAN",
+      "link": "/news/18448/g3x-qualify-for-esea-gc-lan"
+    },
+    {
+      "name": "ASDF, VG secure spots at ESEA GC LAN",
+      "link": "/news/18436/asdf-vg-secure-spots-at-esea-gc-lan"
+    },
+    {
+      "name": "Prospects, X win ECS open quals #2",
+      "link": "/news/18406/prospects-x-win-ecs-open-quals-2"
+    },
+    {
+      "name": "ENCE, MK qualify for ESEA GC LAN",
+      "link": "/news/18389/ence-mk-qualify-for-esea-gc-lan"
+    },
+    {
+      "name": "SL i-League EU qual. groups finished",
+      "link": "/news/18381/sl-i-league-eu-qual-groups-finished"
+    },
+    {
+      "name": "Team Ranking: July 2016",
+      "link": "/news/18341/team-ranking-july-2016"
+    },
+    {
+      "name": "EU SL i-League division unveiled",
+      "link": "/news/18309/eu-sl-i-league-division-unveiled"
+    },
+    {
+      "name": "Escape win UCC Season 4",
+      "link": "/news/18171/escape-win-ucc-season-4"
+    },
+    {
+      "name": "HCC #2 with $10,000 prize pool",
+      "link": "/news/18122/hcc-2-with-10000-prize-pool"
+    },
+    {
+      "name": "Virtus.pro decline Premier spot",
+      "link": "/news/17918/virtuspro-decline-premier-spot"
+    },
+    {
+      "name": "INETKOX ProLeague with $15,000",
+      "link": "/news/17843/inetkox-proleague-with-15000"
+    },
+    {
+      "name": "ALTERNATE aTTaX add syrsoN",
+      "link": "/news/17812/alternate-attax-add-syrson"
+    },
+    {
+      "name": "Razer Rising Stars EU & SA set to start",
+      "link": "/news/17805/razer-rising-stars-eu-sa-set-to-start"
+    },
+    {
+      "name": "Space Soldiers win GO:CL Season 3",
+      "link": "/news/17699/space-soldiers-win-gocl-season-3"
+    },
+    {
+      "name": "Operation: Kinguin #3 starts today",
+      "link": "/news/17663/operation-kinguin-3-starts-today"
+    },
+    {
+      "name": "CPH Games groups determined",
+      "link": "/news/17396/cph-games-groups-determined"
+    },
+    {
+      "name": "CPH Games 2016 viewer's guide",
+      "link": "/news/17386/cph-games-2016-viewers-guide"
+    },
+    {
+      "name": "CPH Games qual. groups announced",
+      "link": "/news/17384/cph-games-qual-groups-announced"
+    },
+    {
+      "name": "GO:CL S3 hits playoffs",
+      "link": "/news/17373/gocl-s3-hits-playoffs"
+    },
+    {
+      "name": "SL I-League Invitational with $100k",
+      "link": "/news/17362/sl-i-league-invitational-with-100k"
+    },
+    {
+      "name": "Team123 move to Alpha Gaming",
+      "link": "/news/17369/team123-move-to-alpha-gaming"
+    },
+    {
+      "name": "HellRaisers & more to CPH Games*",
+      "link": "/news/17338/hellraisers-more-to-cph-games"
+    },
+    {
+      "name": "Rising Stars Europe set to start",
+      "link": "/news/17316/rising-stars-europe-set-to-start"
+    },
+    {
+      "name": "UCC: Season 4 announced",
+      "link": "/news/17311/ucc-season-4-announced"
+    },
+    {
+      "name": "Team Ranking: February 2016",
+      "link": "/news/17225/team-ranking-february-2016"
+    },
+    {
+      "name": "GO:CL Season 3 announced",
+      "link": "/news/17226/gocl-season-3-announced"
+    },
+    {
+      "name": "Operation Kinguin #2 hits next stage",
+      "link": "/news/17224/operation-kinguin-2-hits-next-stage"
+    },
+    {
+      "name": "IEM Katowice preview",
+      "link": "/news/17216/iem-katowice-preview"
+    },
+    {
+      "name": "Ancient win Pantamera Challenge",
+      "link": "/news/17215/ancient-win-pantamera-challenge"
+    },
+    {
+      "name": "Razer Rising Stars series with $64,600",
+      "link": "/news/17195/razer-rising-stars-series-with-64600"
+    },
+    {
+      "name": "Pantamera Challenge with €20,000",
+      "link": "/news/17156/pantamera-challenge-with-20000"
+    }
+  ]
+}

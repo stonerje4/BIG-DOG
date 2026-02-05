@@ -1,0 +1,424 @@
+{
+  "id": 12543,
+  "name": "BLEED",
+  "logo": "https://img-cdn.hltv.org/teamlogo/OEEjDTpY3cEk3cFTQ4TT4b.png?ixlib=java-2.1.0&w=50&s=96cb202639b881c08e7bb894ea8228f7",
+  "twitter": "https://www.twitter.com/i/user/1442022621713821700",
+  "country": {
+    "name": "Europe",
+    "code": "EU"
+  },
+  "rank": 33,
+  "players": [
+    {
+      "name": "hampus",
+      "id": 9766,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 200,
+      "type": "Starter"
+    },
+    {
+      "name": "CYPHER",
+      "id": 18571,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 196,
+      "type": "Starter"
+    },
+    {
+      "name": "jkaem",
+      "id": 8248,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 85,
+      "type": "Starter"
+    },
+    {
+      "name": "nawwk",
+      "id": 13670,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 85,
+      "type": "Starter"
+    },
+    {
+      "name": "nexa",
+      "id": 9618,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 30,
+      "type": "Starter"
+    },
+    {
+      "name": "faveN",
+      "id": 14932,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 170,
+      "type": "Benched"
+    },
+    {
+      "name": "VLDN",
+      "id": 20813,
+      "timeOnTeam": "5 months",
+      "mapsPlayed": 78,
+      "type": "Benched"
+    },
+    {
+      "id": 3291,
+      "name": "kassad",
+      "timeOnTeam": "8 months",
+      "mapsPlayed": 200,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    46,
+    45,
+    46,
+    34,
+    36,
+    36,
+    36,
+    36,
+    41,
+    40,
+    39,
+    33,
+    35,
+    33,
+    33
+  ],
+  "news": [
+    {
+      "name": "SAW, Cloud9, SINNERS and Sangal qualify for Europe RMRs",
+      "link": "/news/39681/saw-cloud9-sinners-and-sangal-qualify-for-europe-rmrs"
+    },
+    {
+      "name": "ENCE and TSM in trouble as EU RMR CQ day 1 reaches end",
+      "link": "/news/39675/ence-and-tsm-in-trouble-as-eu-rmr-cq-day-1-reaches-end"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "C9, B8 secure last Rio EU closed qualifier spots",
+      "link": "/news/39657/c9-b8-secure-last-rio-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "Monte, B8 among teams through to ESL Challenger Atlanta EU closed qualifier",
+      "link": "/news/39646/monte-b8-among-teams-through-to-esl-challenger-atlanta-eu-closed-qualifier"
+    },
+    {
+      "name": "fnatic, OG advance to IEM Rio EU closed qualifier",
+      "link": "/news/39629/fnatic-og-advance-to-iem-rio-eu-closed-qualifier"
+    },
+    {
+      "name": "BC.Game add KWERTZZ",
+      "link": "/news/39628/bcgame-add-kwertzz"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Metizport to BLAST Showdown as Johnny Speeds suffer another narrow miss",
+      "link": "/news/39551/metizport-to-blast-showdown-as-johnny-speeds-suffer-another-narrow-miss"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "AMKAL settle on topo to replace ICY",
+      "link": "/news/39488/amkal-settle-on-topo-to-replace-icy"
+    },
+    {
+      "name": "The MongolZ and 3DMAX march on in Mumbai",
+      "link": "/news/39461/the-mongolz-and-3dmax-march-on-in-mumbai"
+    },
+    {
+      "name": "Aurora and Eternal Fire top groups at Skyesports Championship",
+      "link": "/news/39458/aurora-and-eternal-fire-top-groups-at-skyesports-championship"
+    },
+    {
+      "name": "Playoff race wide open after smooth day two at Skyesports Championship",
+      "link": "/news/39451/playoff-race-wide-open-after-smooth-day-two-at-skyesports-championship"
+    },
+    {
+      "name": "blameF stars en route to first event win in fnatic",
+      "link": "/news/39443/blamef-stars-en-route-to-first-event-win-in-fnatic"
+    },
+    {
+      "name": "PARIVISION round out roster with alpha",
+      "link": "/news/39422/parivision-round-out-roster-with-alpha"
+    },
+    {
+      "name": "Skyesports Championship groups and schedule",
+      "link": "/news/39383/skyesports-championship-groups-and-schedule"
+    },
+    {
+      "name": "Main takeaways from BLAST Fall Groups rosters",
+      "link": "/news/39372/main-takeaways-from-blast-fall-groups-rosters"
+    },
+    {
+      "name": "BLEED, PARIVISION and DMS invited to Skyesports Championship; FURIA withdraw",
+      "link": "/news/39373/bleed-parivision-and-dms-invited-to-skyesports-championship-furia-withdraw"
+    },
+    {
+      "name": "kassad: \"nexa's stats in the last six months don't reflect his capabilities at all\"",
+      "link": "/news/39342/kassad-nexas-stats-in-the-last-six-months-dont-reflect-his-capabilities-at-all"
+    },
+    {
+      "name": "BLEED add nexa for faveN",
+      "link": "/news/39337/bleed-add-nexa-for-faven"
+    },
+    {
+      "name": "Skyesports increase prize pool and team count for Mumbai Championship",
+      "link": "/news/39336/skyesports-increase-prize-pool-and-team-count-for-mumbai-championship"
+    },
+    {
+      "name": "3DMAX qualify for Skyesports Championship",
+      "link": "/news/39262/3dmax-qualify-for-skyesports-championship"
+    },
+    {
+      "name": "Nivera makes CS return in Revenant alongside NBK-",
+      "link": "/news/39173/nivera-makes-cs-return-in-revenant-alongside-nbk"
+    },
+    {
+      "name": "NIP and The MongolZ secure YaLLa Compass playoff berths",
+      "link": "/news/39166/nip-and-the-mongolz-secure-yalla-compass-playoff-berths"
+    },
+    {
+      "name": "Team ranking: May 2024",
+      "link": "/news/39148/team-ranking-may-2024"
+    },
+    {
+      "name": "TheMongolz crowned MESA Nomadic Masters champions in Ulaanbaatar",
+      "link": "/news/39134/themongolz-crowned-mesa-nomadic-masters-champions-in-ulaanbaatar"
+    },
+    {
+      "name": "TheMongolz into Nomadic Masters grand final",
+      "link": "/news/39126/themongolz-into-nomadic-masters-grand-final"
+    },
+    {
+      "name": "All you need to know about IEM Dallas groups fantasy",
+      "link": "/news/39072/all-you-need-to-know-about-iem-dallas-groups-fantasy"
+    },
+    {
+      "name": "Sangal steal RES title from Zero Tenacity",
+      "link": "/news/39053/sangal-steal-res-title-from-zero-tenacity"
+    },
+    {
+      "name": "500 sign CeRq and oxygeN",
+      "link": "/news/39034/500-sign-cerq-and-oxygen"
+    },
+    {
+      "name": "ATOX clinch last MESA Nomadic Masters spot",
+      "link": "/news/39009/atox-clinch-last-mesa-nomadic-masters-spot"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "nawwk on HLTV Confirmed talking Apeks, BLEED, Swedish CS, EPL results",
+      "link": "/news/38973/nawwk-on-hltv-confirmed-talking-apeks-bleed-swedish-cs-epl-results"
+    },
+    {
+      "name": "B8 claim first title with headtr1ck in CCT Series 2",
+      "link": "/news/38971/b8-claim-first-title-with-headtr1ck-in-cct-series-2"
+    },
+    {
+      "name": "BLEED sign nawwk and jkaem",
+      "link": "/news/38961/bleed-sign-nawwk-and-jkaem"
+    },
+    {
+      "name": "Aurora to replace Apeks at MESA Nomadic Masters Spring",
+      "link": "/news/38954/aurora-to-replace-apeks-at-mesa-nomadic-masters-spring"
+    },
+    {
+      "name": "EPL S19 playoffs fantasy padding explained",
+      "link": "/news/38926/epl-s19-playoffs-fantasy-padding-explained"
+    },
+    {
+      "name": "BetBoom among invites to CCT Series 2 playoffs",
+      "link": "/news/38924/betboom-among-invites-to-cct-series-2-playoffs"
+    },
+    {
+      "name": "AMKAL win inaugural CCT Season 2 EU Series",
+      "link": "/news/38912/amkal-win-inaugural-cct-season-2-eu-series"
+    },
+    {
+      "name": "Chinggis Warriors qualify for MESA Nomadic Masters Spring",
+      "link": "/news/38904/chinggis-warriors-qualify-for-mesa-nomadic-masters-spring"
+    },
+    {
+      "name": "Sashi complete 32-map campaign to qualify for YaLLa Compass 2024",
+      "link": "/news/38900/sashi-complete-32-map-campaign-to-qualify-for-yalla-compass-2024"
+    },
+    {
+      "name": "BLEED invited to MESA Nomadic Masters Spring",
+      "link": "/news/38886/bleed-invited-to-mesa-nomadic-masters-spring"
+    },
+    {
+      "name": "fnatic, OG & more to play in CCT Series 1 playoffs",
+      "link": "/news/38876/fnatic-og-more-to-play-in-cct-series-1-playoffs"
+    },
+    {
+      "name": "jL's golden card among most picked as EPL Groups C and D fantasy goes live",
+      "link": "/news/38867/jls-golden-card-among-most-picked-as-epl-groups-c-and-d-fantasy-goes-live"
+    },
+    {
+      "name": "Gaimin Gladiators invited to MESA Nomadic Masters Spring 2024",
+      "link": "/news/38842/gaimin-gladiators-invited-to-mesa-nomadic-masters-spring-2024"
+    },
+    {
+      "name": "BLEED qualify for Thunderpick World Championship",
+      "link": "/news/38827/bleed-qualify-for-thunderpick-world-championship"
+    },
+    {
+      "name": "CCT Europe Series 1 group teams announced",
+      "link": "/news/38810/cct-europe-series-1-group-teams-announced"
+    },
+    {
+      "name": "BLEED sign VLDN after a successful trial period",
+      "link": "/news/38694/bleed-sign-vldn-after-a-successful-trial-period"
+    },
+    {
+      "name": "Belgrade to host $500,000 BetBoom Dacha event",
+      "link": "/news/38665/belgrade-to-host-500000-betboom-dacha-event"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "CSGOEmpire announces $50,000 online tournament",
+      "link": "/news/38624/csgoempire-announces-50000-online-tournament"
+    },
+    {
+      "name": "Rebels sign innocent on trial",
+      "link": "/news/38617/rebels-sign-innocent-on-trial"
+    },
+    {
+      "name": "lauNX departs BLEED; VLDN joins on trial",
+      "link": "/news/38449/launx-departs-bleed-vldn-joins-on-trial"
+    },
+    {
+      "name": "fnatic claim RES Series 1 title over BLEED",
+      "link": "/news/38438/fnatic-claim-res-series-1-title-over-bleed"
+    },
+    {
+      "name": "G2 part ways with jks",
+      "link": "/news/38347/g2-part-ways-with-jks"
+    },
+    {
+      "name": "TSM bench MoDo",
+      "link": "/news/38318/tsm-bench-modo"
+    },
+    {
+      "name": "FASHR, VLDN, birdfromsky enter free agency",
+      "link": "/news/38218/fashr-vldn-birdfromsky-enter-free-agency"
+    },
+    {
+      "name": "kassad after near-loss to Arsenal's Zinchenko: \"Changes are coming\"",
+      "link": "/news/38169/kassad-after-near-loss-to-arsenals-zinchenko-changes-are-coming"
+    },
+    {
+      "name": "IEM Katowice playoffs set to play on latest update",
+      "link": "/news/38162/iem-katowice-playoffs-set-to-play-on-latest-update"
+    },
+    {
+      "name": "Espionage, Nemiga clinch final IEM Chengdu EU closed qualifier spots",
+      "link": "/news/38080/espionage-nemiga-clinch-final-iem-chengdu-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "Sources: TSM and Sprout in talks over Zyphon transfer",
+      "link": "/news/38060/sources-tsm-and-sprout-in-talks-over-zyphon-transfer"
+    },
+    {
+      "name": "Compass Spring Contenders teams set",
+      "link": "/news/38051/compass-spring-contenders-teams-set"
+    },
+    {
+      "name": "Bold Predictions for 2024: Who are they?",
+      "link": "/news/37987/bold-predictions-for-2024-who-are-they"
+    },
+    {
+      "name": "Guild Eagles, AMKAL make IEM Chengdu closed qualifier",
+      "link": "/news/37986/guild-eagles-amkal-make-iem-chengdu-closed-qualifier"
+    },
+    {
+      "name": "TSM bench JACKZ",
+      "link": "/news/37974/tsm-bench-jackz"
+    },
+    {
+      "name": "PGL Copenhagen EU Closed Qualifiers team list finalized*",
+      "link": "/news/37971/pgl-copenhagen-eu-closed-qualifiers-team-list-finalized"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "Road to PGL Major Copenhagen set to begin with spree of open qualifiers",
+      "link": "/news/37909/road-to-pgl-major-copenhagen-set-to-begin-with-spree-of-open-qualifiers"
+    },
+    {
+      "name": "A look at 2024 on HLTV Confirmed: road map and predictions",
+      "link": "/news/37905/a-look-at-2024-on-hltv-confirmed-road-map-and-predictions"
+    },
+    {
+      "name": "Top 20 players of 2023: device (11)",
+      "link": "/news/37900/top-20-players-of-2023-device-11"
+    },
+    {
+      "name": "TSM add joel on two-month probation period",
+      "link": "/news/37901/tsm-add-joel-on-two-month-probation-period"
+    },
+    {
+      "name": "BLAST expand partner list with Virtus.pro, Falcons, Spirit, GamerLegion",
+      "link": "/news/37896/blast-expand-partner-list-with-virtuspro-falcons-spirit-gamerlegion"
+    },
+    {
+      "name": "Official: TSM add Rejin as head coach",
+      "link": "/news/37889/official-tsm-add-rejin-as-head-coach"
+    },
+    {
+      "name": "CYPHER rounds out BLEED's lineup",
+      "link": "/news/37888/cypher-rounds-out-bleeds-lineup"
+    },
+    {
+      "name": "BLEED add lauNX on loan*",
+      "link": "/news/37883/bleed-add-launx-on-loan"
+    },
+    {
+      "name": "BLEED announce CeRq signing",
+      "link": "/news/37873/bleed-announce-cerq-signing"
+    },
+    {
+      "name": "BLEED sign faveN",
+      "link": "/news/37864/bleed-sign-faven"
+    },
+    {
+      "name": "BLEED announce hampus signing",
+      "link": "/news/37853/bleed-announce-hampus-signing"
+    },
+    {
+      "name": "kassad on becoming BLEED's head coach: \"My first task is finding an IGL and AWPer\"",
+      "link": "/news/37619/kassad-on-becoming-bleeds-head-coach-my-first-task-is-finding-an-igl-and-awper"
+    }
+  ]
+}

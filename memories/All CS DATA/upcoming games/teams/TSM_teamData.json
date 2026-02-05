@@ -1,0 +1,1054 @@
+{
+  "id": 5996,
+  "name": "TSM",
+  "logo": "https://img-cdn.hltv.org/teamlogo/xYv5kmlnO1npqv0QVHrfrC.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=42838e0e9e80be00b9c5829869818956",
+  "twitter": "https://www.twitter.com/i/user/286505380",
+  "country": {
+    "name": "Denmark",
+    "code": "DK"
+  },
+  "rank": 43,
+  "players": [
+    {
+      "name": "valde",
+      "id": 9031,
+      "timeOnTeam": "11 months",
+      "mapsPlayed": 220,
+      "type": "Starter"
+    },
+    {
+      "name": "Zyphon",
+      "id": 20090,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 116,
+      "type": "Starter"
+    },
+    {
+      "name": "acoR",
+      "id": 10330,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 86,
+      "type": "Starter"
+    },
+    {
+      "name": "Altekz",
+      "id": 16705,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 86,
+      "type": "Starter"
+    },
+    {
+      "name": "niko",
+      "id": 10264,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 86,
+      "type": "Starter"
+    },
+    {
+      "id": 7150,
+      "name": "Rejin",
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 127,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    122,
+    89,
+    69,
+    79,
+    66,
+    48,
+    43
+  ],
+  "news": [
+    {
+      "name": "1WIN, Enterprise, AMKAL and Zero Tenacity eliminated as EU RMR CQ day two concludes",
+      "link": "/news/39683/1win-enterprise-amkal-and-zero-tenacity-eliminated-as-eu-rmr-cq-day-two-concludes"
+    },
+    {
+      "name": "ENCE and TSM in trouble as EU RMR CQ day 1 reaches end",
+      "link": "/news/39675/ence-and-tsm-in-trouble-as-eu-rmr-cq-day-1-reaches-end"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "fnatic, OG advance to IEM Rio EU closed qualifier",
+      "link": "/news/39629/fnatic-og-advance-to-iem-rio-eu-closed-qualifier"
+    },
+    {
+      "name": "BC.Game add KWERTZZ",
+      "link": "/news/39628/bcgame-add-kwertzz"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Metizport sign L00m1; Plopski takes on the mantle of IGL",
+      "link": "/news/39613/metizport-sign-l00m1-plopski-takes-on-the-mantle-of-igl"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Metizport to BLAST Showdown as Johnny Speeds suffer another narrow miss",
+      "link": "/news/39551/metizport-to-blast-showdown-as-johnny-speeds-suffer-another-narrow-miss"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Talon confirm re-entry into Counter-Strike with AZR-led team",
+      "link": "/news/39499/talon-confirm-re-entry-into-counter-strike-with-azr-led-team"
+    },
+    {
+      "name": "JACKZ and ritchiEE join Project G",
+      "link": "/news/39417/jackz-and-ritchiee-join-project-g"
+    },
+    {
+      "name": "New TSM debuts with SkinClub Summer Cup win",
+      "link": "/news/39385/new-tsm-debuts-with-skinclub-summer-cup-win"
+    },
+    {
+      "name": "Revenant, TSM among Shuffle Masters invites",
+      "link": "/news/39374/revenant-tsm-among-shuffle-masters-invites"
+    },
+    {
+      "name": "blameF and k0nfig were close to signing with TSM, Rejin reveals",
+      "link": "/news/39339/blamef-and-k0nfig-were-close-to-signing-with-tsm-rejin-reveals"
+    },
+    {
+      "name": "TSM sign trio to complete Danish roster",
+      "link": "/news/39330/tsm-sign-trio-to-complete-danish-roster"
+    },
+    {
+      "name": "GamerLegion bid farewell to acoR",
+      "link": "/news/39323/gamerlegion-bid-farewell-to-acor"
+    },
+    {
+      "name": "Sangal complete heroic lower bracket run to qualify for EPL S20",
+      "link": "/news/39191/sangal-complete-heroic-lower-bracket-run-to-qualify-for-epl-s20"
+    },
+    {
+      "name": "TSM enter ESL Impact with Shimmer signing",
+      "link": "/news/39063/tsm-enter-esl-impact-with-shimmer-signing"
+    },
+    {
+      "name": "5W enter CS with team headlined by Thomas and joel",
+      "link": "/news/39020/5w-enter-cs-with-team-headlined-by-thomas-and-joel"
+    },
+    {
+      "name": "SaMey signs with Sangal after stand-in spell",
+      "link": "/news/38917/samey-signs-with-sangal-after-stand-in-spell"
+    },
+    {
+      "name": "TSM release poizon, JACKZ, KWERTZZ",
+      "link": "/news/38883/tsm-release-poizon-jackz-kwertzz"
+    },
+    {
+      "name": "OG promote Lambert to head coach",
+      "link": "/news/38803/og-promote-lambert-to-head-coach"
+    },
+    {
+      "name": "OG bench regali, MoDo to stand in",
+      "link": "/news/38724/og-bench-regali-modo-to-stand-in"
+    },
+    {
+      "name": "jottAAA joins Sangal",
+      "link": "/news/38651/jottaaa-joins-sangal"
+    },
+    {
+      "name": "What to know about the PGL Major Opening Stage fantasy game",
+      "link": "/news/38498/what-to-know-about-the-pgl-major-opening-stage-fantasy-game"
+    },
+    {
+      "name": "Sprout release Anlelele, bench sL1m3",
+      "link": "/news/38492/sprout-release-anlelele-bench-sl1m3"
+    },
+    {
+      "name": "NRG sign autimatic",
+      "link": "/news/38457/nrg-sign-autimatic"
+    },
+    {
+      "name": "Skyesports Masters EU closed qualifier invites revealed",
+      "link": "/news/38444/skyesports-masters-eu-closed-qualifier-invites-revealed"
+    },
+    {
+      "name": "Preasy and Metizport make IEM Dallas closed qualifier",
+      "link": "/news/38416/preasy-and-metizport-make-iem-dallas-closed-qualifier"
+    },
+    {
+      "name": "Jumpy named new Sangal coach",
+      "link": "/news/38349/jumpy-named-new-sangal-coach"
+    },
+    {
+      "name": "TSM finalize roster with poizon and KWERTZZ",
+      "link": "/news/38327/tsm-finalize-roster-with-poizon-and-kwertzz"
+    },
+    {
+      "name": "TSM bench MoDo",
+      "link": "/news/38318/tsm-bench-modo"
+    },
+    {
+      "name": "Juve open to offers after ITB fail to reach Major",
+      "link": "/news/38258/juve-open-to-offers-after-itb-fail-to-reach-major"
+    },
+    {
+      "name": "TSM confirm Zyphon signing; interz benched",
+      "link": "/news/38093/tsm-confirm-zyphon-signing-interz-benched"
+    },
+    {
+      "name": "Sources: TSM and Sprout in talks over Zyphon transfer",
+      "link": "/news/38060/sources-tsm-and-sprout-in-talks-over-zyphon-transfer"
+    },
+    {
+      "name": "TSM bench JACKZ",
+      "link": "/news/37974/tsm-bench-jackz"
+    },
+    {
+      "name": "PGL Copenhagen EU Closed Qualifiers team list finalized*",
+      "link": "/news/37971/pgl-copenhagen-eu-closed-qualifiers-team-list-finalized"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "Road to PGL Major Copenhagen set to begin with spree of open qualifiers",
+      "link": "/news/37909/road-to-pgl-major-copenhagen-set-to-begin-with-spree-of-open-qualifiers"
+    },
+    {
+      "name": "A look at 2024 on HLTV Confirmed: road map and predictions",
+      "link": "/news/37905/a-look-at-2024-on-hltv-confirmed-road-map-and-predictions"
+    },
+    {
+      "name": "TSM add joel on two-month probation period",
+      "link": "/news/37901/tsm-add-joel-on-two-month-probation-period"
+    },
+    {
+      "name": "Official: TSM add Rejin as head coach",
+      "link": "/news/37889/official-tsm-add-rejin-as-head-coach"
+    },
+    {
+      "name": "CYPHER rounds out BLEED's lineup",
+      "link": "/news/37888/cypher-rounds-out-bleeds-lineup"
+    },
+    {
+      "name": "XTQZZZ interview: Death of the French scene, \"tough period\" in G2, Vitality then vs. now",
+      "link": "/news/37734/xtqzzz-interview-death-of-the-french-scene-tough-period-in-g2-vitality-then-vs-now"
+    },
+    {
+      "name": "Sources: Rejin to take over as TSM head coach",
+      "link": "/news/37705/sources-rejin-to-take-over-as-tsm-head-coach"
+    },
+    {
+      "name": "Into the Breach tie rallen & CRUC1AL down to new deals",
+      "link": "/news/37658/into-the-breach-tie-rallen-cruc1al-down-to-new-deals"
+    },
+    {
+      "name": "CCT Online Finals 4 announced",
+      "link": "/news/37476/cct-online-finals-4-announced"
+    },
+    {
+      "name": "OG invited to Skyesports Championship 5.0",
+      "link": "/news/37374/og-invited-to-skyesports-championship-50"
+    },
+    {
+      "name": "Aurora qualify for Skyesports Championship 5.0",
+      "link": "/news/37339/aurora-qualify-for-skyesports-championship-50"
+    },
+    {
+      "name": "Heroic sign dupreeh until the end of 2023",
+      "link": "/news/37197/heroic-sign-dupreeh-until-the-end-of-2023"
+    },
+    {
+      "name": "XTQZZZ returns to Vitality; apEX renews deal until 2026",
+      "link": "/news/37238/xtqzzz-returns-to-vitality-apex-renews-deal-until-2026"
+    },
+    {
+      "name": "YaLLa to run $450,000 tournament series with finals in UAE",
+      "link": "/news/37237/yalla-to-run-450000-tournament-series-with-finals-in-uae"
+    },
+    {
+      "name": "device extends Astralis contract through 2026",
+      "link": "/news/37235/device-extends-astralis-contract-through-2026"
+    },
+    {
+      "name": "Vitality bid farewell to zonic, Lars Robl",
+      "link": "/news/37226/vitality-bid-farewell-to-zonic-lars-robl"
+    },
+    {
+      "name": "How can Heroic replace cadiaN?",
+      "link": "/news/37217/how-can-heroic-replace-cadian"
+    },
+    {
+      "name": "TSM release XTQZZZ on heels of reported talks with Vitality",
+      "link": "/news/37211/tsm-release-xtqzzz-on-heels-of-reported-talks-with-vitality"
+    },
+    {
+      "name": "All CS:GO Major winners in photographs",
+      "link": "/news/37163/all-csgo-major-winners-in-photographs"
+    },
+    {
+      "name": "1WIN, BNE among teams to reach RO16 of first CS2 open qualifier",
+      "link": "/news/37192/1win-bne-among-teams-to-reach-ro16-of-first-cs2-open-qualifier"
+    },
+    {
+      "name": "First CS2 matches to be featured during ESL Challenger Jönköping qualifiers",
+      "link": "/news/37182/first-cs2-matches-to-be-featured-during-esl-challenger-jnkping-qualifiers"
+    },
+    {
+      "name": "TSM debut with win over former 00NATION squad",
+      "link": "/news/36980/tsm-debut-with-win-over-former-00nation-squad"
+    },
+    {
+      "name": "Into the Breach confirm misutaaa addition",
+      "link": "/news/36970/into-the-breach-confirm-misutaaa-addition"
+    },
+    {
+      "name": "Thomas steps down from Into the Breach",
+      "link": "/news/36959/thomas-steps-down-from-into-the-breach"
+    },
+    {
+      "name": "TSM returns to Counter-Strike with roster featuring JACKZ, valde, CYPHER",
+      "link": "/news/36949/tsm-returns-to-counter-strike-with-roster-featuring-jackz-valde-cypher"
+    },
+    {
+      "name": "Second IEM Sydney EU open qualifier reaches day two; FURIA, rumored TSM lineup eliminated",
+      "link": "/news/36858/second-iem-sydney-eu-open-qualifier-reaches-day-two-furia-rumored-tsm-lineup-eliminated"
+    },
+    {
+      "name": "Into the Breach appoint trace as head coach",
+      "link": "/news/36822/into-the-breach-appoint-trace-as-head-coach"
+    },
+    {
+      "name": "Into the Breach part ways with NEOFRAG*",
+      "link": "/news/36815/into-the-breach-part-ways-with-neofrag"
+    },
+    {
+      "name": "Juve steps down from Into the Breach: \"Sometimes you have to focus on you\"",
+      "link": "/news/36802/juve-steps-down-from-into-the-breach-sometimes-you-have-to-focus-on-you"
+    },
+    {
+      "name": "XTQZZZ no longer part of new TSM project",
+      "link": "/news/36778/xtqzzz-no-longer-part-of-new-tsm-project"
+    },
+    {
+      "name": "Media: TSM complete roster with valde, MoDo",
+      "link": "/news/36705/media-tsm-complete-roster-with-valde-modo"
+    },
+    {
+      "name": "CYPHER departs Into the Breach",
+      "link": "/news/36608/cypher-departs-into-the-breach"
+    },
+    {
+      "name": "Media: CYPHER, JACKZ, interz close to signing with TSM",
+      "link": "/news/36602/media-cypher-jackz-interz-close-to-signing-with-tsm"
+    },
+    {
+      "name": "Flashback: The rise and fall of French Counter-Strike",
+      "link": "/news/36197/flashback-the-rise-and-fall-of-french-counter-strike"
+    },
+    {
+      "name": "TSM reaffirm commitment in returning to Counter-Strike",
+      "link": "/news/35900/tsm-reaffirm-commitment-in-returning-to-counter-strike"
+    },
+    {
+      "name": "The HLTV Award Show panel's best five of 2022",
+      "link": "/news/35378/the-hltv-award-show-panels-best-five-of-2022"
+    },
+    {
+      "name": "Flashback: The SK/LG lineup that put Brazil back on the CS map",
+      "link": "/news/34920/flashback-the-sk-lg-lineup-that-put-brazil-back-on-the-cs-map"
+    },
+    {
+      "name": "The final legacy player: dupreeh's journey to 18 Majors",
+      "link": "/news/34893/the-final-legacy-player-dupreehs-journey-to-18-majors"
+    },
+    {
+      "name": "IEM Rio Major profile: Cloud9",
+      "link": "/news/34830/iem-rio-major-profile-cloud9"
+    },
+    {
+      "name": "device to return to Astralis - Report",
+      "link": "/news/34894/device-to-return-to-astralis-report"
+    },
+    {
+      "name": "IEM Rio Major profile: Bad News Eagles",
+      "link": "/news/34838/iem-rio-major-profile-bad-news-eagles"
+    },
+    {
+      "name": "TSM announce 2023 CS:GO return, to focus on Europe",
+      "link": "/news/34691/tsm-announce-2023-csgo-return-to-focus-on-europe"
+    },
+    {
+      "name": "cajunb to stand in for Astralis Talent",
+      "link": "/news/34624/cajunb-to-stand-in-for-astralis-talent"
+    },
+    {
+      "name": "CSGO10: The rise of Brazilian Counter-Strike (2016)",
+      "link": "/news/34403/csgo10-the-rise-of-brazilian-counter-strike-2016"
+    },
+    {
+      "name": "CSGO10: The year of black-and-orange domination (2015)",
+      "link": "/news/34394/csgo10-the-year-of-black-and-orange-domination-2015"
+    },
+    {
+      "name": "The crown that has eluded the journeyed IGL: karrigan's chance to finally claim a Major",
+      "link": "/news/33799/the-crown-that-has-eluded-the-journeyed-igl-karrigans-chance-to-finally-claim-a-major"
+    },
+    {
+      "name": "SEMPHIS returns as coach of Gaimin Gladiators",
+      "link": "/news/33466/semphis-returns-as-coach-of-gaimin-gladiators"
+    },
+    {
+      "name": "Top 20 players of 2021: device (11)",
+      "link": "/news/33096/top-20-players-of-2021-device-11"
+    },
+    {
+      "name": "Top 20 players of 2021: Twistzz (17)",
+      "link": "/news/33068/top-20-players-of-2021-twistzz-17"
+    },
+    {
+      "name": "Gone, but not to be forgotten: The legacy of Astralis, the greatest team of all time (Part 1)",
+      "link": "/news/33042/gone-but-not-to-be-forgotten-the-legacy-of-astralis-the-greatest-team-of-all-time-part-1"
+    },
+    {
+      "name": "The final guard: Five legacy Major players left standing",
+      "link": "/news/32611/the-final-guard-five-legacy-major-players-left-standing"
+    },
+    {
+      "name": "autimatic leaves Counter-Strike",
+      "link": "/news/31140/autimatic-leaves-counter-strike"
+    },
+    {
+      "name": "Top 20 players of 2020: device (3)",
+      "link": "/news/31006/top-20-players-of-2020-device-3"
+    },
+    {
+      "name": "Top 20 players of 2020: dupreeh (9)",
+      "link": "/news/30958/top-20-players-of-2020-dupreeh-9"
+    },
+    {
+      "name": "The story of Kinguin, the first international superteam",
+      "link": "/news/29735/the-story-of-kinguin-the-first-international-superteam"
+    },
+    {
+      "name": "fnatic return to No.1 in world rankings",
+      "link": "/news/29533/fnatic-return-to-no1-in-world-rankings"
+    },
+    {
+      "name": "SicK retires from competitive play",
+      "link": "/news/29505/sick-retires-from-competitive-play"
+    },
+    {
+      "name": "FNS, Subroza, WARDELL headline newly-formed roster",
+      "link": "/news/28966/fns-subroza-wardell-headline-newly-formed-roster"
+    },
+    {
+      "name": "Top 20 players of 2019: device (3)",
+      "link": "/news/28864/top-20-players-of-2019-device-3"
+    },
+    {
+      "name": "Cloud9 take down eUnited to finalize DreamHack Open Leipzig team list",
+      "link": "/news/28824/cloud9-take-down-eunited-to-finalize-dreamhack-open-leipzig-team-list"
+    },
+    {
+      "name": "Top 20 players of 2019: Twistzz (9)",
+      "link": "/news/28822/top-20-players-of-2019-twistzz-9"
+    },
+    {
+      "name": "Top 20 players of 2019: Xyp9x (14)",
+      "link": "/news/28786/top-20-players-of-2019-xyp9x-14"
+    },
+    {
+      "name": "Top 20 players of 2019: dupreeh (16)",
+      "link": "/news/28766/top-20-players-of-2019-dupreeh-16"
+    },
+    {
+      "name": "Evil Geniuses return to Counter-Strike with signing of NRG roster",
+      "link": "/news/27970/evil-geniuses-return-to-counter-strike-with-signing-of-nrg-roster"
+    },
+    {
+      "name": "A year at the summit: how Astralis wrote history",
+      "link": "/news/26664/a-year-at-the-summit-how-astralis-wrote-history"
+    },
+    {
+      "name": "SicK signs for compLexity",
+      "link": "/news/26360/sick-signs-for-complexity"
+    },
+    {
+      "name": "Top 20 players of 2018: Twistzz (12)",
+      "link": "/news/25790/top-20-players-of-2018-twistzz-12"
+    },
+    {
+      "name": "Top 20 players of 2018: Xyp9x (13)",
+      "link": "/news/25782/top-20-players-of-2018-xyp9x-13"
+    },
+    {
+      "name": "Top 20 players of 2018: autimatic (17)",
+      "link": "/news/25758/top-20-players-of-2018-autimatic-17"
+    },
+    {
+      "name": "Project Destiny: Bravado's search for \"real Counter-Strike\"",
+      "link": "/news/25494/project-destiny-bravados-search-for-real-counter-strike"
+    },
+    {
+      "name": "HLTV Confirmed guest profile: seang@res",
+      "link": "/news/25479/hltv-confirmed-guest-profile-seangres"
+    },
+    {
+      "name": "Top 20 players of 2017: Xyp9x (13)",
+      "link": "/news/22391/top-20-players-of-2017-xyp9x-13"
+    },
+    {
+      "name": "Americas Minor Preview",
+      "link": "/news/21916/americas-minor-preview"
+    },
+    {
+      "name": "PGL Major Krakow: The Rookies",
+      "link": "/news/21017/pgl-major-krakow-the-rookies"
+    },
+    {
+      "name": "Misfits and dignitas join PEA",
+      "link": "/news/20554/misfits-and-dignitas-join-pea"
+    },
+    {
+      "name": "BMC complete ECS S3 NA team list",
+      "link": "/news/20067/bmc-complete-ecs-s3-na-team-list"
+    },
+    {
+      "name": "Renegades through to ECS S3",
+      "link": "/news/20056/renegades-through-to-ecs-s3"
+    },
+    {
+      "name": "ELEAGUE Major: Veterans",
+      "link": "/news/19665/eleague-major-veterans"
+    },
+    {
+      "name": "Top 20 players of 2016: device (3)",
+      "link": "/news/19647/top-20-players-of-2016-device-3"
+    },
+    {
+      "name": "DH Las Vegas NA qual invites revealed",
+      "link": "/news/19600/dh-las-vegas-na-qual-invites-revealed"
+    },
+    {
+      "name": "Rogue win ESEA S23 GC",
+      "link": "/news/19589/rogue-win-esea-s23-gc"
+    },
+    {
+      "name": "ESEA S23 GC day 1 recap",
+      "link": "/news/19580/esea-s23-gc-day-1-recap"
+    },
+    {
+      "name": "TSM secure a spot in EPL Season 5",
+      "link": "/news/19579/tsm-secure-a-spot-in-epl-season-5"
+    },
+    {
+      "name": "Players choose EPL over PEA",
+      "link": "/news/19578/players-choose-epl-over-pea"
+    },
+    {
+      "name": "Top 20 players of 2016: Kjaerbye (16)",
+      "link": "/news/19575/top-20-players-of-2016-kjaerbye-16"
+    },
+    {
+      "name": "ESEA S23 GC set to start tomorrow",
+      "link": "/news/19571/esea-s23-gc-set-to-start-tomorrow"
+    },
+    {
+      "name": "Looking back at 2016",
+      "link": "/news/19555/looking-back-at-2016"
+    },
+    {
+      "name": "TSM drop sg@res after PEA letter***",
+      "link": "/news/19545/tsm-drop-sgres-after-pea-letter"
+    },
+    {
+      "name": "Players protest PEA exclusivity",
+      "link": "/news/19543/players-protest-pea-exclusivity"
+    },
+    {
+      "name": "VG, BigGods to miss ESEA GC",
+      "link": "/news/19542/vg-biggods-to-miss-esea-gc"
+    },
+    {
+      "name": "ELEAGUE Major Main Qualifier preview",
+      "link": "/news/19456/eleague-major-main-qualifier-preview"
+    },
+    {
+      "name": "TSM add seang@res and ShahZaM",
+      "link": "/news/19461/tsm-add-seangres-and-shahzam"
+    },
+    {
+      "name": "Video: sancz vs. TSM",
+      "link": "/news/19413/video-sancz-vs-tsm"
+    },
+    {
+      "name": "ESEA Premier Season 23 finished",
+      "link": "/news/19408/esea-premier-season-23-finished"
+    },
+    {
+      "name": "Team Ranking: November 2016",
+      "link": "/news/19406/team-ranking-november-2016"
+    },
+    {
+      "name": "Video: SicK vs. Muffin Lightning",
+      "link": "/news/19405/video-sick-vs-muffin-lightning"
+    },
+    {
+      "name": "Video: SEMPHIS vs. Immortals",
+      "link": "/news/19403/video-semphis-vs-immortals"
+    },
+    {
+      "name": "Cloud9 beat TSM, to Major qualifier",
+      "link": "/news/19397/cloud9-beat-tsm-to-major-qualifier"
+    },
+    {
+      "name": "Immortals to ELEAGUE Major qualifier",
+      "link": "/news/19394/immortals-to-eleague-major-qualifier"
+    },
+    {
+      "name": "TSM knock ML out of Minor",
+      "link": "/news/19396/tsm-knock-ml-out-of-minor"
+    },
+    {
+      "name": "steel: \"The veto was our mistake\"",
+      "link": "/news/19385/steel-the-veto-was-our-mistake"
+    },
+    {
+      "name": "C9, Immortals to upper final at Minor",
+      "link": "/news/19383/c9-immortals-to-upper-final-at-minor"
+    },
+    {
+      "name": "Muffin Lightning replace EF at Minor",
+      "link": "/news/19268/muffin-lightning-replace-ef-at-minor"
+    },
+    {
+      "name": "Immortals win iBP Masters",
+      "link": "/news/19233/immortals-win-ibp-masters"
+    },
+    {
+      "name": "FaZe breeze past TSM",
+      "link": "/news/19219/faze-breeze-past-tsm"
+    },
+    {
+      "name": "RNG and IMT win Group B openers",
+      "link": "/news/19214/rng-and-imt-win-group-b-openers"
+    },
+    {
+      "name": "iBUYPOWER Masters viewer's guide",
+      "link": "/news/19199/ibuypower-masters-viewers-guide"
+    },
+    {
+      "name": "iBUYPOWER Masters preview",
+      "link": "/news/19177/ibuypower-masters-preview"
+    },
+    {
+      "name": "Americas Minor teams decided",
+      "link": "/news/19180/americas-minor-teams-decided"
+    },
+    {
+      "name": "Americas Minor closed qual. groups",
+      "link": "/news/19164/americas-minor-closed-qual-groups"
+    },
+    {
+      "name": "Road to the ELEAGUE Major pt. 1",
+      "link": "/news/19131/road-to-the-eleague-major-pt-1"
+    },
+    {
+      "name": "F3 substitute GODSENT at iBP Masters",
+      "link": "/news/19081/f3-substitute-godsent-at-ibp-masters"
+    },
+    {
+      "name": "ELEAGUE to host Americas Minor",
+      "link": "/news/19079/eleague-to-host-americas-minor"
+    },
+    {
+      "name": "ESL Pro League S4 Finals preview",
+      "link": "/news/19031/esl-pro-league-s4-finals-preview"
+    },
+    {
+      "name": "Groups for iBP Masters revealed",
+      "link": "/news/18928/groups-for-ibp-masters-revealed"
+    },
+    {
+      "name": "Team Ranking: September 2016",
+      "link": "/news/18842/team-ranking-september-2016"
+    },
+    {
+      "name": "Teams for ECS Season 2 determined",
+      "link": "/news/18844/teams-for-ecs-season-2-determined"
+    },
+    {
+      "name": "ESL One New York preview",
+      "link": "/news/18767/esl-one-new-york-preview"
+    },
+    {
+      "name": "OpTic qualify for ESL One New York",
+      "link": "/news/18778/optic-qualify-for-esl-one-new-york"
+    },
+    {
+      "name": "iBP Masters teams revealed",
+      "link": "/news/18776/ibp-masters-teams-revealed"
+    },
+    {
+      "name": "Immortals win iBP Fall Invitational",
+      "link": "/news/18731/immortals-win-ibp-fall-invitational"
+    },
+    {
+      "name": "autimatic: \"We'd rather play VP...\"",
+      "link": "/news/18723/autimatic-wed-rather-play-vp"
+    },
+    {
+      "name": "iBP Fall Inv. with $16,000 pool",
+      "link": "/news/18705/ibp-fall-inv-with-16000-pool"
+    },
+    {
+      "name": "ELEAGUE S2 NA teams found",
+      "link": "/news/18689/eleague-s2-na-teams-found"
+    },
+    {
+      "name": "ELEAGUE NA preliminary set to start",
+      "link": "/news/18675/eleague-na-preliminary-set-to-start"
+    },
+    {
+      "name": "PEA to launch with $1m league",
+      "link": "/news/18632/pea-to-launch-with-1m-league"
+    },
+    {
+      "name": "SL i-League StarSeries S2 preview",
+      "link": "/news/18594/sl-i-league-starseries-s2-preview"
+    },
+    {
+      "name": "Team Ranking: August 2016",
+      "link": "/news/18599/team-ranking-august-2016"
+    },
+    {
+      "name": "Immortals win Northern Arena",
+      "link": "/news/18591/immortals-win-northern-arena"
+    },
+    {
+      "name": "CLG, Echo Fox, OpTic to playoffs",
+      "link": "/news/18578/clg-echo-fox-optic-to-playoffs"
+    },
+    {
+      "name": "First round of Toronto day 2 finished",
+      "link": "/news/18576/first-round-of-toronto-day-2-finished"
+    },
+    {
+      "name": "Teams for Dew Leagues out *",
+      "link": "/news/18572/teams-for-dew-leagues-out"
+    },
+    {
+      "name": "Round two at Northern Arena finished",
+      "link": "/news/18570/round-two-at-northern-arena-finished"
+    },
+    {
+      "name": "First round at Northern Arena over",
+      "link": "/news/18569/first-round-at-northern-arena-over"
+    },
+    {
+      "name": "LG drop out of Northern Arena",
+      "link": "/news/18567/lg-drop-out-of-northern-arena"
+    },
+    {
+      "name": "Qualifiers for ESL One NY revealed",
+      "link": "/news/18564/qualifiers-for-esl-one-ny-revealed"
+    },
+    {
+      "name": "Northern Arena viewer's guide",
+      "link": "/news/18560/northern-arena-viewers-guide"
+    },
+    {
+      "name": "Northern Arena Group C & D preview",
+      "link": "/news/18555/northern-arena-group-c-d-preview"
+    },
+    {
+      "name": "Northern Arena Group A & B preview *",
+      "link": "/news/18546/northern-arena-group-a-b-preview"
+    },
+    {
+      "name": "C9 win CyberPowerPC Summer 2016",
+      "link": "/news/18545/c9-win-cyberpowerpc-summer-2016"
+    },
+    {
+      "name": "ESEA S22 Global Challenge preview",
+      "link": "/news/18496/esea-s22-global-challenge-preview"
+    },
+    {
+      "name": "ELEAGUE Season 2 schedule released",
+      "link": "/news/18507/eleague-season-2-schedule-released"
+    },
+    {
+      "name": "OpTic to Northern Arena with desi",
+      "link": "/news/18491/optic-to-northern-arena-with-desi"
+    },
+    {
+      "name": "Northern Arena group draw",
+      "link": "/news/18490/northern-arena-group-draw"
+    },
+    {
+      "name": "Looking back: The endless tale of VP",
+      "link": "/news/18449/looking-back-the-endless-tale-of-vp"
+    },
+    {
+      "name": "Cloud9 add autimatic; Slemmy leaves",
+      "link": "/news/18415/cloud9-add-autimatic-slemmy-leaves"
+    },
+    {
+      "name": "Looking back: fnatic after pronax",
+      "link": "/news/18423/looking-back-fnatic-after-pronax"
+    },
+    {
+      "name": "X replace GODSENT at Northern Arena",
+      "link": "/news/18416/x-replace-godsent-at-northern-arena"
+    },
+    {
+      "name": "Northern Arena team list complete",
+      "link": "/news/18382/northern-arena-team-list-complete"
+    },
+    {
+      "name": "Pro League wildcards up for vote",
+      "link": "/news/18348/pro-league-wildcards-up-for-vote"
+    },
+    {
+      "name": "Team Ranking: July 2016",
+      "link": "/news/18341/team-ranking-july-2016"
+    },
+    {
+      "name": "Virtus.pro win ELEAGUE Season 1",
+      "link": "/news/18338/virtuspro-win-eleague-season-1"
+    },
+    {
+      "name": "Na`Vi vs. fnatic semi-final preview",
+      "link": "/news/18318/navi-vs-fnatic-semi-final-preview"
+    },
+    {
+      "name": "Cloud9 win iBP Summer Invitational",
+      "link": "/news/18278/cloud9-win-ibp-summer-invitational"
+    },
+    {
+      "name": "iBP Summer Invitational this weekend",
+      "link": "/news/18270/ibp-summer-invitational-this-weekend"
+    },
+    {
+      "name": "Team Ranking: June 2016",
+      "link": "/news/18204/team-ranking-june-2016"
+    },
+    {
+      "name": "ESL One Cologne Group D preview",
+      "link": "/news/18179/esl-one-cologne-group-d-preview"
+    },
+    {
+      "name": "ELEAGUE Group F Recap",
+      "link": "/news/18180/eleague-group-f-recap"
+    },
+    {
+      "name": "ESL One Cologne Group B preview",
+      "link": "/news/18170/esl-one-cologne-group-b-preview"
+    },
+    {
+      "name": "G2 beat Luminosity to win ECS S1",
+      "link": "/news/18148/g2-beat-luminosity-to-win-ecs-s1"
+    },
+    {
+      "name": "zews: \"People criticise NA too much\"",
+      "link": "/news/18147/zews-people-criticise-na-too-much"
+    },
+    {
+      "name": "Luminosity defeat TSM, to ECS final",
+      "link": "/news/18145/luminosity-defeat-tsm-to-ecs-final"
+    },
+    {
+      "name": "G2 to ECS grand final over fnatic",
+      "link": "/news/18143/g2-to-ecs-grand-final-over-fnatic"
+    },
+    {
+      "name": "SEMPHIS: \"Comfortable playing NA\"",
+      "link": "/news/18142/semphis-comfortable-playing-na"
+    },
+    {
+      "name": "TSM move past Cloud9 to ECS semis",
+      "link": "/news/18140/tsm-move-past-cloud9-to-ecs-semis"
+    },
+    {
+      "name": "G2 to ECS S1 semis over Liquid",
+      "link": "/news/18138/g2-to-ecs-s1-semis-over-liquid"
+    },
+    {
+      "name": "Cloud9 send Astralis home",
+      "link": "/news/18137/cloud9-send-astralis-home"
+    },
+    {
+      "name": "TSM upset Astralis",
+      "link": "/news/18129/tsm-upset-astralis"
+    },
+    {
+      "name": "ECS Season 1 Finals preview",
+      "link": "/news/18116/ecs-season-1-finals-preview"
+    },
+    {
+      "name": "ECS Season 1 Finals viewer's guide",
+      "link": "/news/18113/ecs-season-1-finals-viewers-guide"
+    },
+    {
+      "name": "ELEAGUE Group D recap",
+      "link": "/news/18067/eleague-group-d-recap"
+    },
+    {
+      "name": "fnatic over TSM to Group D final",
+      "link": "/news/18060/fnatic-over-tsm-to-group-d-final"
+    },
+    {
+      "name": "dignitas secure third seed over TSM",
+      "link": "/news/18055/dignitas-secure-third-seed-over-tsm"
+    },
+    {
+      "name": "fnatic breeze past dignitas, top group",
+      "link": "/news/18052/fnatic-breeze-past-dignitas-top-group"
+    },
+    {
+      "name": "FaZe with double win over TSM",
+      "link": "/news/18050/faze-with-double-win-over-tsm"
+    },
+    {
+      "name": "fnatic and FaZe split maps",
+      "link": "/news/18049/fnatic-and-faze-split-maps"
+    },
+    {
+      "name": "ELEAGUE Group D preview",
+      "link": "/news/18038/eleague-group-d-preview"
+    },
+    {
+      "name": "Astralis win ELEAGUE Group C",
+      "link": "/news/18012/astralis-win-eleague-group-c"
+    },
+    {
+      "name": "Groups for ECS S1 finals released",
+      "link": "/news/18010/groups-for-ecs-s1-finals-released"
+    },
+    {
+      "name": "Team Ranking: May 2016",
+      "link": "/news/17925/team-ranking-may-2016"
+    },
+    {
+      "name": "ECS S1 finalists determined",
+      "link": "/news/17905/ecs-s1-finalists-determined"
+    },
+    {
+      "name": "Three more ELEAGUE groups out",
+      "link": "/news/17903/three-more-eleague-groups-out"
+    },
+    {
+      "name": "CyberPowerPC with $15,000",
+      "link": "/news/17900/cyberpowerpc-with-15000"
+    },
+    {
+      "name": "OpTic win MLG Americas Minor",
+      "link": "/news/17864/optic-win-mlg-americas-minor"
+    },
+    {
+      "name": "Tempo Storm secure main qual. spot",
+      "link": "/news/17863/tempo-storm-secure-main-qual-spot"
+    },
+    {
+      "name": "OpTic secure Major qualifier spot",
+      "link": "/news/17856/optic-secure-major-qualifier-spot"
+    },
+    {
+      "name": "TSM eliminate Selfless at MLG Minor",
+      "link": "/news/17855/tsm-eliminate-selfless-at-mlg-minor"
+    },
+    {
+      "name": "OpTic advance over TSM to UB final",
+      "link": "/news/17849/optic-advance-over-tsm-to-ub-final"
+    },
+    {
+      "name": "Selfless over WinOut to Minor playoffs",
+      "link": "/news/17847/selfless-over-winout-to-minor-playoffs"
+    },
+    {
+      "name": "TSM over NRG to Minor playoffs",
+      "link": "/news/17844/tsm-over-nrg-to-minor-playoffs"
+    },
+    {
+      "name": "ESL announce Cologne qual. dates",
+      "link": "/news/17841/esl-announce-cologne-qual-dates"
+    },
+    {
+      "name": "OpTic decimate Selfless, top Group B",
+      "link": "/news/17836/optic-decimate-selfless-top-group-b"
+    },
+    {
+      "name": "MLG Americas Minor viewer's guide",
+      "link": "/news/17828/mlg-americas-minor-viewers-guide"
+    },
+    {
+      "name": "Americas Minor groups & schedule out",
+      "link": "/news/17776/americas-minor-groups-schedule-out"
+    },
+    {
+      "name": "Wfox, TSM, WaR to Americas Minor",
+      "link": "/news/17745/wfox-tsm-war-to-americas-minor"
+    },
+    {
+      "name": "CEVO unveil Americas Minor quals.",
+      "link": "/news/17625/cevo-unveil-americas-minor-quals"
+    },
+    {
+      "name": "ELEAGUE team list completed",
+      "link": "/news/17595/eleague-team-list-completed"
+    },
+    {
+      "name": "Invites for ECS unveiled",
+      "link": "/news/17506/invites-for-ecs-unveiled"
+    },
+    {
+      "name": "MLG Columbus Group B preview",
+      "link": "/news/17382/mlg-columbus-group-b-preview"
+    },
+    {
+      "name": "ESEA with $20k monthly MM league",
+      "link": "/news/17374/esea-with-20k-monthly-mm-league"
+    },
+    {
+      "name": "Cloud9 win iBP Spring Invitational",
+      "link": "/news/17366/cloud9-win-ibp-spring-invitational"
+    },
+    {
+      "name": "adreN to try out for TSM",
+      "link": "/news/17320/adren-to-try-out-for-tsm"
+    },
+    {
+      "name": "List for iBP Invitational complete",
+      "link": "/news/17314/list-for-ibp-invitational-complete"
+    },
+    {
+      "name": "TSM to part ways with vice",
+      "link": "/news/17297/tsm-to-part-ways-with-vice"
+    },
+    {
+      "name": "DH Malmö NA closed qualifier bracket",
+      "link": "/news/17136/dh-malm-na-closed-qualifier-bracket"
+    }
+  ]
+}

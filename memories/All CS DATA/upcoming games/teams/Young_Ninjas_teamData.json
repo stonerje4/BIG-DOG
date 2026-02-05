@@ -1,0 +1,703 @@
+{
+  "id": 10960,
+  "name": "Young Ninjas",
+  "logo": "https://img-cdn.hltv.org/teamlogo/8k9HLAg6m5nbteHcqrMs6P.png?ixlib=java-2.1.0&w=50&s=f8704e29f7b7966365cb2418471ebfc9",
+  "country": {
+    "name": "Europe",
+    "code": "EU"
+  },
+  "rank": 98,
+  "players": [
+    {
+      "name": "jocab",
+      "id": 22759,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 74,
+      "type": "Starter"
+    },
+    {
+      "name": "MisteM",
+      "id": 16811,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 79,
+      "type": "Starter"
+    },
+    {
+      "name": "Silence",
+      "id": 22874,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 79,
+      "type": "Starter"
+    },
+    {
+      "name": "xKacpersky",
+      "id": 23372,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 45,
+      "type": "Starter"
+    },
+    {
+      "name": "BluePho3nix",
+      "id": 13618,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 37,
+      "type": "Starter"
+    },
+    {
+      "id": 17796,
+      "name": "sprayxd",
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 79,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    102,
+    104,
+    98,
+    97,
+    71,
+    57,
+    54,
+    58,
+    62,
+    76,
+    82,
+    95,
+    105,
+    129,
+    102,
+    100,
+    101,
+    101,
+    121,
+    199,
+    201,
+    204,
+    206,
+    205,
+    188,
+    184,
+    133,
+    108,
+    98
+  ],
+  "news": [
+    {
+      "name": "AMKAL snap nine-match losing streak against NIP in Fall Showdown",
+      "link": "/news/39678/amkal-snap-nine-match-losing-streak-against-nip-in-fall-showdown"
+    },
+    {
+      "name": "AMKAL transfer-list Sdaim",
+      "link": "/news/39636/amkal-transfer-list-sdaim"
+    },
+    {
+      "name": "Revenant, TSM among Shuffle Masters invites",
+      "link": "/news/39374/revenant-tsm-among-shuffle-masters-invites"
+    },
+    {
+      "name": "NIP show renewed form in LAN debut with isak",
+      "link": "/news/39163/nip-show-renewed-form-in-lan-debut-with-isak"
+    },
+    {
+      "name": "How Ninjas in Pyjamas hit the reset button",
+      "link": "/news/39054/how-ninjas-in-pyjamas-hit-the-reset-button"
+    },
+    {
+      "name": "isak signing completes NIP rebuild",
+      "link": "/news/38937/isak-signing-completes-nip-rebuild"
+    },
+    {
+      "name": "REZ to miss ESL Pro League Season 19",
+      "link": "/news/38845/rez-to-miss-esl-pro-league-season-19"
+    },
+    {
+      "name": "CCT Europe Series 1 group teams announced",
+      "link": "/news/38810/cct-europe-series-1-group-teams-announced"
+    },
+    {
+      "name": "electroNic to play for Virtus.pro at ESL Pro League S19",
+      "link": "/news/38783/electronic-to-play-for-virtuspro-at-esl-pro-league-s19"
+    },
+    {
+      "name": "Young Ninjas sign xKacpersky",
+      "link": "/news/38761/young-ninjas-sign-xkacpersky"
+    },
+    {
+      "name": "nilo to miss Global Esports Tour Rio",
+      "link": "/news/38707/nilo-to-miss-global-esports-tour-rio"
+    },
+    {
+      "name": "Rare Atom down to two as European contingent leaves",
+      "link": "/news/38649/rare-atom-down-to-two-as-european-contingent-leaves"
+    },
+    {
+      "name": "GODSENT release team after loss of sponsor",
+      "link": "/news/38476/godsent-release-team-after-loss-of-sponsor"
+    },
+    {
+      "name": "EYEBALLERS bench SHiNE, flusha to stand in",
+      "link": "/news/38475/eyeballers-bench-shine-flusha-to-stand-in"
+    },
+    {
+      "name": "fnatic claim RES Series 1 title over BLEED",
+      "link": "/news/38438/fnatic-claim-res-series-1-title-over-bleed"
+    },
+    {
+      "name": "Liquid, NIP, ENCE, BIG invited to $350,000 LAN in India",
+      "link": "/news/38373/liquid-nip-ence-big-invited-to-350000-lan-in-india"
+    },
+    {
+      "name": "Official: NIP confirm changes; Young Ninjas players to stand-in",
+      "link": "/news/38264/official-nip-confirm-changes-young-ninjas-players-to-stand-in"
+    },
+    {
+      "name": "NIP: \"We have to be on the top by January 2025\"",
+      "link": "/news/38195/nip-we-have-to-be-on-the-top-by-january-2025"
+    },
+    {
+      "name": "Metizport qualify for BLAST Premier Spring Showdown",
+      "link": "/news/38189/metizport-qualify-for-blast-premier-spring-showdown"
+    },
+    {
+      "name": "RuStY returns to GODSENT",
+      "link": "/news/38167/rusty-returns-to-godsent"
+    },
+    {
+      "name": "Bold Predictions for 2024: Who are they?",
+      "link": "/news/37987/bold-predictions-for-2024-who-are-they"
+    },
+    {
+      "name": "Top 20 players of 2023: stavn (9)",
+      "link": "/news/37907/top-20-players-of-2023-stavn-9"
+    },
+    {
+      "name": "Top 20 players of 2023: broky (10)",
+      "link": "/news/37897/top-20-players-of-2023-broky-10"
+    },
+    {
+      "name": "NIP unveil new Young Ninjas roster",
+      "link": "/news/37903/nip-unveil-new-young-ninjas-roster"
+    },
+    {
+      "name": "Top 20 players of 2023: huNter- (13)",
+      "link": "/news/37887/top-20-players-of-2023-hunter-13"
+    },
+    {
+      "name": "Top 20 players of 2023: cadiaN (18)",
+      "link": "/news/37863/top-20-players-of-2023-cadian-18"
+    },
+    {
+      "name": "GODSENT add Ro1f, eraa",
+      "link": "/news/37344/godsent-add-ro1f-eraa"
+    },
+    {
+      "name": "GODSENT bench ztr and Hype",
+      "link": "/news/37289/godsent-bench-ztr-and-hype"
+    },
+    {
+      "name": "Wings Up and Rare Atom's Sino-European mixes find success on debut",
+      "link": "/news/37233/wings-up-and-rare-atoms-sino-european-mixes-find-success-on-debut"
+    },
+    {
+      "name": "THREAT: \"I will be looking into making some changes to the team\"",
+      "link": "/news/37153/threat-i-will-be-looking-into-making-some-changes-to-the-team"
+    },
+    {
+      "name": "Metizport unveil new Swedish lineup",
+      "link": "/news/37024/metizport-unveil-new-swedish-lineup"
+    },
+    {
+      "name": "1WIN, knasigT complete IEM Sydney Europe closed qualifier team list",
+      "link": "/news/36862/1win-knasigt-complete-iem-sydney-europe-closed-qualifier-team-list"
+    },
+    {
+      "name": "Sangal announce LNZ signing",
+      "link": "/news/36700/sangal-announce-lnz-signing"
+    },
+    {
+      "name": "What to watch during the summer player break",
+      "link": "/news/36475/what-to-watch-during-the-summer-player-break"
+    },
+    {
+      "name": "MASONIC win Heroes of Lofoten",
+      "link": "/news/36164/masonic-win-heroes-of-lofoten"
+    },
+    {
+      "name": "Academy teams head to the Arctic Circle for Heroes of Lofoten",
+      "link": "/news/36150/academy-teams-head-to-the-arctic-circle-for-heroes-of-lofoten"
+    },
+    {
+      "name": "WePlay Academy League put on hold",
+      "link": "/news/35891/weplay-academy-league-put-on-hold"
+    },
+    {
+      "name": "While Astralis struggle, their academy team has never looked better",
+      "link": "/news/35836/while-astralis-struggle-their-academy-team-has-never-looked-better"
+    },
+    {
+      "name": "THREAT: \"I truly believed we would win a Major with device\"",
+      "link": "/news/35467/threat-i-truly-believed-we-would-win-a-major-with-device"
+    },
+    {
+      "name": "k0nfig joins NIP as hampus goes on break",
+      "link": "/news/35456/k0nfig-joins-nip-as-hampus-goes-on-break"
+    },
+    {
+      "name": "maxster to stand in for hampus at BLAST Premier Spring Groups",
+      "link": "/news/35447/maxster-to-stand-in-for-hampus-at-blast-premier-spring-groups"
+    },
+    {
+      "name": "GODSENT announce new roster",
+      "link": "/news/35363/godsent-announce-new-roster"
+    },
+    {
+      "name": "NIP extend ztr for three years amidst loan to unnamed team",
+      "link": "/news/35364/nip-extend-ztr-for-three-years-amidst-loan-to-unnamed-team"
+    },
+    {
+      "name": "NIP set sights on headtr1ck - Report",
+      "link": "/news/35294/nip-set-sights-on-headtr1ck-report"
+    },
+    {
+      "name": "Young Ninjas win WePlay Academy League Season 6",
+      "link": "/news/35119/young-ninjas-win-weplay-academy-league-season-6"
+    },
+    {
+      "name": "MOUZ NXT eliminated as WePlay Academy League S6 reaches final day",
+      "link": "/news/35114/mouz-nxt-eliminated-as-weplay-academy-league-s6-reaches-final-day"
+    },
+    {
+      "name": "Spirit Academy defeat MOUZ NXT as WePlay Academy League playoffs get underway",
+      "link": "/news/35104/spirit-academy-defeat-mouz-nxt-as-weplay-academy-league-playoffs-get-underway"
+    },
+    {
+      "name": "CCT Central Europe Series 3 reaches playoffs; Eternal Fire, forZe among invites",
+      "link": "/news/35078/cct-central-europe-series-3-reaches-playoffs-eternal-fire-forze-among-invites"
+    },
+    {
+      "name": "WePlay Academy League Season 6 reaches playoffs",
+      "link": "/news/34962/weplay-academy-league-season-6-reaches-playoffs"
+    },
+    {
+      "name": "NAVI Junior, Spirit Academy lead as WePlay Academy League group stage concludes",
+      "link": "/news/34915/navi-junior-spirit-academy-lead-as-weplay-academy-league-group-stage-concludes"
+    },
+    {
+      "name": "Young Ninjas and fnatic Rising early leaders in WePlay Academy League",
+      "link": "/news/34829/young-ninjas-and-fnatic-rising-early-leaders-in-weplay-academy-league"
+    },
+    {
+      "name": "CCT Central Europe Series 3 group stage teams confirmed",
+      "link": "/news/34819/cct-central-europe-series-3-group-stage-teams-confirmed"
+    },
+    {
+      "name": "WePlay Academy League Season 6 start postponed amid Kyiv attacks",
+      "link": "/news/34792/weplay-academy-league-season-6-start-postponed-amid-kyiv-attacks"
+    },
+    {
+      "name": "These are the underdogs who will fight the odds at the IEM Rio Europe RMR",
+      "link": "/news/34670/these-are-the-underdogs-who-will-fight-the-odds-at-the-iem-rio-europe-rmr"
+    },
+    {
+      "name": "phzy joins Sangal on loan",
+      "link": "/news/34385/phzy-joins-sangal-on-loan"
+    },
+    {
+      "name": "WePlay Academy League Season 5 hits playoffs",
+      "link": "/news/34377/weplay-academy-league-season-5-hits-playoffs"
+    },
+    {
+      "name": "WePlay Academy League Season 5 playoff Fantasy game now live",
+      "link": "/news/34355/weplay-academy-league-season-5-playoff-fantasy-game-now-live"
+    },
+    {
+      "name": "MOUZ NXT out of contention as WePlay Academy League Season 5 reaches play-in",
+      "link": "/news/34353/mouz-nxt-out-of-contention-as-weplay-academy-league-season-5-reaches-play-in"
+    },
+    {
+      "name": "MOUZ NXT in danger as WePlay Academy League groups pass halfway point",
+      "link": "/news/34311/mouz-nxt-in-danger-as-weplay-academy-league-groups-pass-halfway-point"
+    },
+    {
+      "name": "WePlay Academy League Season 5 Fantasy game now live",
+      "link": "/news/34298/weplay-academy-league-season-5-fantasy-game-now-live"
+    },
+    {
+      "name": "Can anyone stop MOUZ NXT's Academy League reign?",
+      "link": "/news/34295/can-anyone-stop-mouz-nxts-academy-league-reign"
+    },
+    {
+      "name": "WePlay Academy League Season 5 announced",
+      "link": "/news/34281/weplay-academy-league-season-5-announced"
+    },
+    {
+      "name": "EYEBALLERS unveil slap as head coach",
+      "link": "/news/34276/eyeballers-unveil-slap-as-head-coach"
+    },
+    {
+      "name": "Young Ninjas bid farewell to three members",
+      "link": "/news/34169/young-ninjas-bid-farewell-to-three-members"
+    },
+    {
+      "name": "WePlay Academy League Season 4 reaches playoffs",
+      "link": "/news/34036/weplay-academy-league-season-4-reaches-playoffs"
+    },
+    {
+      "name": "ztr to replace hampus for Global Esports Tour Dubai",
+      "link": "/news/33986/ztr-to-replace-hampus-for-global-esports-tour-dubai"
+    },
+    {
+      "name": "Five storylines heading into IEM Dallas",
+      "link": "/news/33908/five-storylines-heading-into-iem-dallas"
+    },
+    {
+      "name": "NIP to field ztr at IEM Dallas as hampus is ruled out",
+      "link": "/news/33915/nip-to-field-ztr-at-iem-dallas-as-hampus-is-ruled-out"
+    },
+    {
+      "name": "WePlay Academy League Season 4 set to start",
+      "link": "/news/33895/weplay-academy-league-season-4-set-to-start"
+    },
+    {
+      "name": "WePlay Academy League expands with OG, 00NATION, Apeks, and GODSENT for Season 4",
+      "link": "/news/33827/weplay-academy-league-expands-with-og-00nation-apeks-and-godsent-for-season-4"
+    },
+    {
+      "name": "NIP revamp academy roster",
+      "link": "/news/33691/nip-revamp-academy-roster"
+    },
+    {
+      "name": "Imperial triumph at OMEN WGR European Challenge",
+      "link": "/news/33492/imperial-triumph-at-omen-wgr-european-challenge"
+    },
+    {
+      "name": "NIP confirm Brollan signing",
+      "link": "/news/33470/nip-confirm-brollan-signing"
+    },
+    {
+      "name": "CPH Flames, SKADE, 00NATION among Pinnacle Cup Swiss stage invites",
+      "link": "/news/33435/cph-flames-skade-00nation-among-pinnacle-cup-swiss-stage-invites"
+    },
+    {
+      "name": "Pinnacle announce $100,000 Pinnacle Cup III",
+      "link": "/news/33361/pinnacle-announce-100000-pinnacle-cup-iii"
+    },
+    {
+      "name": "Coalesce announce new roster",
+      "link": "/news/33331/coalesce-announce-new-roster"
+    },
+    {
+      "name": "IEM Katowice preview: The Play-In contenders",
+      "link": "/news/33263/iem-katowice-preview-the-play-in-contenders"
+    },
+    {
+      "name": "JW: \"I built teams for fnatic for such a long time, maybe it's time to start my own organization in Sweden\"",
+      "link": "/news/33255/jw-i-built-teams-for-fnatic-for-such-a-long-time-maybe-its-time-to-start-my-own-organization-in-sweden"
+    },
+    {
+      "name": "Spirit, ECSTATIC headline Malta Vibes Knockout Series 6 team list",
+      "link": "/news/33207/spirit-ecstatic-headline-malta-vibes-knockout-series-6-team-list"
+    },
+    {
+      "name": "device out for several months; Jackinho under consideration on short-term deal - Report",
+      "link": "/news/33142/device-out-for-several-months-jackinho-under-consideration-on-short-term-deal-report"
+    },
+    {
+      "name": "WePlay Academy League Season 3 group stage comes to an end",
+      "link": "/news/33122/weplay-academy-league-season-3-group-stage-comes-to-an-end"
+    },
+    {
+      "name": "Top 20 players of 2021: device (11)",
+      "link": "/news/33096/top-20-players-of-2021-device-11"
+    },
+    {
+      "name": "fnatic, Copenhagen Flames among teams in Malta Vibes Knockout Series 5",
+      "link": "/news/33095/fnatic-copenhagen-flames-among-teams-in-malta-vibes-knockout-series-5"
+    },
+    {
+      "name": "Elisa Invitational Winter Main Swiss Stage teams revealed",
+      "link": "/news/33090/elisa-invitational-winter-main-swiss-stage-teams-revealed"
+    },
+    {
+      "name": "trace takes over as Astralis Talent coach",
+      "link": "/news/33051/trace-takes-over-as-astralis-talent-coach"
+    },
+    {
+      "name": "WePlay Academy League to boast two new organizations in season 3",
+      "link": "/news/33029/weplay-academy-league-to-boast-two-new-organizations-in-season-3"
+    },
+    {
+      "name": "device remains sidelined for BLAST World Final",
+      "link": "/news/32955/device-remains-sidelined-for-blast-world-final"
+    },
+    {
+      "name": "Malta Vibes Knockout Series 4 team list revealed",
+      "link": "/news/32856/malta-vibes-knockout-series-4-team-list-revealed"
+    },
+    {
+      "name": "Official: es3tag joins NIP",
+      "link": "/news/32816/official-es3tag-joins-nip"
+    },
+    {
+      "name": "es3tag to replace LNZ on NIP - Report",
+      "link": "/news/32810/es3tag-to-replace-lnz-on-nip-report"
+    },
+    {
+      "name": "MOUZ NXT secure second WePlay Academy title",
+      "link": "/news/32803/mouz-nxt-secure-second-weplay-academy-title"
+    },
+    {
+      "name": "ztr: \"I tried to take as much as I could from hampus and implement it into this team\"",
+      "link": "/news/32790/ztr-i-tried-to-take-as-much-as-i-could-from-hampus-and-implement-it-into-this-team"
+    },
+    {
+      "name": "WePlay Academy League Season 2 Finals set to start",
+      "link": "/news/32788/weplay-academy-league-season-2-finals-set-to-start"
+    },
+    {
+      "name": "From Berlin to Stockholm - What has changed?",
+      "link": "/news/32571/from-berlin-to-stockholm-what-has-changed"
+    },
+    {
+      "name": "Finalists of WePlay Academy League Season 2 set",
+      "link": "/news/32531/finalists-of-weplay-academy-league-season-2-set"
+    },
+    {
+      "name": "Team list revealed for Malta Vibes Knockout Series 3",
+      "link": "/news/32513/team-list-revealed-for-malta-vibes-knockout-series-3"
+    },
+    {
+      "name": "WePlay Academy League Season 2 begins",
+      "link": "/news/32446/weplay-academy-league-season-2-begins"
+    },
+    {
+      "name": "Eugene Shepelev, WePlay: \"In the future I want 32 teams and a worldwide [academy] league\"",
+      "link": "/news/32420/eugene-shepelev-weplay-in-the-future-i-want-32-teams-and-a-worldwide-academy-league"
+    },
+    {
+      "name": "WePlay to run Academy League Season 2 in September-November",
+      "link": "/news/32414/weplay-to-run-academy-league-season-2-in-september-november"
+    },
+    {
+      "name": "Malta Vibes Knockout Series 2 teams announced",
+      "link": "/news/32334/malta-vibes-knockout-series-2-teams-announced"
+    },
+    {
+      "name": "Golden: \"I want to be back in the server\"",
+      "link": "/news/32312/golden-i-want-to-be-back-in-the-server"
+    },
+    {
+      "name": "JDC: \"I showed that I'm here to destroy if it comes down to it\"",
+      "link": "/news/32264/jdc-i-showed-that-im-here-to-destroy-if-it-comes-down-to-it"
+    },
+    {
+      "name": "Relive the WePlay Academy League Finals with the best photographs from the event in Kyiv",
+      "link": "/news/32243/relive-the-weplay-academy-league-finals-with-the-best-photographs-from-the-event-in-kyiv"
+    },
+    {
+      "name": "mouz NXT win inaugural WePlay Academy League",
+      "link": "/news/32261/mouz-nxt-win-inaugural-weplay-academy-league"
+    },
+    {
+      "name": "torzsi: \"We will not be satisfied just by being here, we want to win\"",
+      "link": "/news/32251/torzsi-we-will-not-be-satisfied-just-by-being-here-we-want-to-win"
+    },
+    {
+      "name": "regali on his experience in Kyiv: \"When you see seriousness and professionalism it leads to a professional way of living Counter-Strike\"",
+      "link": "/news/32250/regali-on-his-experience-in-kyiv-when-you-see-seriousness-and-professionalism-it-leads-to-a-professional-way-of-living-counter-strike"
+    },
+    {
+      "name": "slap: \"This academy league is a really big step for the future of esports\"",
+      "link": "/news/32241/slap-this-academy-league-is-a-really-big-step-for-the-future-of-esports"
+    },
+    {
+      "name": "WePlay Academy League Season 1 Finals set to start",
+      "link": "/news/32234/weplay-academy-league-season-1-finals-set-to-start"
+    },
+    {
+      "name": "slap joins Young Ninjas as head coach",
+      "link": "/news/32218/slap-joins-young-ninjas-as-head-coach"
+    },
+    {
+      "name": "Pinnacle Fall Series announced with $84,000; FPX, forZe among invited teams",
+      "link": "/news/32198/pinnacle-fall-series-announced-with-84000-fpx-forze-among-invited-teams"
+    },
+    {
+      "name": "Fantasy game for European Development Championship 5 live with skin prizes",
+      "link": "/news/32179/fantasy-game-for-european-development-championship-5-live-with-skin-prizes"
+    },
+    {
+      "name": "NIP to continue to field LNZ in ESL Pro League Season 14",
+      "link": "/news/32171/nip-to-continue-to-field-lnz-in-esl-pro-league-season-14"
+    },
+    {
+      "name": "Who stood out during the WePlay Academy League group stage?",
+      "link": "/news/32160/who-stood-out-during-the-weplay-academy-league-group-stage"
+    },
+    {
+      "name": "Entropiq, Endpoint, O PLANO among teams to play Malta Vibes Knockout Series 1",
+      "link": "/news/32168/entropiq-endpoint-o-plano-among-teams-to-play-malta-vibes-knockout-series-1"
+    },
+    {
+      "name": "European Development Championship 5 group stage teams locked in",
+      "link": "/news/32158/european-development-championship-5-group-stage-teams-locked-in"
+    },
+    {
+      "name": "Elisa Invitational Fall Regional teams announced",
+      "link": "/news/32144/elisa-invitational-fall-regional-teams-announced"
+    },
+    {
+      "name": "fnatic Rising claim last WePlay Academy League Finals spot over NAVI Junior",
+      "link": "/news/32142/fnatic-rising-claim-last-weplay-academy-league-finals-spot-over-navi-junior"
+    },
+    {
+      "name": "WePlay Academy League groups conclude as three teams advance to Finals",
+      "link": "/news/32121/weplay-academy-league-groups-conclude-as-three-teams-advance-to-finals"
+    },
+    {
+      "name": "fnatic reveal academy roster",
+      "link": "/news/32078/fnatic-reveal-academy-roster"
+    },
+    {
+      "name": "WePlay Academy League Season 1 talent announced",
+      "link": "/news/32065/weplay-academy-league-season-1-talent-announced"
+    },
+    {
+      "name": "WePlay announces $100,000 academy league",
+      "link": "/news/32014/weplay-announces-100000-academy-league"
+    },
+    {
+      "name": "LNZ: \"This is exactly what I've been waiting for, and it's time to show what I've got\"",
+      "link": "/news/31997/lnz-this-is-exactly-what-ive-been-waiting-for-and-its-time-to-show-what-ive-got"
+    },
+    {
+      "name": "Why mousesports decided to jump on the academy train",
+      "link": "/news/31973/why-mousesports-decided-to-jump-on-the-academy-train"
+    },
+    {
+      "name": "Tips for Pinnacle Cup II Stage 2 Fantasy game",
+      "link": "/news/31972/tips-for-pinnacle-cup-ii-stage-2-fantasy-game"
+    },
+    {
+      "name": "GameGune 23 team list revealed",
+      "link": "/news/31963/gamegune-23-team-list-revealed"
+    },
+    {
+      "name": "MIBR announce academy team project",
+      "link": "/news/31956/mibr-announce-academy-team-project"
+    },
+    {
+      "name": "Finest and shushan part ways",
+      "link": "/news/31949/finest-and-shushan-part-ways"
+    },
+    {
+      "name": "Pinnacle Cup II to feature $100,000 prize pool; Entropiq, MIBR among invitees",
+      "link": "/news/31934/pinnacle-cup-ii-to-feature-100000-prize-pool-entropiq-mibr-among-invitees"
+    },
+    {
+      "name": "Young Ninjas replace Mann3n with Ro1f",
+      "link": "/news/31875/young-ninjas-replace-mann3n-with-ro1f"
+    },
+    {
+      "name": "European Development Championship Season 4 teams revealed",
+      "link": "/news/31869/european-development-championship-season-4-teams-revealed"
+    },
+    {
+      "name": "LNZ to play for NIP in IEM Summer as ztr returns to academy team",
+      "link": "/news/31850/lnz-to-play-for-nip-in-iem-summer-as-ztr-returns-to-academy-team"
+    },
+    {
+      "name": "Copenhagen Flames beat Spirit Academy to win BLAST Rising 2021",
+      "link": "/news/31797/copenhagen-flames-beat-spirit-academy-to-win-blast-rising-2021"
+    },
+    {
+      "name": "EspiranTo exits GORILLAZ",
+      "link": "/news/31774/espiranto-exits-gorillaz"
+    },
+    {
+      "name": "Finest revamp roster with Radifaction, Rock1nG",
+      "link": "/news/31738/finest-revamp-roster-with-radifaction-rock1ng"
+    },
+    {
+      "name": "Gnøffe joins Astralis Talent",
+      "link": "/news/31737/gnffe-joins-astralis-talent"
+    },
+    {
+      "name": "Elisa announces invites for Invitational Summer Swiss stage; map pool to feature Ancient",
+      "link": "/news/31702/elisa-announces-invites-for-invitational-summer-swiss-stage-map-pool-to-feature-ancient"
+    },
+    {
+      "name": "BLAST Rising 2021 teams and groups announced",
+      "link": "/news/31656/blast-rising-2021-teams-and-groups-announced"
+    },
+    {
+      "name": "SKADE win Elisa Invitational Spring",
+      "link": "/news/31583/skade-win-elisa-invitational-spring"
+    },
+    {
+      "name": "LOOT.BET Season 9 announced",
+      "link": "/news/31510/lootbet-season-9-announced"
+    },
+    {
+      "name": "SKADE round out Elisa Invitational Spring team list",
+      "link": "/news/31503/skade-round-out-elisa-invitational-spring-team-list"
+    },
+    {
+      "name": "DBL PONEY invited to Elisa Invitational Spring",
+      "link": "/news/31488/dbl-poney-invited-to-elisa-invitational-spring"
+    },
+    {
+      "name": "Nordavind invited to Elisa Invitational Spring",
+      "link": "/news/31480/nordavind-invited-to-elisa-invitational-spring"
+    },
+    {
+      "name": "Elisa Invitational Spring 2021 announced with $50,000 prize pool",
+      "link": "/news/31470/elisa-invitational-spring-2021-announced-with-50000-prize-pool"
+    },
+    {
+      "name": "European Development Championship 3 teams announced",
+      "link": "/news/31467/european-development-championship-3-teams-announced"
+    },
+    {
+      "name": "LNZ joins Young Ninjas",
+      "link": "/news/31255/lnz-joins-young-ninjas"
+    },
+    {
+      "name": "Lemondogs announce new roster with twist, MODDII and znajder",
+      "link": "/news/31254/lemondogs-announce-new-roster-with-twist-moddii-and-znajder"
+    },
+    {
+      "name": "Astralis submit seven-man roster for IEM Katowice including academy player vester",
+      "link": "/news/31221/astralis-submit-seven-man-roster-for-iem-katowice-including-academy-player-vester"
+    },
+    {
+      "name": "NIP release twist",
+      "link": "/news/31167/nip-release-twist"
+    },
+    {
+      "name": "NIP defeat BIG to qualify for BLAST Premier Spring Finals",
+      "link": "/news/31150/nip-defeat-big-to-qualify-for-blast-premier-spring-finals"
+    },
+    {
+      "name": "NIP bench twist",
+      "link": "/news/31129/nip-bench-twist"
+    },
+    {
+      "name": "European Development Championship Season 2 team list unveiled",
+      "link": "/news/31090/european-development-championship-season-2-team-list-unveiled"
+    },
+    {
+      "name": "Anonymo, StylDunow round out DreamHack Open January Europe closed qualifier team list",
+      "link": "/news/31045/anonymo-styldunow-round-out-dreamhack-open-january-europe-closed-qualifier-team-list"
+    },
+    {
+      "name": "Top 20 players of 2020: device (3)",
+      "link": "/news/31006/top-20-players-of-2020-device-3"
+    },
+    {
+      "name": "NiP reveal Young Ninjas roster",
+      "link": "/news/30989/nip-reveal-young-ninjas-roster"
+    }
+  ]
+}

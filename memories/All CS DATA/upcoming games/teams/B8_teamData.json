@@ -1,0 +1,662 @@
+{
+  "id": 11241,
+  "name": "B8",
+  "logo": "https://img-cdn.hltv.org/teamlogo/O6nRWTCjUzBAR4pcOcrpSG.png?ixlib=java-2.1.0&w=50&s=305dde82e764725dab7e626800328137",
+  "twitter": "https://www.twitter.com/i/user/1204082438185668608",
+  "instagram": "https://www.instagram.com/b8esportsgg",
+  "country": {
+    "name": "Ukraine",
+    "code": "UA"
+  },
+  "rank": 35,
+  "players": [
+    {
+      "name": "cptkurtka023",
+      "id": 16147,
+      "timeOnTeam": "2 years9 months",
+      "mapsPlayed": 545,
+      "type": "Starter"
+    },
+    {
+      "name": "npl",
+      "id": 21708,
+      "timeOnTeam": "1 year1 month",
+      "mapsPlayed": 350,
+      "type": "Starter"
+    },
+    {
+      "name": "esenthial",
+      "id": 23643,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 223,
+      "type": "Starter"
+    },
+    {
+      "name": "headtr1ck",
+      "id": 19592,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 178,
+      "type": "Starter"
+    },
+    {
+      "name": "alex666",
+      "id": 20112,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 166,
+      "type": "Starter"
+    },
+    {
+      "id": 22458,
+      "name": "maddened",
+      "timeOnTeam": "2 years",
+      "mapsPlayed": 474,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    80,
+    106,
+    92,
+    74,
+    76,
+    91,
+    83,
+    57,
+    56,
+    45,
+    47,
+    59,
+    59,
+    49,
+    47,
+    44,
+    34,
+    35,
+    37,
+    37,
+    33,
+    32,
+    32,
+    31,
+    31,
+    32,
+    32,
+    34,
+    36,
+    35
+  ],
+  "news": [
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "TheMongolz invited to Elisa Masters Espoo",
+      "link": "/news/39661/themongolz-invited-to-elisa-masters-espoo"
+    },
+    {
+      "name": "C9, B8 secure last Rio EU closed qualifier spots",
+      "link": "/news/39657/c9-b8-secure-last-rio-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "Monte, B8 among teams through to ESL Challenger Atlanta EU closed qualifier",
+      "link": "/news/39646/monte-b8-among-teams-through-to-esl-challenger-atlanta-eu-closed-qualifier"
+    },
+    {
+      "name": "9z invited to Elisa Masters Espoo",
+      "link": "/news/39634/9z-invited-to-elisa-masters-espoo"
+    },
+    {
+      "name": "fnatic, OG advance to IEM Rio EU closed qualifier",
+      "link": "/news/39629/fnatic-og-advance-to-iem-rio-eu-closed-qualifier"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "joel denies cheating as Akros shares new details behind the ban",
+      "link": "/news/39549/joel-denies-cheating-as-akros-shares-new-details-behind-the-ban"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "joel banned by Akros anti-cheat, removed from BC.Game roster amid investigation*",
+      "link": "/news/39522/joel-banned-by-akros-anti-cheat-removed-from-bcgame-roster-amid-investigation"
+    },
+    {
+      "name": "Ex-ENCE quartet qualify for Elisa Masters Espoo with JANO",
+      "link": "/news/39513/ex-ence-quartet-qualify-for-elisa-masters-espoo-with-jano"
+    },
+    {
+      "name": "Sangal take down fnatic to bag CCT S2 Europe Series 6 title",
+      "link": "/news/39467/sangal-take-down-fnatic-to-bag-cct-s2-europe-series-6-title"
+    },
+    {
+      "name": "9z headline invite list for CCT S2 EU Series 6 playoffs",
+      "link": "/news/39452/9z-headline-invite-list-for-cct-s2-eu-series-6-playoffs"
+    },
+    {
+      "name": "blameF stars en route to first event win in fnatic",
+      "link": "/news/39443/blamef-stars-en-route-to-first-event-win-in-fnatic"
+    },
+    {
+      "name": "B8 tally third event win with CCT S2 EU Series 5",
+      "link": "/news/39271/b8-tally-third-event-win-with-cct-s2-eu-series-5"
+    },
+    {
+      "name": "Sangal complete heroic lower bracket run to qualify for EPL S20",
+      "link": "/news/39191/sangal-complete-heroic-lower-bracket-run-to-qualify-for-epl-s20"
+    },
+    {
+      "name": "Elisa Masters Espoo set to return in October",
+      "link": "/news/39100/elisa-masters-espoo-set-to-return-in-october"
+    },
+    {
+      "name": "How Ninjas in Pyjamas hit the reset button",
+      "link": "/news/39054/how-ninjas-in-pyjamas-hit-the-reset-button"
+    },
+    {
+      "name": "Sangal steal RES title from Zero Tenacity",
+      "link": "/news/39053/sangal-steal-res-title-from-zero-tenacity"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "B8 claim first title with headtr1ck in CCT Series 2",
+      "link": "/news/38971/b8-claim-first-title-with-headtr1ck-in-cct-series-2"
+    },
+    {
+      "name": "isak signing completes NIP rebuild",
+      "link": "/news/38937/isak-signing-completes-nip-rebuild"
+    },
+    {
+      "name": "EPL S19 playoffs fantasy padding explained",
+      "link": "/news/38926/epl-s19-playoffs-fantasy-padding-explained"
+    },
+    {
+      "name": "SaMey signs with Sangal after stand-in spell",
+      "link": "/news/38917/samey-signs-with-sangal-after-stand-in-spell"
+    },
+    {
+      "name": "jL's golden card among most picked as EPL Groups C and D fantasy goes live",
+      "link": "/news/38867/jls-golden-card-among-most-picked-as-epl-groups-c-and-d-fantasy-goes-live"
+    },
+    {
+      "name": "CCT Europe Series 2 group teams revealed",
+      "link": "/news/38856/cct-europe-series-2-group-teams-revealed"
+    },
+    {
+      "name": "headtr1ck set on B8 move",
+      "link": "/news/38706/headtr1ck-set-on-b8-move"
+    },
+    {
+      "name": "NIP confirm r1nkle signing",
+      "link": "/news/38682/nip-confirm-r1nkle-signing"
+    },
+    {
+      "name": "ESL Challenger Jönköping qualifiers set to start",
+      "link": "/news/38678/esl-challenger-jnkping-qualifiers-set-to-start"
+    },
+    {
+      "name": "BetBoom bring in Magnojez for danistzz",
+      "link": "/news/38559/betboom-bring-in-magnojez-for-danistzz"
+    },
+    {
+      "name": "What to know about the PGL Major Opening Stage fantasy game",
+      "link": "/news/38498/what-to-know-about-the-pgl-major-opening-stage-fantasy-game"
+    },
+    {
+      "name": "Virtus.pro qualify for IEM Dallas",
+      "link": "/news/38470/virtuspro-qualify-for-iem-dallas"
+    },
+    {
+      "name": "Skyesports Masters EU closed qualifier invites revealed",
+      "link": "/news/38444/skyesports-masters-eu-closed-qualifier-invites-revealed"
+    },
+    {
+      "name": "B8 bench amster",
+      "link": "/news/37991/b8-bench-amster"
+    },
+    {
+      "name": "Bold Predictions for 2024: Who are they?",
+      "link": "/news/37987/bold-predictions-for-2024-who-are-they"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "Top 20 players of 2023: sh1ro (8)",
+      "link": "/news/37914/top-20-players-of-2023-sh1ro-8"
+    },
+    {
+      "name": "Road to PGL Major Copenhagen set to begin with spree of open qualifiers",
+      "link": "/news/37909/road-to-pgl-major-copenhagen-set-to-begin-with-spree-of-open-qualifiers"
+    },
+    {
+      "name": "Top 20 players of 2023: frozen (12)",
+      "link": "/news/37891/top-20-players-of-2023-frozen-12"
+    },
+    {
+      "name": "Top 20 players of 2023: Twistzz (20)",
+      "link": "/news/37857/top-20-players-of-2023-twistzz-20"
+    },
+    {
+      "name": "69% of players going double FaZe in CS Asia Championships fantasy",
+      "link": "/news/37440/69-of-players-going-double-faze-in-cs-asia-championships-fantasy"
+    },
+    {
+      "name": "Aurora qualify for Skyesports Championship 5.0",
+      "link": "/news/37339/aurora-qualify-for-skyesports-championship-50"
+    },
+    {
+      "name": "FURIA among invites for Pinnacle Cup VI",
+      "link": "/news/37107/furia-among-invites-for-pinnacle-cup-vi"
+    },
+    {
+      "name": "n0rb3r7: \"We prepared the same as for Rio, maybe 140 hours in the last two weeks\"",
+      "link": "/news/37066/n0rb3r7-we-prepared-the-same-as-for-rio-maybe-140-hours-in-the-last-two-weeks"
+    },
+    {
+      "name": "Sprout part ways with alpha; raalz to take over in-game leadership",
+      "link": "/news/36957/sprout-part-ways-with-alpha-raalz-to-take-over-in-game-leadership"
+    },
+    {
+      "name": "PARI Dunav Party among Fantasy games about to start",
+      "link": "/news/36917/pari-dunav-party-among-fantasy-games-about-to-start"
+    },
+    {
+      "name": "Space complete underdog run to win CCT East Europe Series 1",
+      "link": "/news/36911/space-complete-underdog-run-to-win-cct-east-europe-series-1"
+    },
+    {
+      "name": "Fantasy games for Gamers8, CCT Central Europe 7 Playoffs open to play",
+      "link": "/news/36860/fantasy-games-for-gamers8-cct-central-europe-7-playoffs-open-to-play"
+    },
+    {
+      "name": "draken completes IKLA roster",
+      "link": "/news/36737/draken-completes-ikla-roster"
+    },
+    {
+      "name": "B8 sign npl",
+      "link": "/news/36612/b8-sign-npl"
+    },
+    {
+      "name": "MOUZ NXT allow Q-Q, sl3nd to explore options",
+      "link": "/news/36517/mouz-nxt-allow-q-q-sl3nd-to-explore-options"
+    },
+    {
+      "name": "After withdrawing from competition 9 months ago, Apeks show no signs of slowing down",
+      "link": "/news/36181/after-withdrawing-from-competition-9-months-ago-apeks-show-no-signs-of-slowing-down"
+    },
+    {
+      "name": "Valve’s Swiss System under the microscope",
+      "link": "/news/36097/valves-swiss-system-under-the-microscope"
+    },
+    {
+      "name": "B8 bench alex666",
+      "link": "/news/36124/b8-bench-alex666"
+    },
+    {
+      "name": "Cloud9 lock in semi-final berth at IEM Rio; FURIA to start from quarter-finals",
+      "link": "/news/36120/cloud9-lock-in-semi-final-berth-at-iem-rio-furia-to-start-from-quarter-finals"
+    },
+    {
+      "name": "All 24 Paris Major-qualifying moments in photos",
+      "link": "/news/36080/all-24-paris-major-qualifying-moments-in-photos"
+    },
+    {
+      "name": "EU RMR B and LCQ: Day five as it happened",
+      "link": "/news/36069/eu-rmr-b-and-lcq-day-five-as-it-happened"
+    },
+    {
+      "name": "Biggest stories and top plays from day 8 of Paris Major qualifiers",
+      "link": "/news/36066/biggest-stories-and-top-plays-from-day-8-of-paris-major-qualifiers"
+    },
+    {
+      "name": "Cloud9, FaZe, and BIG set to play for last Paris Major spot on last day of qualifiers",
+      "link": "/news/36067/cloud9-faze-and-big-set-to-play-for-last-paris-major-spot-on-last-day-of-qualifiers"
+    },
+    {
+      "name": "EU RMR B day four & LCQ day one: As it happened",
+      "link": "/news/36053/eu-rmr-b-day-four-lcq-day-one-as-it-happened"
+    },
+    {
+      "name": "B8 and Aurora underdog runs end after LCQ losses",
+      "link": "/news/36063/b8-and-aurora-underdog-runs-end-after-lcq-losses"
+    },
+    {
+      "name": "Europe RMR Last Chance Qualifier matchups decided",
+      "link": "/news/36060/europe-rmr-last-chance-qualifier-matchups-decided"
+    },
+    {
+      "name": "ENCE secure penultimate Paris Major spot; Cloud9 go to last-chance qualifier",
+      "link": "/news/36061/ence-secure-penultimate-paris-major-spot-cloud9-go-to-last-chance-qualifier"
+    },
+    {
+      "name": "Ninjas in Pyjamas secure spot at the BLAST Paris Major",
+      "link": "/news/36056/ninjas-in-pyjamas-secure-spot-at-the-blast-paris-major"
+    },
+    {
+      "name": "FORZE beat Aurora to secure BLAST.tv Paris Major spot",
+      "link": "/news/36055/forze-beat-aurora-to-secure-blasttv-paris-major-spot"
+    },
+    {
+      "name": "Virtus.pro withdraw from IEM Rio: \"We are committing to enhanced training\" *",
+      "link": "/news/36045/virtuspro-withdraw-from-iem-rio-we-are-committing-to-enhanced-training"
+    },
+    {
+      "name": "Biggest stories and top plays from day 4 of Paris Major qualifiers",
+      "link": "/news/36002/biggest-stories-and-top-plays-from-day-4-of-paris-major-qualifiers"
+    },
+    {
+      "name": "EU RMR A Day 4: As it happened",
+      "link": "/news/35987/eu-rmr-a-day-4-as-it-happened"
+    },
+    {
+      "name": "Apeks make it to the Paris Major; B8 sent to last chance qualifier",
+      "link": "/news/35993/apeks-make-it-to-the-paris-major-b8-sent-to-last-chance-qualifier"
+    },
+    {
+      "name": "xertioN shines as MOUZ qualify for BLAST Paris Major; FaZe in last chance qualifier",
+      "link": "/news/35992/xertion-shines-as-mouz-qualify-for-blast-paris-major-faze-in-last-chance-qualifier"
+    },
+    {
+      "name": "CRUC1AL: \"It's been a hell of a roller coaster, I've been trying to achieve this for many years\"",
+      "link": "/news/35978/cruc1al-its-been-a-hell-of-a-roller-coaster-ive-been-trying-to-achieve-this-for-many-years"
+    },
+    {
+      "name": "Recap: Day 3 of Paris Major qualifiers",
+      "link": "/news/35984/recap-day-3-of-paris-major-qualifiers"
+    },
+    {
+      "name": "Europe RMR A round 5 matches set; illogical use of Legends Stage decider seeding comes under fire",
+      "link": "/news/35977/europe-rmr-a-round-5-matches-set-illogical-use-of-legends-stage-decider-seeding-comes-under-fire"
+    },
+    {
+      "name": "EU RMR A Day 3: As it happened",
+      "link": "/news/35964/eu-rmr-a-day-3-as-it-happened"
+    },
+    {
+      "name": "Into the Breach defeat B8 to qualify for BLAST Paris Major",
+      "link": "/news/35973/into-the-breach-defeat-b8-to-qualify-for-blast-paris-major"
+    },
+    {
+      "name": "frozen: \"This was a good confidence boost, [winning] against Virtus.pro\"",
+      "link": "/news/35971/frozen-this-was-a-good-confidence-boost-winning-against-virtuspro"
+    },
+    {
+      "name": "GamerLegion qualify for BLAST Paris Major over Falcons",
+      "link": "/news/35972/gamerlegion-qualify-for-blast-paris-major-over-falcons"
+    },
+    {
+      "name": "Jame offered insight into shock swap in pre-elimination VLOG",
+      "link": "/news/35969/jame-offered-insight-into-shock-swap-in-pre-elimination-vlog"
+    },
+    {
+      "name": "Virtus.pro eliminated from EU RMR after surprise swap backfires",
+      "link": "/news/35970/virtuspro-eliminated-from-eu-rmr-after-surprise-swap-backfires"
+    },
+    {
+      "name": "nicoodoz: \"People shouldn't underestimate tier two teams, they shoot hard\"",
+      "link": "/news/35966/nicoodoz-people-shouldnt-underestimate-tier-two-teams-they-shoot-hard"
+    },
+    {
+      "name": "Match in focus: Virtus.pro vs. MOUZ",
+      "link": "/news/35965/match-in-focus-virtuspro-vs-mouz"
+    },
+    {
+      "name": "Virtus.pro swap out Kair0N- for n0rb3r7: \"Young players do not immediately adapt to the pressure of LAN events\"",
+      "link": "/news/35963/virtuspro-swap-out-kair0n-for-n0rb3r7-young-players-do-not-immediately-adapt-to-the-pressure-of-lan-events"
+    },
+    {
+      "name": "Recap: Day 2 of Paris Major qualifiers",
+      "link": "/news/35960/recap-day-2-of-paris-major-qualifiers"
+    },
+    {
+      "name": "MOUZ vs. Virtus.pro elimination match headlines round 4 at Europe RMR",
+      "link": "/news/35953/mouz-vs-virtuspro-elimination-match-headlines-round-4-at-europe-rmr"
+    },
+    {
+      "name": "fnatic defeat B8 to qualify for BLAST.tv Paris Major",
+      "link": "/news/35952/fnatic-defeat-b8-to-qualify-for-blasttv-paris-major"
+    },
+    {
+      "name": "EU RMR A Day 2: As it happened",
+      "link": "/news/35943/eu-rmr-a-day-2-as-it-happened"
+    },
+    {
+      "name": "npl leads the way as NAVI qualify for Paris Major",
+      "link": "/news/35951/npl-leads-the-way-as-navi-qualify-for-paris-major"
+    },
+    {
+      "name": "MOUZ and Virtus.pro struggles continue at EU RMR",
+      "link": "/news/35947/mouz-and-virtuspro-struggles-continue-at-eu-rmr"
+    },
+    {
+      "name": "Recap: Day 1 of Paris Major qualifiers",
+      "link": "/news/35941/recap-day-1-of-paris-major-qualifiers"
+    },
+    {
+      "name": "NAVI versus FaZe headlines BLAST Paris Major Europe RMR round three",
+      "link": "/news/35936/navi-versus-faze-headlines-blast-paris-major-europe-rmr-round-three"
+    },
+    {
+      "name": "EU RMR A Day 1: As it happened",
+      "link": "/news/35922/eu-rmr-a-day-1-as-it-happened"
+    },
+    {
+      "name": "r1nkle: \"We're feeling way better than we were at the last RMR\"",
+      "link": "/news/35933/r1nkle-were-feeling-way-better-than-we-were-at-the-last-rmr"
+    },
+    {
+      "name": "B8 defeat VP to continue upset run at EU RMR",
+      "link": "/news/35932/b8-defeat-vp-to-continue-upset-run-at-eu-rmr"
+    },
+    {
+      "name": "Europe RMR round 2 matchups set",
+      "link": "/news/35930/europe-rmr-round-2-matchups-set"
+    },
+    {
+      "name": "B8 upset MOUZ at BLAST Paris Major Europe RMR",
+      "link": "/news/35924/b8-upset-mouz-at-blast-paris-major-europe-rmr"
+    },
+    {
+      "name": "Europe RMR A in bullet points: Three things to know about each team",
+      "link": "/news/35908/europe-rmr-a-in-bullet-points-three-things-to-know-about-each-team"
+    },
+    {
+      "name": "Sprout bench refrezh; Zyphon returns to active roster",
+      "link": "/news/35722/sprout-bench-refrezh-zyphon-returns-to-active-roster"
+    },
+    {
+      "name": "500, SAW complete BLAST Paris Major EU RMR team list",
+      "link": "/news/35667/500-saw-complete-blast-paris-major-eu-rmr-team-list"
+    },
+    {
+      "name": "Further six teams advance to Paris Major EU RMR as qualifiers reach last chance stage",
+      "link": "/news/35661/further-six-teams-advance-to-paris-major-eu-rmr-as-qualifiers-reach-last-chance-stage"
+    },
+    {
+      "name": "Copenhagen Flames' Major hopes quashed as RMR qualifiers reach round 4",
+      "link": "/news/35650/copenhagen-flames-major-hopes-quashed-as-rmr-qualifiers-reach-round-4"
+    },
+    {
+      "name": "Paris Major EU RMR closed qualifiers reach round three",
+      "link": "/news/35635/paris-major-eu-rmr-closed-qualifiers-reach-round-three"
+    },
+    {
+      "name": "HEET, Eternal Fire headline final eight teams to advance to BLAST.tv EU RMR closed qualifiers",
+      "link": "/news/35617/heet-eternal-fire-headline-final-eight-teams-to-advance-to-blasttv-eu-rmr-closed-qualifiers"
+    },
+    {
+      "name": "shox to miss BLAST.tv Paris Major as day one of EU RMR open qualifier 2 concludes",
+      "link": "/news/35610/shox-to-miss-blasttv-paris-major-as-day-one-of-eu-rmr-open-qualifier-2-concludes"
+    },
+    {
+      "name": "EYEBALLERS, HONORIS among eight teams to advance to BLAST.tv EU RMR closed qualifiers",
+      "link": "/news/35611/eyeballers-honoris-among-eight-teams-to-advance-to-blasttv-eu-rmr-closed-qualifiers"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "Top 20 players of 2022: ropz (8)",
+      "link": "/news/35350/top-20-players-of-2022-ropz-8"
+    },
+    {
+      "name": "ECSTATIC bench brzer",
+      "link": "/news/35038/ecstatic-bench-brzer"
+    },
+    {
+      "name": "IEM Rio Major profile: GamerLegion",
+      "link": "/news/34845/iem-rio-major-profile-gamerlegion"
+    },
+    {
+      "name": "IEM Rio Major profile: Sprout",
+      "link": "/news/34879/iem-rio-major-profile-sprout"
+    },
+    {
+      "name": "IEM Rio Major profile: fnatic",
+      "link": "/news/34815/iem-rio-major-profile-fnatic"
+    },
+    {
+      "name": "FASHR: \"When fnatic reached out to me to join I was surprised\"",
+      "link": "/news/34775/fashr-when-fnatic-reached-out-to-me-to-join-i-was-surprised"
+    },
+    {
+      "name": "What happened at the Major qualifiers - Day 5 debrief",
+      "link": "/news/34778/what-happened-at-the-major-qualifiers-day-5-debrief"
+    },
+    {
+      "name": "fnatic clinch IEM Rio Major berth",
+      "link": "/news/34773/fnatic-clinch-iem-rio-major-berth"
+    },
+    {
+      "name": "GamerLegion secure IEM Rio Major spot over B8",
+      "link": "/news/34772/gamerlegion-secure-iem-rio-major-spot-over-b8"
+    },
+    {
+      "name": "What happened at the Major qualifiers - Day 4 debrief",
+      "link": "/news/34763/what-happened-at-the-major-qualifiers-day-4-debrief"
+    },
+    {
+      "name": "refrezh: \"It’s insane to reach the Major in such a small amount of time\"",
+      "link": "/news/34758/refrezh-its-insane-to-reach-the-major-in-such-a-small-amount-of-time"
+    },
+    {
+      "name": "nafany: \"The team from early 2021 and right now are two different teams\"",
+      "link": "/news/34754/nafany-the-team-from-early-2021-and-right-now-are-two-different-teams"
+    },
+    {
+      "name": "Sprout clinch Major berth",
+      "link": "/news/34755/sprout-clinch-major-berth"
+    },
+    {
+      "name": "Cloud9 beat 1WIN to qualify for IEM Rio Major",
+      "link": "/news/34751/cloud9-beat-1win-to-qualify-for-iem-rio-major"
+    },
+    {
+      "name": "What happened at the Major qualifiers - Day 3 debrief",
+      "link": "/news/34733/what-happened-at-the-major-qualifiers-day-3-debrief"
+    },
+    {
+      "name": "BNE, Spirit, and B8 to 2-1 pool after third round victories in Malta",
+      "link": "/news/34731/bne-spirit-and-b8-to-2-1-pool-after-third-round-victories-in-malta"
+    },
+    {
+      "name": "What happened at the Major qualifiers - Day 2 debrief",
+      "link": "/news/34730/what-happened-at-the-major-qualifiers-day-2-debrief"
+    },
+    {
+      "name": "Astralis send Eternal Fire to 0-2 pool in Malta, GamerLegion to 1-1 pool over Aurora",
+      "link": "/news/34711/astralis-send-eternal-fire-to-0-2-pool-in-malta-gamerlegion-to-1-1-pool-over-aurora"
+    },
+    {
+      "name": "forZe, ECSTATIC on the brink of elimination in Malta; 1WIN, B8 join 1-1 pool",
+      "link": "/news/34710/forze-ecstatic-on-the-brink-of-elimination-in-malta-1win-b8-join-1-1-pool"
+    },
+    {
+      "name": "G2 and Cloud9 decimate underdogs in Malta",
+      "link": "/news/34695/g2-and-cloud9-decimate-underdogs-in-malta"
+    },
+    {
+      "name": "IEM Road to Rio RMRs viewer's guide",
+      "link": "/news/34690/iem-road-to-rio-rmrs-viewers-guide"
+    },
+    {
+      "name": "These are the underdogs who will fight the odds at the IEM Rio Europe RMR",
+      "link": "/news/34670/these-are-the-underdogs-who-will-fight-the-odds-at-the-iem-rio-europe-rmr"
+    },
+    {
+      "name": "Europe and Asia RMR groups revealed",
+      "link": "/news/34511/europe-and-asia-rmr-groups-revealed"
+    },
+    {
+      "name": "Benched Heroes, GamerLegion through to Europe RMR",
+      "link": "/news/34506/benched-heroes-gamerlegion-through-to-europe-rmr"
+    },
+    {
+      "name": "Astralis, SAW, 1WIN, HEET qualify for Europe RMR",
+      "link": "/news/34500/astralis-saw-1win-heet-qualify-for-europe-rmr"
+    },
+    {
+      "name": "Movistar Riders to miss IEM Rio RMR after falling short in open qualifier",
+      "link": "/news/34487/movistar-riders-to-miss-iem-rio-rmr-after-falling-short-in-open-qualifier"
+    },
+    {
+      "name": "ECSTATIC lock in spot at IEM Rio Europe RMR",
+      "link": "/news/34477/ecstatic-lock-in-spot-at-iem-rio-europe-rmr"
+    },
+    {
+      "name": "Eternal Fire, Sangal, B8, and FANTASY secure Europe RMR spots",
+      "link": "/news/34471/eternal-fire-sangal-b8-and-fantasy-secure-europe-rmr-spots"
+    },
+    {
+      "name": "Astralis, Movistar Riders eliminated from IEM Road to Rio Europe Open Qualifier 3",
+      "link": "/news/34470/astralis-movistar-riders-eliminated-from-iem-road-to-rio-europe-open-qualifier-3"
+    },
+    {
+      "name": "OG, Dignitas, AVE, HEET secure Europe RMR berths",
+      "link": "/news/33332/og-dignitas-ave-heet-secure-europe-rmr-berths"
+    },
+    {
+      "name": "BIG eliminated in first Europe RMR qualifier",
+      "link": "/news/33330/big-eliminated-in-first-europe-rmr-qualifier"
+    },
+    {
+      "name": "fnatic, Copenhagen Flames among teams in Malta Vibes Knockout Series 5",
+      "link": "/news/33095/fnatic-copenhagen-flames-among-teams-in-malta-vibes-knockout-series-5"
+    },
+    {
+      "name": "Singularity, INDE IRAE make IEM Fall CIS Closed Qualifier",
+      "link": "/news/32356/singularity-inde-irae-make-iem-fall-cis-closed-qualifier"
+    },
+    {
+      "name": "Malta Vibes Knockout Series 2 teams announced",
+      "link": "/news/32334/malta-vibes-knockout-series-2-teams-announced"
+    },
+    {
+      "name": "European Development Championship 5 group stage teams locked in",
+      "link": "/news/32158/european-development-championship-5-group-stage-teams-locked-in"
+    }
+  ]
+}

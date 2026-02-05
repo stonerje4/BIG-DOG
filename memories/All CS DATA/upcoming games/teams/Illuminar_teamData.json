@@ -1,0 +1,839 @@
+{
+  "id": 8813,
+  "name": "Illuminar",
+  "logo": "https://img-cdn.hltv.org/teamlogo/pyjHFQrFj6WwvLiPSqdjxy.svg?ixlib=java-2.1.0&s=a0eb919d9994575b5353bbda2cd07cfd",
+  "twitter": "https://www.twitter.com/illuminaRGaming",
+  "country": {
+    "name": "Poland",
+    "code": "PL"
+  },
+  "rank": 92,
+  "players": [
+    {
+      "name": "Furlan",
+      "id": 8327,
+      "timeOnTeam": "10 months",
+      "mapsPlayed": 174,
+      "type": "Starter"
+    },
+    {
+      "name": "phr",
+      "id": 11891,
+      "timeOnTeam": "10 months",
+      "mapsPlayed": 175,
+      "type": "Starter"
+    },
+    {
+      "name": "b1elany",
+      "id": 20637,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 101,
+      "type": "Starter"
+    },
+    {
+      "name": "kadziu",
+      "id": 22011,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 57,
+      "type": "Starter"
+    },
+    {
+      "name": "Markoś",
+      "id": 11276,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 57,
+      "type": "Starter"
+    },
+    {
+      "id": 15208,
+      "name": "splawik",
+      "timeOnTeam": "5 months",
+      "mapsPlayed": 123,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    80,
+    88,
+    95,
+    102,
+    103,
+    85,
+    88,
+    87,
+    94,
+    105,
+    97,
+    84,
+    84,
+    91,
+    85,
+    87,
+    80,
+    79,
+    77,
+    77,
+    76,
+    111,
+    111,
+    122,
+    121,
+    94,
+    91,
+    91,
+    90,
+    98,
+    97,
+    96,
+    96,
+    98,
+    94,
+    92
+  ],
+  "news": [
+    {
+      "name": "Stat check: Liquid tighten the pursestrings for their fourth rebuild in three years",
+      "link": "/news/39394/stat-check-liquid-tighten-the-pursestrings-for-their-fourth-rebuild-in-three-years"
+    },
+    {
+      "name": "Liquid unveil ultimate as new AWPer",
+      "link": "/news/39379/liquid-unveil-ultimate-as-new-awper"
+    },
+    {
+      "name": "Sources: Liquid target Polish AWPer ultimate",
+      "link": "/news/39347/sources-liquid-target-polish-awper-ultimate"
+    },
+    {
+      "name": "B8 tally third event win with CCT S2 EU Series 5",
+      "link": "/news/39271/b8-tally-third-event-win-with-cct-s2-eu-series-5"
+    },
+    {
+      "name": "CCT Europe Series 1 group teams announced",
+      "link": "/news/38810/cct-europe-series-1-group-teams-announced"
+    },
+    {
+      "name": "Falcons, HEROIC miss out on Esports World Cup as BetBoom, Sashi pass open qualifiers",
+      "link": "/news/38806/falcons-heroic-miss-out-on-esports-world-cup-as-betboom-sashi-pass-open-qualifiers"
+    },
+    {
+      "name": "Rebels sign innocent on trial",
+      "link": "/news/38617/rebels-sign-innocent-on-trial"
+    },
+    {
+      "name": "Sashi bring back PR1mE",
+      "link": "/news/38245/sashi-bring-back-pr1me"
+    },
+    {
+      "name": "Espionage, Nemiga clinch final IEM Chengdu EU closed qualifier spots",
+      "link": "/news/38080/espionage-nemiga-clinch-final-iem-chengdu-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "AGO suspends esports operations",
+      "link": "/news/37895/ago-suspends-esports-operations"
+    },
+    {
+      "name": "CPH Wolves return to CS with European lineup",
+      "link": "/news/37879/cph-wolves-return-to-cs-with-european-lineup"
+    },
+    {
+      "name": "tomiko joins Into the Breach on loan",
+      "link": "/news/37623/tomiko-joins-into-the-breach-on-loan"
+    },
+    {
+      "name": "Pompa sign Let us cook",
+      "link": "/news/36873/pompa-sign-let-us-cook"
+    },
+    {
+      "name": "hades and 9INE are aiming to qualify a Polish team for the last CS:GO Major",
+      "link": "/news/35956/hades-and-9ine-are-aiming-to-qualify-a-polish-team-for-the-last-csgo-major"
+    },
+    {
+      "name": "Detonate set to miss out on Paris Major Americas RMR",
+      "link": "/news/35895/detonate-set-to-miss-out-on-paris-major-americas-rmr"
+    },
+    {
+      "name": "While Astralis struggle, their academy team has never looked better",
+      "link": "/news/35836/while-astralis-struggle-their-academy-team-has-never-looked-better"
+    },
+    {
+      "name": "Let us cook upset fnatic in CCT North Europe Series 4",
+      "link": "/news/35793/let-us-cook-upset-fnatic-in-cct-north-europe-series-4"
+    },
+    {
+      "name": "IHC condemn Evil Geniuses to last-place exit at EPL S17",
+      "link": "/news/35704/ihc-condemn-evil-geniuses-to-last-place-exit-at-epl-s17"
+    },
+    {
+      "name": "Copenhagen Flames' Major hopes quashed as RMR qualifiers reach round 4",
+      "link": "/news/35650/copenhagen-flames-major-hopes-quashed-as-rmr-qualifiers-reach-round-4"
+    },
+    {
+      "name": "HEET, Eternal Fire headline final eight teams to advance to BLAST.tv EU RMR closed qualifiers",
+      "link": "/news/35617/heet-eternal-fire-headline-final-eight-teams-to-advance-to-blasttv-eu-rmr-closed-qualifiers"
+    },
+    {
+      "name": "nexa steps back from OG's active lineup temporarily",
+      "link": "/news/35616/nexa-steps-back-from-ogs-active-lineup-temporarily"
+    },
+    {
+      "name": "shox to miss BLAST.tv Paris Major as day one of EU RMR open qualifier 2 concludes",
+      "link": "/news/35610/shox-to-miss-blasttv-paris-major-as-day-one-of-eu-rmr-open-qualifier-2-concludes"
+    },
+    {
+      "name": "EYEBALLERS, HONORIS among eight teams to advance to BLAST.tv EU RMR closed qualifiers",
+      "link": "/news/35611/eyeballers-honoris-among-eight-teams-to-advance-to-blasttv-eu-rmr-closed-qualifiers"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "BLAST confirm EU RMR closed qualifier invites & distribution",
+      "link": "/news/35606/blast-confirm-eu-rmr-closed-qualifier-invites-distribution"
+    },
+    {
+      "name": "Valve Regional Ranking list locked ahead of RMR closed qualifier invites",
+      "link": "/news/35598/valve-regional-ranking-list-locked-ahead-of-rmr-closed-qualifier-invites"
+    },
+    {
+      "name": "Astralis end Aurora's 15-series winstreak to claim CCT North Europe Series 3 title",
+      "link": "/news/35550/astralis-end-auroras-15-series-winstreak-to-claim-cct-north-europe-series-3-title"
+    },
+    {
+      "name": "Top 20 players of 2022: s1mple (1)",
+      "link": "/news/35380/top-20-players-of-2022-s1mple-1"
+    },
+    {
+      "name": "Top 20 players of 2022: Jame (20)",
+      "link": "/news/35314/top-20-players-of-2022-jame-20"
+    },
+    {
+      "name": "CCT North Europe Series 2 gets underway",
+      "link": "/news/35142/cct-north-europe-series-2-gets-underway"
+    },
+    {
+      "name": "mwlky links up with Anonymo",
+      "link": "/news/34904/mwlky-links-up-with-anonymo"
+    },
+    {
+      "name": "flameZ on the rise of Israeli CS: \"Spinx had such a good year that gave us all motivation\"",
+      "link": "/news/34800/flamez-on-the-rise-of-israeli-cs-spinx-had-such-a-good-year-that-gave-us-all-motivation"
+    },
+    {
+      "name": "What happened at the Major qualifiers - Day 5 debrief",
+      "link": "/news/34778/what-happened-at-the-major-qualifiers-day-5-debrief"
+    },
+    {
+      "name": "Illuminar, Monte eliminated from Europe RMR",
+      "link": "/news/34769/illuminar-monte-eliminated-from-europe-rmr"
+    },
+    {
+      "name": "FANTASY and SAW eliminated from Europe RMRs",
+      "link": "/news/34748/fantasy-and-saw-eliminated-from-europe-rmrs"
+    },
+    {
+      "name": "Monte and OG to 1-1 pool following dominant wins; SAW and Illuminar one loss from elimination",
+      "link": "/news/34715/monte-and-og-to-1-1-pool-following-dominant-wins-saw-and-illuminar-one-loss-from-elimination"
+    },
+    {
+      "name": "What happened at the Major qualifiers - Day 1 debrief",
+      "link": "/news/34708/what-happened-at-the-major-qualifiers-day-1-debrief"
+    },
+    {
+      "name": "BIG, NAVI secure one-sided victories in Malta",
+      "link": "/news/34705/big-navi-secure-one-sided-victories-in-malta"
+    },
+    {
+      "name": "IEM Road to Rio RMRs viewer's guide",
+      "link": "/news/34690/iem-road-to-rio-rmrs-viewers-guide"
+    },
+    {
+      "name": "These are the underdogs who will fight the odds at the IEM Rio Europe RMR",
+      "link": "/news/34670/these-are-the-underdogs-who-will-fight-the-odds-at-the-iem-rio-europe-rmr"
+    },
+    {
+      "name": "Teams in doubt arrive with complete rosters in time for Europe RMRs",
+      "link": "/news/34688/teams-in-doubt-arrive-with-complete-rosters-in-time-for-europe-rmrs"
+    },
+    {
+      "name": "G2 defeat NAVI 2-1; set to face Vitality in ESL Pro League semi-finals",
+      "link": "/news/34673/g2-defeat-navi-2-1-set-to-face-vitality-in-esl-pro-league-semi-finals"
+    },
+    {
+      "name": "Benched Heroes miss out on RMR",
+      "link": "/news/34664/benched-heroes-miss-out-on-rmr"
+    },
+    {
+      "name": "Aunkere set to miss out on RMR; Benched Heroes attendance in doubt",
+      "link": "/news/34651/aunkere-set-to-miss-out-on-rmr-benched-heroes-attendance-in-doubt"
+    },
+    {
+      "name": "Visa issues threaten Russian attendance ahead of European RMRs",
+      "link": "/news/34635/visa-issues-threaten-russian-attendance-ahead-of-european-rmrs"
+    },
+    {
+      "name": "CCT Central Europe Series 2 group stage invites revealed",
+      "link": "/news/34590/cct-central-europe-series-2-group-stage-invites-revealed"
+    },
+    {
+      "name": "AGO announce new lineup, phr and snatchie return",
+      "link": "/news/34516/ago-announce-new-lineup-phr-and-snatchie-return"
+    },
+    {
+      "name": "Benched Heroes, GamerLegion through to Europe RMR",
+      "link": "/news/34506/benched-heroes-gamerlegion-through-to-europe-rmr"
+    },
+    {
+      "name": "Astralis, SAW, 1WIN, HEET qualify for Europe RMR",
+      "link": "/news/34500/astralis-saw-1win-heet-qualify-for-europe-rmr"
+    },
+    {
+      "name": "Movistar Riders to miss IEM Rio RMR after falling short in open qualifier",
+      "link": "/news/34487/movistar-riders-to-miss-iem-rio-rmr-after-falling-short-in-open-qualifier"
+    },
+    {
+      "name": "9INE announce new Polish roster",
+      "link": "/news/34341/9ine-announce-new-polish-roster"
+    },
+    {
+      "name": "Valiance and Vexite join Vertex",
+      "link": "/news/34171/valiance-and-vexite-join-vertex"
+    },
+    {
+      "name": "SAW and FTW trade two in Portuguese shuffle",
+      "link": "/news/34157/saw-and-ftw-trade-two-in-portuguese-shuffle"
+    },
+    {
+      "name": "HEET, FTW secure ESL Pro League group stage berths",
+      "link": "/news/34097/heet-ftw-secure-esl-pro-league-group-stage-berths"
+    },
+    {
+      "name": "Eternal Fire, Outsiders through to ESL Pro League group stage",
+      "link": "/news/34079/eternal-fire-outsiders-through-to-esl-pro-league-group-stage"
+    },
+    {
+      "name": "Endpoint, MIBR secure ESL Pro League Season 16 group stage spots",
+      "link": "/news/34076/endpoint-mibr-secure-esl-pro-league-season-16-group-stage-spots"
+    },
+    {
+      "name": "ESL Pro League Season 16 Conference set to start Thursday",
+      "link": "/news/34045/esl-pro-league-season-16-conference-set-to-start-thursday"
+    },
+    {
+      "name": "TYLOO replace Rare Atom at EPL S16 Conference",
+      "link": "/news/33999/tyloo-replace-rare-atom-at-epl-s16-conference"
+    },
+    {
+      "name": "EPL S16 Conference team list finalized",
+      "link": "/news/33904/epl-s16-conference-team-list-finalized"
+    },
+    {
+      "name": "AGO sign mwlky",
+      "link": "/news/33394/ago-sign-mwlky"
+    },
+    {
+      "name": "SAW, Unique, BIG, Sprout, and forZe earn spot at PGL Major Antwerp Europe RMR",
+      "link": "/news/33373/saw-unique-big-sprout-and-forze-earn-spot-at-pgl-major-antwerp-europe-rmr"
+    },
+    {
+      "name": "EU RMR qualifier #3: BIG, Sprout, fnatic survive as day one ends",
+      "link": "/news/33368/eu-rmr-qualifier-3-big-sprout-fnatic-survive-as-day-one-ends"
+    },
+    {
+      "name": "OG, Dignitas, AVE, HEET secure Europe RMR berths",
+      "link": "/news/33332/og-dignitas-ave-heet-secure-europe-rmr-berths"
+    },
+    {
+      "name": "Anonymo release Snax",
+      "link": "/news/33010/anonymo-release-snax"
+    },
+    {
+      "name": "mhL returns to AGO's active roster",
+      "link": "/news/32547/mhl-returns-to-agos-active-roster"
+    },
+    {
+      "name": "rallen and snatchie to leave AGO",
+      "link": "/news/32504/rallen-and-snatchie-to-leave-ago"
+    },
+    {
+      "name": "Pinnacle Fall Series 2 announced, Regionals to feature Eternal Fire, Lyngby Vikings",
+      "link": "/news/32463/pinnacle-fall-series-2-announced-regionals-to-feature-eternal-fire-lyngby-vikings"
+    },
+    {
+      "name": "MAD Lions go undefeated in Fantasyexpo Champions to qualify for BLAST Showdown",
+      "link": "/news/32345/mad-lions-go-undefeated-in-fantasyexpo-champions-to-qualify-for-blast-showdown"
+    },
+    {
+      "name": "Illuminar, PACT invited to Fantasyexpo Fall Cup; Endpoint, Sprout in regional qualifiers",
+      "link": "/news/32193/illuminar-pact-invited-to-fantasyexpo-fall-cup-endpoint-sprout-in-regional-qualifiers"
+    },
+    {
+      "name": "Entropiq, Endpoint, O PLANO among teams to play Malta Vibes Knockout Series 1",
+      "link": "/news/32168/entropiq-endpoint-o-plano-among-teams-to-play-malta-vibes-knockout-series-1"
+    },
+    {
+      "name": "phr rounds out Wisla Krakow roster",
+      "link": "/news/32153/phr-rounds-out-wisla-krakow-roster"
+    },
+    {
+      "name": "reatz leaves AGO",
+      "link": "/news/32002/reatz-leaves-ago"
+    },
+    {
+      "name": "oskarish to lead new Illuminar lineup",
+      "link": "/news/31749/oskarish-to-lead-new-illuminar-lineup"
+    },
+    {
+      "name": "Illuminar release roster",
+      "link": "/news/31687/illuminar-release-roster"
+    },
+    {
+      "name": "Fantasyexpo Spring Cup qualifier and invited teams announced",
+      "link": "/news/31347/fantasyexpo-spring-cup-qualifier-and-invited-teams-announced"
+    },
+    {
+      "name": "Illuminar sign new roster",
+      "link": "/news/31177/illuminar-sign-new-roster"
+    },
+    {
+      "name": "Wisla Krakow add Goofy",
+      "link": "/news/31154/wisla-krakow-add-goofy"
+    },
+    {
+      "name": "Club Brugge announce CS:GO roster",
+      "link": "/news/31134/club-brugge-announce-csgo-roster"
+    },
+    {
+      "name": "NiP, TeamOne, Wisla Krakow to attend IEM Katowice Play-In",
+      "link": "/news/31046/nip-teamone-wisla-krakow-to-attend-iem-katowice-play-in"
+    },
+    {
+      "name": "Movistar Riders qualify for IEM Katowice Play-In",
+      "link": "/news/31021/movistar-riders-qualify-for-iem-katowice-play-in"
+    },
+    {
+      "name": "Anonymo unveil lineup featuring Snax",
+      "link": "/news/31002/anonymo-unveil-lineup-featuring-snax"
+    },
+    {
+      "name": "rallen completes AGO roster",
+      "link": "/news/30995/rallen-completes-ago-roster"
+    },
+    {
+      "name": "AGO sign reatz",
+      "link": "/news/30977/ago-sign-reatz"
+    },
+    {
+      "name": "Top 20 players of 2020: stavn (12)",
+      "link": "/news/30935/top-20-players-of-2020-stavn-12"
+    },
+    {
+      "name": "MNA unveil European lineup featuring oskarish",
+      "link": "/news/30923/mna-unveil-european-lineup-featuring-oskarish"
+    },
+    {
+      "name": "Singularity remove two ahead of new season",
+      "link": "/news/30911/singularity-remove-two-ahead-of-new-season"
+    },
+    {
+      "name": "Illuminar bench roster",
+      "link": "/news/30876/illuminar-bench-roster"
+    },
+    {
+      "name": "IEM Katowice 2021 Play-In team list set",
+      "link": "/news/30867/iem-katowice-2021-play-in-team-list-set"
+    },
+    {
+      "name": "IEM Katowice 2021 to be played without an audience",
+      "link": "/news/30831/iem-katowice-2021-to-be-played-without-an-audience"
+    },
+    {
+      "name": "FaZe secure last IEM Katowice invite as mousesports lose DHM Winter final",
+      "link": "/news/30783/faze-secure-last-iem-katowice-invite-as-mousesports-lose-dhm-winter-final"
+    },
+    {
+      "name": "European Development Championship Season 1 teams announced",
+      "link": "/news/30736/european-development-championship-season-1-teams-announced"
+    },
+    {
+      "name": "FURIA, EG qualify for IEM Katowice 2021; Liquid, Chaos to Play-in tournament",
+      "link": "/news/30747/furia-eg-qualify-for-iem-katowice-2021-liquid-chaos-to-play-in-tournament"
+    },
+    {
+      "name": "Cyber Legacy drop CS:GO team",
+      "link": "/news/30738/cyber-legacy-drop-csgo-team"
+    },
+    {
+      "name": "Valhalla go official",
+      "link": "/news/30725/valhalla-go-official"
+    },
+    {
+      "name": "sh1ro shines as Gambit defeat Spirit to win DreamHack Open November",
+      "link": "/news/30720/sh1ro-shines-as-gambit-defeat-spirit-to-win-dreamhack-open-november"
+    },
+    {
+      "name": "DreamHack Open November reaches playoffs",
+      "link": "/news/30713/dreamhack-open-november-reaches-playoffs"
+    },
+    {
+      "name": "DreamHack Open November groups and first matches announced",
+      "link": "/news/30699/dreamhack-open-november-groups-and-first-matches-announced"
+    },
+    {
+      "name": "Betway Nine to Five 5 Swiss Stage Fantasy live with prizes",
+      "link": "/news/30515/betway-nine-to-five-5-swiss-stage-fantasy-live-with-prizes"
+    },
+    {
+      "name": "Quartet secure spots in Flashpoint 2 closed qualifier",
+      "link": "/news/30437/quartet-secure-spots-in-flashpoint-2-closed-qualifier"
+    },
+    {
+      "name": "betway Nine to Five 5 announced with $50,000 prize pool",
+      "link": "/news/30421/betway-nine-to-five-5-announced-with-50000-prize-pool"
+    },
+    {
+      "name": "AGO promote leman, DGL from NEST squad to replace oskarish, mhL",
+      "link": "/news/30328/ago-promote-leman-dgl-from-nest-squad-to-replace-oskarish-mhl"
+    },
+    {
+      "name": "#PlayForBelarus charity tournament announced",
+      "link": "/news/30300/playforbelarus-charity-tournament-announced"
+    },
+    {
+      "name": "HONORIS part ways with STOMP",
+      "link": "/news/30275/honoris-part-ways-with-stomp"
+    },
+    {
+      "name": "smooya, Spinx to trial for c0ntact",
+      "link": "/news/30178/smooya-spinx-to-trial-for-c0ntact"
+    },
+    {
+      "name": "reatz returns to Illuminar starting lineup",
+      "link": "/news/30101/reatz-returns-to-illuminar-starting-lineup"
+    },
+    {
+      "name": "innocent joins MAD Lions",
+      "link": "/news/30052/innocent-joins-mad-lions"
+    },
+    {
+      "name": "Wisla Krakow part ways with fanatyk",
+      "link": "/news/30037/wisla-krakow-part-ways-with-fanatyk"
+    },
+    {
+      "name": "Match-ups for Europe & NA qualifiers for FunSpark ULTI announced",
+      "link": "/news/30033/match-ups-for-europe-na-qualifiers-for-funspark-ulti-announced"
+    },
+    {
+      "name": "Eden Arena: Malta Vibes Cup 5 Fantasy live with prizes",
+      "link": "/news/30023/eden-arena-malta-vibes-cup-5-fantasy-live-with-prizes"
+    },
+    {
+      "name": "innocent: \"It's refreshing to win something and unleash a part of the potential we all know this roster has\"",
+      "link": "/news/30005/innocent-its-refreshing-to-win-something-and-unleash-a-part-of-the-potential-we-all-know-this-roster-has"
+    },
+    {
+      "name": "reatz steps down from Illuminar",
+      "link": "/news/29973/reatz-steps-down-from-illuminar"
+    },
+    {
+      "name": "NEO, TaZ reunite in HONORIS",
+      "link": "/news/29658/neo-taz-reunite-in-honoris"
+    },
+    {
+      "name": "Wisla Krakow complete roster with trio",
+      "link": "/news/29430/wisla-krakow-complete-roster-with-trio"
+    },
+    {
+      "name": "Illuminar unveil new roster featuring Snax",
+      "link": "/news/29383/illuminar-unveil-new-roster-featuring-snax"
+    },
+    {
+      "name": "LOOT.BET Season 6 announced with $50,000 prize pool",
+      "link": "/news/29340/lootbet-season-6-announced-with-50000-prize-pool"
+    },
+    {
+      "name": "Event status update: How the coronavirus is affecting LAN tournaments*",
+      "link": "/news/29302/event-status-update-how-the-coronavirus-is-affecting-lan-tournaments"
+    },
+    {
+      "name": "ESEA MDL Season 33 reaches playoffs",
+      "link": "/news/29272/esea-mdl-season-33-reaches-playoffs"
+    },
+    {
+      "name": "AGO sign oskarish; expand roster to seven players",
+      "link": "/news/29233/ago-sign-oskarish-expand-roster-to-seven-players"
+    },
+    {
+      "name": "rallen to stand in for c0ntact in FLASHPOINT",
+      "link": "/news/29224/rallen-to-stand-in-for-c0ntact-in-flashpoint"
+    },
+    {
+      "name": "Wisla Krakow transfer jedqr to Illuminar; trial new players",
+      "link": "/news/29176/wisla-krakow-transfer-jedqr-to-illuminar-trial-new-players"
+    },
+    {
+      "name": "Spirit beat forZe to qualify for WESG 2019 Global Finals",
+      "link": "/news/29168/spirit-beat-forze-to-qualify-for-wesg-2019-global-finals"
+    },
+    {
+      "name": "Complexity stunned by SMASH in last EU Minor open qualifier",
+      "link": "/news/29043/complexity-stunned-by-smash-in-last-eu-minor-open-qualifier"
+    },
+    {
+      "name": "EU Minor Open Qualifier 4 day 1 comes to an end; quarter-final brackets set",
+      "link": "/news/29035/eu-minor-open-qualifier-4-day-1-comes-to-an-end-quarter-final-brackets-set"
+    },
+    {
+      "name": "FLASHPOINT closed qualifiers set to start",
+      "link": "/news/29034/flashpoint-closed-qualifiers-set-to-start"
+    },
+    {
+      "name": "Games Clash Series announced with $200,000 prize pool",
+      "link": "/news/29033/games-clash-series-announced-with-200000-prize-pool"
+    },
+    {
+      "name": "Illuminar bench oskarish, STOMP",
+      "link": "/news/29026/illuminar-bench-oskarish-stomp"
+    },
+    {
+      "name": "EU Minor Open Qualifier 3 day 1 concluded; GamerLegion fall at final hurdle",
+      "link": "/news/29013/eu-minor-open-qualifier-3-day-1-concluded-gamerlegion-fall-at-final-hurdle"
+    },
+    {
+      "name": "FLASHPOINT closed qualifiers preliminary invite list announced",
+      "link": "/news/28997/flashpoint-closed-qualifiers-preliminary-invite-list-announced"
+    },
+    {
+      "name": "EU Minor Open Qualifier 2 - day one complete, four Polish teams through to quarter-finals",
+      "link": "/news/28985/eu-minor-open-qualifier-2-day-one-complete-four-polish-teams-through-to-quarter-finals"
+    },
+    {
+      "name": "EU Minor Open Qualifier 1 - first day concluded",
+      "link": "/news/28943/eu-minor-open-qualifier-1-first-day-concluded"
+    },
+    {
+      "name": "PACT to play MDL Season 33 Europe as MAD Lions rescind license",
+      "link": "/news/28832/pact-to-play-mdl-season-33-europe-as-mad-lions-rescind-license"
+    },
+    {
+      "name": "MAD Lions pull off upset against ENCE to qualify for IEM Katowice",
+      "link": "/news/28815/mad-lions-pull-off-upset-against-ence-to-qualify-for-iem-katowice"
+    },
+    {
+      "name": "FaZe, G2 qualify for IEM Katowice",
+      "link": "/news/28805/faze-g2-qualify-for-iem-katowice"
+    },
+    {
+      "name": "AGO, MAD Lions finalize IEM Katowice Europe closed qualifier list",
+      "link": "/news/28796/ago-mad-lions-finalize-iem-katowice-europe-closed-qualifier-list"
+    },
+    {
+      "name": "Invites for IEM Katowice closed qualifiers revealed",
+      "link": "/news/28779/invites-for-iem-katowice-closed-qualifiers-revealed"
+    },
+    {
+      "name": "ARCY bring in hades on loan; NEO to stay on as player",
+      "link": "/news/28758/arcy-bring-in-hades-on-loan-neo-to-stay-on-as-player"
+    },
+    {
+      "name": "HUNDEN: \"2020 is going to be a huge year for us\"",
+      "link": "/news/28666/hunden-2020-is-going-to-be-a-huge-year-for-us"
+    },
+    {
+      "name": "DreamHack Open Sevilla reaches playoffs",
+      "link": "/news/28651/dreamhack-open-sevilla-reaches-playoffs"
+    },
+    {
+      "name": "MAD Lions advance to playoffs in Sevilla over Illuminar",
+      "link": "/news/28639/mad-lions-advance-to-playoffs-in-sevilla-over-illuminar"
+    },
+    {
+      "name": "DreamHack Open Sevilla talent announced",
+      "link": "/news/28603/dreamhack-open-sevilla-talent-announced"
+    },
+    {
+      "name": "NEO to step in for ARCY in WESG qualifiers",
+      "link": "/news/28585/neo-to-step-in-for-arcy-in-wesg-qualifiers"
+    },
+    {
+      "name": "DreamHack announce Sevilla groups and opening matchups",
+      "link": "/news/28543/dreamhack-announce-sevilla-groups-and-opening-matchups"
+    },
+    {
+      "name": "Illuminar win ESL Polish Championship Autumn Finals",
+      "link": "/news/28528/illuminar-win-esl-polish-championship-autumn-finals"
+    },
+    {
+      "name": "HellRaisers confirmed for DreamHack Delhi Invitational",
+      "link": "/news/28496/hellraisers-confirmed-for-dreamhack-delhi-invitational"
+    },
+    {
+      "name": "DreamHack Open Sevilla invites revealed",
+      "link": "/news/28489/dreamhack-open-sevilla-invites-revealed"
+    },
+    {
+      "name": "Last WESG European qualifiers set to start",
+      "link": "/news/28442/last-wesg-european-qualifiers-set-to-start"
+    },
+    {
+      "name": "Sprout, Virtus.pro through to DreamHack Atlanta semi-finals",
+      "link": "/news/28411/sprout-virtuspro-through-to-dreamhack-atlanta-semi-finals"
+    },
+    {
+      "name": "Heroic beat Illuminar to make DreamHack Open Atlanta playoffs",
+      "link": "/news/28406/heroic-beat-illuminar-to-make-dreamhack-open-atlanta-playoffs"
+    },
+    {
+      "name": "DreamHack Open Atlanta viewer's guide",
+      "link": "/news/28377/dreamhack-open-atlanta-viewers-guide"
+    },
+    {
+      "name": "LOOT.BET Season 5 unveiled with $30,000 prize pool",
+      "link": "/news/28352/lootbet-season-5-unveiled-with-30000-prize-pool"
+    },
+    {
+      "name": "DreamHack Open Atlanta groups revealed",
+      "link": "/news/28344/dreamhack-open-atlanta-groups-revealed"
+    },
+    {
+      "name": "Ben's Anime Team to replace Cloud9 at DreamHack Open Atlanta",
+      "link": "/news/28343/bens-anime-team-to-replace-cloud9-at-dreamhack-open-atlanta"
+    },
+    {
+      "name": "Cloud9 to skip DreamHack Atlanta",
+      "link": "/news/28321/cloud9-to-skip-dreamhack-atlanta"
+    },
+    {
+      "name": "BIG qualify for DreamHack Open Sevilla over GamerLegion",
+      "link": "/news/28281/big-qualify-for-dreamhack-open-sevilla-over-gamerlegion"
+    },
+    {
+      "name": "UML Season 2 Phase 2 team list finalized",
+      "link": "/news/28262/uml-season-2-phase-2-team-list-finalized"
+    },
+    {
+      "name": "Movistar Riders sign steel; loWel returns",
+      "link": "/news/28178/movistar-riders-sign-steel-lowel-returns"
+    },
+    {
+      "name": "Team Ranking: September 2019 and EPC winner",
+      "link": "/news/28091/team-ranking-september-2019-and-epc-winner"
+    },
+    {
+      "name": "United Masters League Phase 1 team list concluded",
+      "link": "/news/28023/united-masters-league-phase-1-team-list-concluded"
+    },
+    {
+      "name": "Illuminar defeat Sprout to win Games Clash Masters",
+      "link": "/news/27944/illuminar-defeat-sprout-to-win-games-clash-masters"
+    },
+    {
+      "name": "Illuminar beat Aristocracy; to Games Clash Masters final",
+      "link": "/news/27941/illuminar-beat-aristocracy-to-games-clash-masters-final"
+    },
+    {
+      "name": "FURIA, Aristocracy advance to Games Clash Masters semi-finals",
+      "link": "/news/27937/furia-aristocracy-advance-to-games-clash-masters-semi-finals"
+    },
+    {
+      "name": "Sprout and Illuminar top groups in Gdynia",
+      "link": "/news/27927/sprout-and-illuminar-top-groups-in-gdynia"
+    },
+    {
+      "name": "Syman replace AVANGAR at Games Clash Masters",
+      "link": "/news/27907/syman-replace-avangar-at-games-clash-masters"
+    },
+    {
+      "name": "European Champions Cup set to start",
+      "link": "/news/27891/european-champions-cup-set-to-start"
+    },
+    {
+      "name": "Gambit Youngsters replace Tricked in European Champions Cup",
+      "link": "/news/27887/gambit-youngsters-replace-tricked-in-european-champions-cup"
+    },
+    {
+      "name": "AVANGAR to skip Games Clash Masters",
+      "link": "/news/27886/avangar-to-skip-games-clash-masters"
+    },
+    {
+      "name": "NEST Pro Series Europe & CIS closed qualifier announced",
+      "link": "/news/27852/nest-pro-series-europe-cis-closed-qualifier-announced"
+    },
+    {
+      "name": "Movistar Riders, Syman replace HellRaisers, CR4ZY in European Champions Cup",
+      "link": "/news/27846/movistar-riders-syman-replace-hellraisers-cr4zy-in-european-champions-cup"
+    },
+    {
+      "name": "Games Clash Masters groups revealed",
+      "link": "/news/27802/games-clash-masters-groups-revealed"
+    },
+    {
+      "name": "DreamEaters confirmed at Games Clash Masters",
+      "link": "/news/27795/dreameaters-confirmed-at-games-clash-masters"
+    },
+    {
+      "name": "European Champions Cup group draw revealed",
+      "link": "/news/27759/european-champions-cup-group-draw-revealed"
+    },
+    {
+      "name": "DreamEaters replace Ancient in European Champions Cup",
+      "link": "/news/27678/dreameaters-replace-ancient-in-european-champions-cup"
+    },
+    {
+      "name": "pashaBiceps remains on board as AGO tryouts reach final stage",
+      "link": "/news/27660/pashabiceps-remains-on-board-as-ago-tryouts-reach-final-stage"
+    },
+    {
+      "name": "AVANGAR confirmed at Games Clash Masters",
+      "link": "/news/27597/avangar-confirmed-at-games-clash-masters"
+    },
+    {
+      "name": "European Champions Cup team list set",
+      "link": "/news/27593/european-champions-cup-team-list-set"
+    },
+    {
+      "name": "Three teams added to European Champions Cup participants' list",
+      "link": "/news/27588/three-teams-added-to-european-champions-cup-participants-list"
+    },
+    {
+      "name": "Four teams join European Champions Cup participants' list",
+      "link": "/news/27558/four-teams-join-european-champions-cup-participants-list"
+    },
+    {
+      "name": "Trio joins European Champions Cup team list",
+      "link": "/news/27547/trio-joins-european-champions-cup-team-list"
+    },
+    {
+      "name": "Aristocracy invited to Games Clash Masters",
+      "link": "/news/27531/aristocracy-invited-to-games-clash-masters"
+    },
+    {
+      "name": "FURIA invited to Games Clash Masters",
+      "link": "/news/27499/furia-invited-to-games-clash-masters"
+    },
+    {
+      "name": "LOOT.BET Season 3 announced with $30,000 prize pool",
+      "link": "/news/27438/lootbet-season-3-announced-with-30000-prize-pool"
+    },
+    {
+      "name": "BIG invited to Games Clash Masters",
+      "link": "/news/27321/big-invited-to-games-clash-masters"
+    },
+    {
+      "name": "ex-x-kom join Illuminar",
+      "link": "/news/27270/ex-x-kom-join-illuminar"
+    },
+    {
+      "name": "Good Game League groups, format announced",
+      "link": "/news/23931/good-game-league-groups-format-announced"
+    }
+  ]
+}

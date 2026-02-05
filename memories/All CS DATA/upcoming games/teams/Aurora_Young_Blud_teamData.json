@@ -1,0 +1,121 @@
+{
+  "id": 12366,
+  "name": "Aurora Young Blud",
+  "logo": "https://img-cdn.hltv.org/teamlogo/oEbMpT1GK1wi2A3H_hRi06.png?ixlib=java-2.1.0&w=50&s=de8e6f79e695301e25a0090fc7d512ad",
+  "twitter": "https://www.twitter.com/i/user/1562422300141834240",
+  "country": {
+    "name": "Russia",
+    "code": "RU"
+  },
+  "rank": 52,
+  "players": [
+    {
+      "name": "bl1x1",
+      "id": 22803,
+      "timeOnTeam": "1 year1 month",
+      "mapsPlayed": 188,
+      "type": "Starter"
+    },
+    {
+      "name": "bluewh1te",
+      "id": 23302,
+      "timeOnTeam": "1 year1 month",
+      "mapsPlayed": 188,
+      "type": "Starter"
+    },
+    {
+      "name": "VILBy",
+      "id": 23193,
+      "timeOnTeam": "8 months",
+      "mapsPlayed": 116,
+      "type": "Starter"
+    },
+    {
+      "name": "gr1ks",
+      "id": 22884,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 93,
+      "type": "Starter"
+    },
+    {
+      "name": "m1QUSE",
+      "id": 22880,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 58,
+      "type": "Starter"
+    },
+    {
+      "name": "sh1geo",
+      "id": 23359,
+      "timeOnTeam": "1 year1 month",
+      "mapsPlayed": 129,
+      "type": "Benched"
+    },
+    {
+      "id": 3499,
+      "name": "pixel",
+      "timeOnTeam": "1 year1 month",
+      "mapsPlayed": 188,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    124,
+    123,
+    123,
+    119,
+    113,
+    112,
+    130,
+    112,
+    116,
+    125,
+    118,
+    116,
+    115,
+    119,
+    111,
+    187,
+    182,
+    171,
+    163,
+    165,
+    165,
+    169,
+    170,
+    130,
+    93,
+    84,
+    83,
+    83,
+    84,
+    88,
+    80,
+    78,
+    70,
+    56,
+    52
+  ],
+  "news": [
+    {
+      "name": "Benched FORZE duo join GUN5",
+      "link": "/news/38915/benched-forze-duo-join-gun5"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "Aurora re-sign academy roster after RMR qualifier elimination",
+      "link": "/news/37998/aurora-re-sign-academy-roster-after-rmr-qualifier-elimination"
+    },
+    {
+      "name": "Burmylov joins MOUZ NXT",
+      "link": "/news/37976/burmylov-joins-mouz-nxt"
+    },
+    {
+      "name": "BIG beat Spirit to win CCT North Europe Series 8",
+      "link": "/news/37329/big-beat-spirit-to-win-cct-north-europe-series-8"
+    }
+  ]
+}

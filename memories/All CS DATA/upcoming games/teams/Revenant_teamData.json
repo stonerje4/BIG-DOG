@@ -1,0 +1,125 @@
+{
+  "id": 12418,
+  "name": "Revenant",
+  "logo": "https://img-cdn.hltv.org/teamlogo/fMTPom8mJsRztLRhuAG3zF.png?ixlib=java-2.1.0&w=50&s=d3daf3d84d05705fca97b9f60df8b56d",
+  "twitter": "https://www.twitter.com/i/user/1337096493715521536",
+  "country": {
+    "name": "Europe",
+    "code": "EU"
+  },
+  "rank": 85,
+  "players": [
+    {
+      "name": "adeX",
+      "id": 21211,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 42,
+      "type": "Starter"
+    },
+    {
+      "name": "lauNX",
+      "id": 20761,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 77,
+      "type": "Starter"
+    },
+    {
+      "name": "NBK-",
+      "id": 7168,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 79,
+      "type": "Starter"
+    },
+    {
+      "name": "Nivera",
+      "id": 19512,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 79,
+      "type": "Starter"
+    },
+    {
+      "name": "reiko",
+      "id": 15203,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 79,
+      "type": "Starter"
+    },
+    {
+      "id": 23624,
+      "name": "pakesZ",
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 79,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    145,
+    132,
+    134,
+    108,
+    98,
+    100,
+    94,
+    101,
+    95,
+    85
+  ],
+  "news": [
+    {
+      "name": "lauNX to miss remaining Skyesports Championship games due to health reasons",
+      "link": "/news/39454/launx-to-miss-remaining-skyesports-championship-games-due-to-health-reasons"
+    },
+    {
+      "name": "Playoff race wide open after smooth day two at Skyesports Championship",
+      "link": "/news/39451/playoff-race-wide-open-after-smooth-day-two-at-skyesports-championship"
+    },
+    {
+      "name": "Skyesports Championship matches postponed due to technical issues",
+      "link": "/news/39447/skyesports-championship-matches-postponed-due-to-technical-issues"
+    },
+    {
+      "name": "Skyesports Championship groups and schedule",
+      "link": "/news/39383/skyesports-championship-groups-and-schedule"
+    },
+    {
+      "name": "Revenant, TSM among Shuffle Masters invites",
+      "link": "/news/39374/revenant-tsm-among-shuffle-masters-invites"
+    },
+    {
+      "name": "BLEED, PARIVISION and DMS invited to Skyesports Championship; FURIA withdraw",
+      "link": "/news/39373/bleed-parivision-and-dms-invited-to-skyesports-championship-furia-withdraw"
+    },
+    {
+      "name": "AMKAL invited to Skyesports Championship",
+      "link": "/news/39350/amkal-invited-to-skyesports-championship"
+    },
+    {
+      "name": "ENCE invited to Skyesports Championship",
+      "link": "/news/39341/ence-invited-to-skyesports-championship"
+    },
+    {
+      "name": "Skyesports increase prize pool and team count for Mumbai Championship",
+      "link": "/news/39336/skyesports-increase-prize-pool-and-team-count-for-mumbai-championship"
+    },
+    {
+      "name": "Johnny Speeds, Revenant compete in European Pro League playoffs",
+      "link": "/news/39297/johnny-speeds-revenant-compete-in-european-pro-league-playoffs"
+    },
+    {
+      "name": "3DMAX qualify for Skyesports Championship",
+      "link": "/news/39262/3dmax-qualify-for-skyesports-championship"
+    },
+    {
+      "name": "Revenant invited to Skyesports Championship",
+      "link": "/news/39186/revenant-invited-to-skyesports-championship"
+    },
+    {
+      "name": "Nivera makes CS return in Revenant alongside NBK-",
+      "link": "/news/39173/nivera-makes-cs-return-in-revenant-alongside-nbk"
+    },
+    {
+      "name": "India's love for Counter-Strike has begun to rekindle with their largest event to date",
+      "link": "/news/36943/indias-love-for-counter-strike-has-begun-to-rekindle-with-their-largest-event-to-date"
+    }
+  ]
+}

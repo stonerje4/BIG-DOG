@@ -1,0 +1,636 @@
+{
+  "id": 10973,
+  "name": "Anonymo",
+  "logo": "https://img-cdn.hltv.org/teamlogo/CPMNyI3CHuAdN8M-UNvr04.png?ixlib=java-2.1.0&w=50&s=ff5f16b16796c9f70b2f695b10c8ef05",
+  "twitter": "https://www.twitter.com/AnonymoEsports",
+  "country": {
+    "name": "Poland",
+    "code": "PL"
+  },
+  "rank": 186,
+  "players": [
+    {
+      "name": "chudy",
+      "id": 24242,
+      "timeOnTeam": "18 days",
+      "mapsPlayed": 7,
+      "type": "Starter"
+    },
+    {
+      "name": "darchevile",
+      "id": 20281,
+      "timeOnTeam": "18 days",
+      "mapsPlayed": 7,
+      "type": "Starter"
+    },
+    {
+      "name": "Enzo",
+      "id": 15901,
+      "timeOnTeam": "18 days",
+      "mapsPlayed": 7,
+      "type": "Starter"
+    },
+    {
+      "name": "Nami",
+      "id": 24243,
+      "timeOnTeam": "18 days",
+      "mapsPlayed": 7,
+      "type": "Starter"
+    },
+    {
+      "name": "yvro",
+      "id": 24244,
+      "timeOnTeam": "18 days",
+      "mapsPlayed": 7,
+      "type": "Starter"
+    },
+    {
+      "id": 23310,
+      "name": "mtk",
+      "timeOnTeam": "18 days",
+      "mapsPlayed": 7,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    211,
+    214,
+    215,
+    215,
+    219,
+    224,
+    228,
+    230,
+    186
+  ],
+  "news": [
+    {
+      "name": "Wildcard complete lineup with susp and phzy",
+      "link": "/news/39389/wildcard-complete-lineup-with-susp-and-phzy"
+    },
+    {
+      "name": "SaMey signs with Sangal after stand-in spell",
+      "link": "/news/38917/samey-signs-with-sangal-after-stand-in-spell"
+    },
+    {
+      "name": "Rebels sign innocent on trial",
+      "link": "/news/38617/rebels-sign-innocent-on-trial"
+    },
+    {
+      "name": "Sprout sign trio including podi",
+      "link": "/news/38496/sprout-sign-trio-including-podi"
+    },
+    {
+      "name": "Anonymo release roster",
+      "link": "/news/37985/anonymo-release-roster"
+    },
+    {
+      "name": "PGL Copenhagen EU Closed Qualifiers team list finalized*",
+      "link": "/news/37971/pgl-copenhagen-eu-closed-qualifiers-team-list-finalized"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "Secret return to Counter-Strike ahead of Major qualifiers",
+      "link": "/news/37913/secret-return-to-counter-strike-ahead-of-major-qualifiers"
+    },
+    {
+      "name": "G2 eliminated from CCT Online Finals 5",
+      "link": "/news/37698/g2-eliminated-from-cct-online-finals-5"
+    },
+    {
+      "name": "nexa to debut for G2 in CCT Online Finals 5",
+      "link": "/news/37585/nexa-to-debut-for-g2-in-cct-online-finals-5"
+    },
+    {
+      "name": "nexa leaves OG",
+      "link": "/news/37556/nexa-leaves-og"
+    },
+    {
+      "name": "Preasy, paiN qualify for CCT Global Finals",
+      "link": "/news/37545/preasy-pain-qualify-for-cct-global-finals"
+    },
+    {
+      "name": "CCT Online Finals 4 announced",
+      "link": "/news/37476/cct-online-finals-4-announced"
+    },
+    {
+      "name": "1WIN clinch CCT East Europe Series 3 title",
+      "link": "/news/37356/1win-clinch-cct-east-europe-series-3-title"
+    },
+    {
+      "name": "BIG beat Spirit to win CCT North Europe Series 8",
+      "link": "/news/37329/big-beat-spirit-to-win-cct-north-europe-series-8"
+    },
+    {
+      "name": "New team announced featuring dav1g, xfl0ud",
+      "link": "/news/37311/new-team-announced-featuring-dav1g-xfl0ud"
+    },
+    {
+      "name": "YaLLa to run $450,000 tournament series with finals in UAE",
+      "link": "/news/37237/yalla-to-run-450000-tournament-series-with-finals-in-uae"
+    },
+    {
+      "name": "ESL Pro League Group A preview",
+      "link": "/news/36947/esl-pro-league-group-a-preview"
+    },
+    {
+      "name": "1WIN, knasigT complete IEM Sydney Europe closed qualifier team list",
+      "link": "/news/36862/1win-knasigt-complete-iem-sydney-europe-closed-qualifier-team-list"
+    },
+    {
+      "name": "Apeks, Virtus.pro headline CCT Online Finals 2 team list",
+      "link": "/news/36748/apeks-virtuspro-headline-cct-online-finals-2-team-list"
+    },
+    {
+      "name": "Sangal announce LNZ signing",
+      "link": "/news/36700/sangal-announce-lnz-signing"
+    },
+    {
+      "name": "Fantasy games for ESL Challenger Katowice and CCT playoffs now live",
+      "link": "/news/36431/fantasy-games-for-esl-challenger-katowice-and-cct-playoffs-now-live"
+    },
+    {
+      "name": "hades and 9INE are aiming to qualify a Polish team for the last CS:GO Major",
+      "link": "/news/35956/hades-and-9ine-are-aiming-to-qualify-a-polish-team-for-the-last-csgo-major"
+    },
+    {
+      "name": "ex-Anonymo trio join forces under Gentlefolk",
+      "link": "/news/35791/ex-anonymo-trio-join-forces-under-gentlefolk"
+    },
+    {
+      "name": "AGO complete los kogutos signing",
+      "link": "/news/35724/ago-complete-los-kogutos-signing"
+    },
+    {
+      "name": "Anonymo disband",
+      "link": "/news/35720/anonymo-disband"
+    },
+    {
+      "name": "HEET, Eternal Fire headline final eight teams to advance to BLAST.tv EU RMR closed qualifiers",
+      "link": "/news/35617/heet-eternal-fire-headline-final-eight-teams-to-advance-to-blasttv-eu-rmr-closed-qualifiers"
+    },
+    {
+      "name": "shox to miss BLAST.tv Paris Major as day one of EU RMR open qualifier 2 concludes",
+      "link": "/news/35610/shox-to-miss-blasttv-paris-major-as-day-one-of-eu-rmr-open-qualifier-2-concludes"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "Top 20 players of 2022: NiKo (5)",
+      "link": "/news/35367/top-20-players-of-2022-niko-5"
+    },
+    {
+      "name": "Top 20 players of 2022: m0NESY (7)",
+      "link": "/news/35334/top-20-players-of-2022-m0nesy-7"
+    },
+    {
+      "name": "Anonymo round out roster with SZPERO",
+      "link": "/news/35357/anonymo-round-out-roster-with-szpero"
+    },
+    {
+      "name": "ENCE beat GamerLegion to reach CCT North Europe Series 2 grand final",
+      "link": "/news/35208/ence-beat-gamerlegion-to-reach-cct-north-europe-series-2-grand-final"
+    },
+    {
+      "name": "CCT North Europe Series 2 gets underway",
+      "link": "/news/35142/cct-north-europe-series-2-gets-underway"
+    },
+    {
+      "name": "mwlky links up with Anonymo",
+      "link": "/news/34904/mwlky-links-up-with-anonymo"
+    },
+    {
+      "name": "IEM Rio Major profile: Spirit",
+      "link": "/news/34872/iem-rio-major-profile-spirit"
+    },
+    {
+      "name": "These are the underdogs who will fight the odds at the IEM Rio Europe RMR",
+      "link": "/news/34670/these-are-the-underdogs-who-will-fight-the-odds-at-the-iem-rio-europe-rmr"
+    },
+    {
+      "name": "Benched Heroes miss out on RMR",
+      "link": "/news/34664/benched-heroes-miss-out-on-rmr"
+    },
+    {
+      "name": "AGO announce new lineup, phr and snatchie return",
+      "link": "/news/34516/ago-announce-new-lineup-phr-and-snatchie-return"
+    },
+    {
+      "name": "Movistar Riders to miss IEM Rio RMR after falling short in open qualifier",
+      "link": "/news/34487/movistar-riders-to-miss-iem-rio-rmr-after-falling-short-in-open-qualifier"
+    },
+    {
+      "name": "Apeks and Copenhagen Flames out of IEM Road to Rio Open Qualifier 3",
+      "link": "/news/34462/apeks-and-copenhagen-flames-out-of-iem-road-to-rio-open-qualifier-3"
+    },
+    {
+      "name": "fnatic, forZe, K23, and Monte qualify for Europe RMR",
+      "link": "/news/34456/fnatic-forze-k23-and-monte-qualify-for-europe-rmr"
+    },
+    {
+      "name": "9INE announce new Polish roster",
+      "link": "/news/34341/9ine-announce-new-polish-roster"
+    },
+    {
+      "name": "Anonymo part ways with tudsoN, add Flayy",
+      "link": "/news/33909/anonymo-part-ways-with-tudson-add-flayy"
+    },
+    {
+      "name": "Snax to step in for Spinx at IEM Dallas",
+      "link": "/news/33893/snax-to-step-in-for-spinx-at-iem-dallas"
+    },
+    {
+      "name": "m0NESY's controversial Mirage smoke approved by PGL",
+      "link": "/news/33815/m0nesys-controversial-mirage-smoke-approved-by-pgl"
+    },
+    {
+      "name": "After a rebuild and a relocation, Spirit's bet on youth is starting to pay off",
+      "link": "/news/33741/after-a-rebuild-and-a-relocation-spirits-bet-on-youth-is-starting-to-pay-off"
+    },
+    {
+      "name": "degster: \"They decided to play [Nuke] against us and now they can see the result\"",
+      "link": "/news/33681/degster-they-decided-to-play-nuke-against-us-and-now-they-can-see-the-result"
+    },
+    {
+      "name": "m0NESY on being nervous at LAN: \"It’s not an issue for me\"",
+      "link": "/news/33678/m0nesy-on-being-nervous-at-lan-its-not-an-issue-for-me"
+    },
+    {
+      "name": "Cloud9 returns to CS:GO with acquisition of Gambit roster",
+      "link": "/news/33680/cloud9-returns-to-csgo-with-acquisition-of-gambit-roster"
+    },
+    {
+      "name": "Spirit and Bad News Eagles clinch PGL Major spots",
+      "link": "/news/33679/spirit-and-bad-news-eagles-clinch-pgl-major-spots"
+    },
+    {
+      "name": "Round 5 matchups set in Bucharest to decide final Major spots",
+      "link": "/news/33677/round-5-matchups-set-in-bucharest-to-decide-final-major-spots"
+    },
+    {
+      "name": "G2 qualify for PGL Major Antwerp; Spirit see off Endpoint",
+      "link": "/news/33676/g2-qualify-for-pgl-major-antwerp-spirit-see-off-endpoint"
+    },
+    {
+      "name": "ENCE qualify for Antwerp over Anonymo, Entropiq eliminated by HEET",
+      "link": "/news/33673/ence-qualify-for-antwerp-over-anonymo-entropiq-eliminated-by-heet"
+    },
+    {
+      "name": "Astralis-G2 headlines round 4 of EU RMR B matchups",
+      "link": "/news/33671/astralis-g2-headlines-round-4-of-eu-rmr-b-matchups"
+    },
+    {
+      "name": "HObbit on their Dust2 loss to Astralis: \"There was a lot of stress inside the team\"",
+      "link": "/news/33669/hobbit-on-their-dust2-loss-to-astralis-there-was-a-lot-of-stress-inside-the-team"
+    },
+    {
+      "name": "G2, ENCE one win away from Major; Entropiq face elimination",
+      "link": "/news/33664/g2-ence-one-win-away-from-major-entropiq-face-elimination"
+    },
+    {
+      "name": "Matchups for round 3 set in Bucharest",
+      "link": "/news/33663/matchups-for-round-3-set-in-bucharest"
+    },
+    {
+      "name": "G2, Entropiq recover in round 2 in Bucharest",
+      "link": "/news/33659/g2-entropiq-recover-in-round-2-in-bucharest"
+    },
+    {
+      "name": "innocent on beating G2: \"It will mean nothing if we don't qualify\"",
+      "link": "/news/33655/innocent-on-beating-g2-it-will-mean-nothing-if-we-dont-qualify"
+    },
+    {
+      "name": "G2, Entropiq fall in opening matches at Europe RMR",
+      "link": "/news/33654/g2-entropiq-fall-in-opening-matches-at-europe-rmr"
+    },
+    {
+      "name": "CPH Flames, SKADE, 00NATION among Pinnacle Cup Swiss stage invites",
+      "link": "/news/33435/cph-flames-skade-00nation-among-pinnacle-cup-swiss-stage-invites"
+    },
+    {
+      "name": "All 52 teams in running for 24 PGL Major Antwerp spots are set",
+      "link": "/news/33427/all-52-teams-in-running-for-24-pgl-major-antwerp-spots-are-set"
+    },
+    {
+      "name": "PGL Major Europe RMR groups confirmed",
+      "link": "/news/33389/pgl-major-europe-rmr-groups-confirmed"
+    },
+    {
+      "name": "PGL Major Antwerp Europe RMR team list set",
+      "link": "/news/33383/pgl-major-antwerp-europe-rmr-team-list-set"
+    },
+    {
+      "name": "Europe RMR Open Qualifier 4 day one comes to an end, Round of 16 bracket set",
+      "link": "/news/33376/europe-rmr-open-qualifier-4-day-one-comes-to-an-end-round-of-16-bracket-set"
+    },
+    {
+      "name": "EU RMR qualifier #3: BIG, Sprout, fnatic survive as day one ends",
+      "link": "/news/33368/eu-rmr-qualifier-3-big-sprout-fnatic-survive-as-day-one-ends"
+    },
+    {
+      "name": "Europe RMR Open Qualifier 2 day one ends, 16 teams left alive",
+      "link": "/news/33360/europe-rmr-open-qualifier-2-day-one-ends-16-teams-left-alive"
+    },
+    {
+      "name": "SZPERO: \"We want to be a Polish team that will finally compete against the best\"",
+      "link": "/news/33253/szpero-we-want-to-be-a-polish-team-that-will-finally-compete-against-the-best"
+    },
+    {
+      "name": "Spirit, ECSTATIC headline Malta Vibes Knockout Series 6 team list",
+      "link": "/news/33207/spirit-ecstatic-headline-malta-vibes-knockout-series-6-team-list"
+    },
+    {
+      "name": "Anonymo unveil new roster",
+      "link": "/news/33141/anonymo-unveil-new-roster"
+    },
+    {
+      "name": "Top 20 players of 2021: blameF (13)",
+      "link": "/news/33088/top-20-players-of-2021-blamef-13"
+    },
+    {
+      "name": "Wisla Krakow announce snatchie and Sobol signings",
+      "link": "/news/33059/wisla-krakow-announce-snatchie-and-sobol-signings"
+    },
+    {
+      "name": "Top 10 teams of 2021",
+      "link": "/news/33041/top-10-teams-of-2021"
+    },
+    {
+      "name": "Anonymo release Snax",
+      "link": "/news/33010/anonymo-release-snax"
+    },
+    {
+      "name": "ESEA Premier Season 39 reaches playoffs",
+      "link": "/news/32935/esea-premier-season-39-reaches-playoffs"
+    },
+    {
+      "name": "Snax to take break from competition through end of year",
+      "link": "/news/32907/snax-to-take-break-from-competition-through-end-of-year"
+    },
+    {
+      "name": "Exeedme Revolution with $42,500 + crowdfunding set to start",
+      "link": "/news/32896/exeedme-revolution-with-42500-crowdfunding-set-to-start"
+    },
+    {
+      "name": "Kylar takes a step back from Anonymo",
+      "link": "/news/32886/kylar-takes-a-step-back-from-anonymo"
+    },
+    {
+      "name": "Extra Salt secure EPL spot over MAD Lions",
+      "link": "/news/32870/extra-salt-secure-epl-spot-over-mad-lions"
+    },
+    {
+      "name": "EPL Season 15 Conference set to begin",
+      "link": "/news/32837/epl-season-15-conference-set-to-begin"
+    },
+    {
+      "name": "Movistar Riders win ESL Masters, qualify for ESL Conference",
+      "link": "/news/32792/movistar-riders-win-esl-masters-qualify-for-esl-conference"
+    },
+    {
+      "name": "Wisla Krakow win ESL Polish Championship Autumn",
+      "link": "/news/32778/wisla-krakow-win-esl-polish-championship-autumn"
+    },
+    {
+      "name": "KEi completes Sprout lineup",
+      "link": "/news/32703/kei-completes-sprout-lineup"
+    },
+    {
+      "name": "Anonymo complete roster with rallen and snatchie",
+      "link": "/news/32581/anonymo-complete-roster-with-rallen-and-snatchie"
+    },
+    {
+      "name": "AGO qualify for ESL Pro League after strong ESEA Premier season",
+      "link": "/news/32576/ago-qualify-for-esl-pro-league-after-strong-esea-premier-season"
+    },
+    {
+      "name": "Team list revealed for Malta Vibes Knockout Series 3",
+      "link": "/news/32513/team-list-revealed-for-malta-vibes-knockout-series-3"
+    },
+    {
+      "name": "ESEA Premier Season 38 Europe group stage comes to an end, playoff bracket set",
+      "link": "/news/32448/esea-premier-season-38-europe-group-stage-comes-to-an-end-playoff-bracket-set"
+    },
+    {
+      "name": "Quartet of teams complete IEM Fall 2021 Europe team list",
+      "link": "/news/32395/quartet-of-teams-complete-iem-fall-2021-europe-team-list"
+    },
+    {
+      "name": "FaZe among teams through to IEM Fall 2021 Europe in second day of closed qualifier",
+      "link": "/news/32387/faze-among-teams-through-to-iem-fall-2021-europe-in-second-day-of-closed-qualifier"
+    },
+    {
+      "name": "OPAA, SAW round out IEM Fall Europe Closed Qualifier team list",
+      "link": "/news/32355/opaa-saw-round-out-iem-fall-europe-closed-qualifier-team-list"
+    },
+    {
+      "name": "IEM Fall invites revealed",
+      "link": "/news/32349/iem-fall-invites-revealed"
+    },
+    {
+      "name": "Endpoint, AURA top third IEM Fall open qualifier",
+      "link": "/news/32310/endpoint-aura-top-third-iem-fall-open-qualifier"
+    },
+    {
+      "name": "CPH Flames, Movistar Riders advance to IEM Fall closed qualifier",
+      "link": "/news/32298/cph-flames-movistar-riders-advance-to-iem-fall-closed-qualifier"
+    },
+    {
+      "name": "Majors return, a legend retires, and the Colossus crashes: A mid-season recap",
+      "link": "/news/32111/majors-return-a-legend-retires-and-the-colossus-crashes-a-mid-season-recap"
+    },
+    {
+      "name": "DBL PONEY, SAW, SKADE, Sprout through to ESEA Premier Season 38 Europe",
+      "link": "/news/32061/dbl-poney-saw-skade-sprout-through-to-esea-premier-season-38-europe"
+    },
+    {
+      "name": "KEi steps down from Anonymo",
+      "link": "/news/31984/kei-steps-down-from-anonymo"
+    },
+    {
+      "name": "HYENAS call it quits",
+      "link": "/news/31982/hyenas-call-it-quits"
+    },
+    {
+      "name": "Sinners sweep AGO to qualify for ESL Pro League Season 14",
+      "link": "/news/31970/sinners-sweep-ago-to-qualify-for-esl-pro-league-season-14"
+    },
+    {
+      "name": "FURIA, Complexity among invited teams to Spring Sweet Spring 3 playoffs",
+      "link": "/news/31958/furia-complexity-among-invited-teams-to-spring-sweet-spring-3-playoffs"
+    },
+    {
+      "name": "[VOD] HLTV Confirmed with guest hampus: examining device's addition to NIP, IEM Summer results",
+      "link": "/news/31893/vod-hltv-confirmed-with-guest-hampus-examining-devices-addition-to-nip-iem-summer-results"
+    },
+    {
+      "name": "mousesports defeat NIP to claim Flashpoint 3 title",
+      "link": "/news/31835/mousesports-defeat-nip-to-claim-flashpoint-3-title"
+    },
+    {
+      "name": "BIG edge out Sprout, DBL Poney outlast Anonymo in overtime affairs at Flashpoint 3",
+      "link": "/news/31792/big-edge-out-sprout-dbl-poney-outlast-anonymo-in-overtime-affairs-at-flashpoint-3"
+    },
+    {
+      "name": "NIP move past FunPlus Phoenix in Flashpoint 3",
+      "link": "/news/31782/nip-move-past-funplus-phoenix-in-flashpoint-3"
+    },
+    {
+      "name": "Anonymo eliminate HYENAS from Flashpoint 3",
+      "link": "/news/31775/anonymo-eliminate-hyenas-from-flashpoint-3"
+    },
+    {
+      "name": "NiP beat Anonymo in tense Mirage rematch",
+      "link": "/news/31770/nip-beat-anonymo-in-tense-mirage-rematch"
+    },
+    {
+      "name": "NIP, Anonymo to replay Flashpoint 3 Mirage game",
+      "link": "/news/31767/nip-anonymo-to-replay-flashpoint-3-mirage-game"
+    },
+    {
+      "name": "[VOD] Discussing G2's role and player changes, NIP - Anonymo case on HLTV Confirmed with maLeK",
+      "link": "/news/31764/vod-discussing-g2s-role-and-player-changes-nip-anonymo-case-on-hltv-confirmed-with-malek"
+    },
+    {
+      "name": "NIP vs. Anonymo Flashpoint 3 match to be replayed *",
+      "link": "/news/31756/nip-vs-anonymo-flashpoint-3-match-to-be-replayed"
+    },
+    {
+      "name": "FunPlus Phoenix run over HYENAS in Flashpoint 3",
+      "link": "/news/31750/funplus-phoenix-run-over-hyenas-in-flashpoint-3"
+    },
+    {
+      "name": "Anonymo ruin device's NIP debut in Flashpoint 3",
+      "link": "/news/31748/anonymo-ruin-devices-nip-debut-in-flashpoint-3"
+    },
+    {
+      "name": "allu takes leave of absence for personal matters",
+      "link": "/news/31736/allu-takes-leave-of-absence-for-personal-matters"
+    },
+    {
+      "name": "PACT sign bnox",
+      "link": "/news/31709/pact-sign-bnox"
+    },
+    {
+      "name": "HYENAS bring in cajunb to attend Flashpoint 3",
+      "link": "/news/31703/hyenas-bring-in-cajunb-to-attend-flashpoint-3"
+    },
+    {
+      "name": "ESEA Premier Season 37 Europe groups determined",
+      "link": "/news/31693/esea-premier-season-37-europe-groups-determined"
+    },
+    {
+      "name": "MAD Lions, Tricked replace Anonymo, Sprout in BLAST Rising",
+      "link": "/news/31681/mad-lions-tricked-replace-anonymo-sprout-in-blast-rising"
+    },
+    {
+      "name": "Flashpoint 3 initial matchups announced",
+      "link": "/news/31676/flashpoint-3-initial-matchups-announced"
+    },
+    {
+      "name": "DBL PONEY qualify for Flashpoint 3 over HAVU",
+      "link": "/news/31674/dbl-poney-qualify-for-flashpoint-3-over-havu"
+    },
+    {
+      "name": "Anonymo, Sprout qualify for Flashpoint 3",
+      "link": "/news/31666/anonymo-sprout-qualify-for-flashpoint-3"
+    },
+    {
+      "name": "BLAST Rising 2021 teams and groups announced",
+      "link": "/news/31656/blast-rising-2021-teams-and-groups-announced"
+    },
+    {
+      "name": "mousesports, Complexity secure Flashpoint 3 spots",
+      "link": "/news/31653/mousesports-complexity-secure-flashpoint-3-spots"
+    },
+    {
+      "name": "ENCE bow out of Flashpoint 3 closed qualifier",
+      "link": "/news/31647/ence-bow-out-of-flashpoint-3-closed-qualifier"
+    },
+    {
+      "name": "ENCE fall to Anonymo in first round of Flashpoint 3 closed qualifier",
+      "link": "/news/31644/ence-fall-to-anonymo-in-first-round-of-flashpoint-3-closed-qualifier"
+    },
+    {
+      "name": "SKADE, DBL PONEY through to Flashpoint 3 closed qualifier",
+      "link": "/news/31628/skade-dbl-poney-through-to-flashpoint-3-closed-qualifier"
+    },
+    {
+      "name": "Complexity, mousesports among eight teams invited to Flashpoint 3 Closed Qualifier",
+      "link": "/news/31618/complexity-mousesports-among-eight-teams-invited-to-flashpoint-3-closed-qualifier"
+    },
+    {
+      "name": "Anonymo, GameAgents through to Flashpoint 3 closed qualifier",
+      "link": "/news/31612/anonymo-gameagents-through-to-flashpoint-3-closed-qualifier"
+    },
+    {
+      "name": "Tricked, Lilmix advance to Flashpoint 3 closed qualifier",
+      "link": "/news/31580/tricked-lilmix-advance-to-flashpoint-3-closed-qualifier"
+    },
+    {
+      "name": "LOOT.BET Season 9 announced",
+      "link": "/news/31510/lootbet-season-9-announced"
+    },
+    {
+      "name": "SKADE round out Elisa Invitational Spring team list",
+      "link": "/news/31503/skade-round-out-elisa-invitational-spring-team-list"
+    },
+    {
+      "name": "Team Ranking: March 2021",
+      "link": "/news/31498/team-ranking-march-2021"
+    },
+    {
+      "name": "European Development Championship 3 teams announced",
+      "link": "/news/31467/european-development-championship-3-teams-announced"
+    },
+    {
+      "name": "REPUBLEAGUE TIPOS Season 1 with $71,000 announced",
+      "link": "/news/31421/republeague-tipos-season-1-with-71000-announced"
+    },
+    {
+      "name": "SKADE add SHiPZ",
+      "link": "/news/31357/skade-add-shipz"
+    },
+    {
+      "name": "HAVU win Snow Sweet Snow 2 following unbeaten run",
+      "link": "/news/31341/havu-win-snow-sweet-snow-2-following-unbeaten-run"
+    },
+    {
+      "name": "Snow Sweet Snow 2 group stage Fantasy game live with prizes",
+      "link": "/news/31275/snow-sweet-snow-2-group-stage-fantasy-game-live-with-prizes"
+    },
+    {
+      "name": "Wisla Krakow add Goofy",
+      "link": "/news/31154/wisla-krakow-add-goofy"
+    },
+    {
+      "name": "forZe, HellRaisers qualify for DreamHack Open January Europe",
+      "link": "/news/31056/forze-hellraisers-qualify-for-dreamhack-open-january-europe"
+    },
+    {
+      "name": "Anonymo, StylDunow round out DreamHack Open January Europe closed qualifier team list",
+      "link": "/news/31045/anonymo-styldunow-round-out-dreamhack-open-january-europe-closed-qualifier-team-list"
+    },
+    {
+      "name": "Anonymo unveil lineup featuring Snax",
+      "link": "/news/31002/anonymo-unveil-lineup-featuring-snax"
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "id": 7900,
+  "name": "Spirit Academy",
+  "logo": "https://img-cdn.hltv.org/teamlogo/txUq00aBKY7O4fLVJegmi_.png?ixlib=java-2.1.0&w=50&s=0be2e166db241569e89ac4ab8f5fb9a2",
+  "country": {
+    "name": "Russia",
+    "code": "RU"
+  },
+  "rank": 137,
+  "players": [
+    {
+      "name": "alkarenn",
+      "id": 23600,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 23,
+      "type": "Starter"
+    },
+    {
+      "name": "kyousuke",
+      "id": 24177,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 23,
+      "type": "Starter"
+    },
+    {
+      "name": "Mokuj1n",
+      "id": 24176,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 23,
+      "type": "Starter"
+    },
+    {
+      "name": "syph0",
+      "id": 23319,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 23,
+      "type": "Starter"
+    },
+    {
+      "name": "robo",
+      "id": 22864,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 17,
+      "type": "Starter"
+    },
+    {
+      "name": "keegaN",
+      "id": 21909,
+      "timeOnTeam": "9 months",
+      "mapsPlayed": 55,
+      "type": "Benched"
+    },
+    {
+      "id": 9081,
+      "name": "S0tF1k",
+      "timeOnTeam": "1 year2 months",
+      "mapsPlayed": 78,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    126,
+    126,
+    126,
+    127,
+    128,
+    132,
+    135,
+    138,
+    137,
+    137
+  ],
+  "news": [
+    {
+      "name": "PARIVISION round out roster with alpha",
+      "link": "/news/39422/parivision-round-out-roster-with-alpha"
+    },
+    {
+      "name": "Who are 2024's rookies?",
+      "link": "/news/39303/who-are-2024s-rookies"
+    },
+    {
+      "name": "Magnojez: \"When S0tF1k said he saw big potential in me, it was a huge morale boost\"",
+      "link": "/news/39172/magnojez-when-s0tf1k-said-he-saw-big-potential-in-me-it-was-a-huge-morale-boost"
+    },
+    {
+      "name": "Cloud9 to field alpha as stand-in for Esports World Cup qualifier",
+      "link": "/news/38805/cloud9-to-field-alpha-as-stand-in-for-esports-world-cup-qualifier"
+    },
+    {
+      "name": "Skyesports Masters set to start",
+      "link": "/news/38716/skyesports-masters-set-to-start"
+    },
+    {
+      "name": "headtr1ck set on B8 move",
+      "link": "/news/38706/headtr1ck-set-on-b8-move"
+    },
+    {
+      "name": "BetBoom invited to Skyesports Masters as Liquid replacement",
+      "link": "/news/38625/betboom-invited-to-skyesports-masters-as-liquid-replacement"
+    },
+    {
+      "name": "BetBoom bring in Magnojez for danistzz",
+      "link": "/news/38559/betboom-bring-in-magnojez-for-danistzz"
+    },
+    {
+      "name": "Aurora qualify for ESL Challenger Melbourne",
+      "link": "/news/38388/aurora-qualify-for-esl-challenger-melbourne"
+    },
+    {
+      "name": "Bold Predictions for 2024: Who are they?",
+      "link": "/news/37987/bold-predictions-for-2024-who-are-they"
+    },
+    {
+      "name": "Top 20 players of 2023: sh1ro (8)",
+      "link": "/news/37914/top-20-players-of-2023-sh1ro-8"
+    },
+    {
+      "name": "PARIVISION sign Patsi, ArtFr0st, Qikert",
+      "link": "/news/37908/parivision-sign-patsi-artfr0st-qikert"
+    },
+    {
+      "name": "hally: \"donk is a player with unique skills, he has that slow-motion mode\"",
+      "link": "/news/37739/hally-donk-is-a-player-with-unique-skills-he-has-that-slow-motion-mode"
+    },
+    {
+      "name": "sense to stand in for STYKO amidst roster change rumors in Apeks",
+      "link": "/news/37110/sense-to-stand-in-for-styko-amidst-roster-change-rumors-in-apeks"
+    },
+    {
+      "name": "Team ranking: August 2023",
+      "link": "/news/36982/team-ranking-august-2023"
+    },
+    {
+      "name": "magixx on donk: \"He is going for his peeks, fights, and multi kills, and it is working for him\"",
+      "link": "/news/36930/magixx-on-donk-he-is-going-for-his-peeks-fights-and-multi-kills-and-it-is-working-for-him"
+    },
+    {
+      "name": "Spirit announce new roster with academy trio including donk",
+      "link": "/news/36594/spirit-announce-new-roster-with-academy-trio-including-donk"
+    },
+    {
+      "name": "One for the future: donk",
+      "link": "/news/36556/one-for-the-future-donk"
+    },
+    {
+      "name": "Spirit bench Patsi, s1ren, w0nderful",
+      "link": "/news/36519/spirit-bench-patsi-s1ren-w0nderful"
+    },
+    {
+      "name": "Media: Liquid target Patsi; look to sell EliGE*",
+      "link": "/news/36498/media-liquid-target-patsi-look-to-sell-elige"
+    },
+    {
+      "name": "Apeks triumph in tight battle with Spirit Academy to qualify for ESL Pro League",
+      "link": "/news/36371/apeks-triumph-in-tight-battle-with-spirit-academy-to-qualify-for-esl-pro-league"
+    },
+    {
+      "name": "nawwk shines as Apeks advance to ESL Challenger League S45 grand final over Monte",
+      "link": "/news/36367/nawwk-shines-as-apeks-advance-to-esl-challenger-league-s45-grand-final-over-monte"
+    },
+    {
+      "name": "Europe RMR A in bullet points: Three things to know about each team",
+      "link": "/news/35908/europe-rmr-a-in-bullet-points-three-things-to-know-about-each-team"
+    },
+    {
+      "name": "Monte win CCT Central Europe Series 5",
+      "link": "/news/35892/monte-win-cct-central-europe-series-5"
+    },
+    {
+      "name": "CCT West Europe 2 playoffs set; BIG headline invite list",
+      "link": "/news/35809/cct-west-europe-2-playoffs-set-big-headline-invite-list"
+    },
+    {
+      "name": "Astralis Talent defeat GamerLegion to secure CCT North Europe Series 4 title",
+      "link": "/news/35808/astralis-talent-defeat-gamerlegion-to-secure-cct-north-europe-series-4-title"
+    },
+    {
+      "name": "BIG relegate SAW to last chance bracket at EPL S17",
+      "link": "/news/35743/big-relegate-saw-to-last-chance-bracket-at-epl-s17"
+    },
+    {
+      "name": "Four key storylines of ESL Pro League S17 Group B",
+      "link": "/news/35718/four-key-storylines-of-esl-pro-league-s17-group-b"
+    },
+    {
+      "name": "Spirit Academy upset GamerLegion to win CCT West Europe Series 1",
+      "link": "/news/35694/spirit-academy-upset-gamerlegion-to-win-cct-west-europe-series-1"
+    },
+    {
+      "name": "BIG promote hyped to main roster; syrsoN benched",
+      "link": "/news/35677/big-promote-hyped-to-main-roster-syrson-benched"
+    },
+    {
+      "name": "KaiR0N- on tier one: \"I knew it wasn't going to be as hard as people think\"",
+      "link": "/news/35592/kair0n-on-tier-one-i-knew-it-wasnt-going-to-be-as-hard-as-people-think"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "Top 20 players of 2022: sh1ro (3)",
+      "link": "/news/35379/top-20-players-of-2022-sh1ro-3"
+    },
+    {
+      "name": "NIP extend ztr for three years amidst loan to unnamed team",
+      "link": "/news/35364/nip-extend-ztr-for-three-years-amidst-loan-to-unnamed-team"
+    },
+    {
+      "name": "KaiR0N- replaces n0rb3r7 on Outsiders",
+      "link": "/news/35349/kair0n-replaces-n0rb3r7-on-outsiders"
+    },
+    {
+      "name": "Top 20 players of 2022: YEKINDAR (15)",
+      "link": "/news/35321/top-20-players-of-2022-yekindar-15"
+    },
+    {
+      "name": "Young Ninjas win WePlay Academy League Season 6",
+      "link": "/news/35119/young-ninjas-win-weplay-academy-league-season-6"
+    },
+    {
+      "name": "MOUZ NXT eliminated as WePlay Academy League S6 reaches final day",
+      "link": "/news/35114/mouz-nxt-eliminated-as-weplay-academy-league-s6-reaches-final-day"
+    },
+    {
+      "name": "Spirit Academy defeat MOUZ NXT as WePlay Academy League playoffs get underway",
+      "link": "/news/35104/spirit-academy-defeat-mouz-nxt-as-weplay-academy-league-playoffs-get-underway"
+    },
+    {
+      "name": "WePlay Academy League Season 6 reaches playoffs",
+      "link": "/news/34962/weplay-academy-league-season-6-reaches-playoffs"
+    },
+    {
+      "name": "NAVI Junior, Spirit Academy lead as WePlay Academy League group stage concludes",
+      "link": "/news/34915/navi-junior-spirit-academy-lead-as-weplay-academy-league-group-stage-concludes"
+    },
+    {
+      "name": "IEM Rio Major profile: Spirit",
+      "link": "/news/34872/iem-rio-major-profile-spirit"
+    },
+    {
+      "name": "WePlay Academy League Season 6 start postponed amid Kyiv attacks",
+      "link": "/news/34792/weplay-academy-league-season-6-start-postponed-amid-kyiv-attacks"
+    },
+    {
+      "name": "These are the underdogs who will fight the odds at the IEM Rio Europe RMR",
+      "link": "/news/34670/these-are-the-underdogs-who-will-fight-the-odds-at-the-iem-rio-europe-rmr"
+    },
+    {
+      "name": "cajunb to stand in for Astralis Talent",
+      "link": "/news/34624/cajunb-to-stand-in-for-astralis-talent"
+    },
+    {
+      "name": "We paired current and former academy players with their top tier doppelgängers",
+      "link": "/news/34431/we-paired-current-and-former-academy-players-with-their-top-tier-doppelgngers"
+    },
+    {
+      "name": "DEPRESHN leaves fnatic Rising",
+      "link": "/news/34551/depreshn-leaves-fnatic-rising"
+    },
+    {
+      "name": "Aurora go official following RMR qualifier success",
+      "link": "/news/34524/aurora-go-official-following-rmr-qualifier-success"
+    },
+    {
+      "name": "Astralis Talent bring on jarko and Kristou",
+      "link": "/news/34396/astralis-talent-bring-on-jarko-and-kristou"
+    },
+    {
+      "name": "fnatic Rising claim WePlay Academy League Season 5 title",
+      "link": "/news/34393/fnatic-rising-claim-weplay-academy-league-season-5-title"
+    },
+    {
+      "name": "WePlay Academy League Season 5 hits playoffs",
+      "link": "/news/34377/weplay-academy-league-season-5-hits-playoffs"
+    },
+    {
+      "name": "WePlay Academy League Season 5 playoff Fantasy game now live",
+      "link": "/news/34355/weplay-academy-league-season-5-playoff-fantasy-game-now-live"
+    },
+    {
+      "name": "MOUZ NXT out of contention as WePlay Academy League Season 5 reaches play-in",
+      "link": "/news/34353/mouz-nxt-out-of-contention-as-weplay-academy-league-season-5-reaches-play-in"
+    },
+    {
+      "name": "MOUZ NXT in danger as WePlay Academy League groups pass halfway point",
+      "link": "/news/34311/mouz-nxt-in-danger-as-weplay-academy-league-groups-pass-halfway-point"
+    },
+    {
+      "name": "Can anyone stop MOUZ NXT's Academy League reign?",
+      "link": "/news/34295/can-anyone-stop-mouz-nxts-academy-league-reign"
+    },
+    {
+      "name": "WePlay Academy League Season 5 announced",
+      "link": "/news/34281/weplay-academy-league-season-5-announced"
+    },
+    {
+      "name": "WePlay Academy League Season 4 set to start",
+      "link": "/news/33895/weplay-academy-league-season-4-set-to-start"
+    },
+    {
+      "name": "WePlay Academy League expands with OG, 00NATION, Apeks, and GODSENT for Season 4",
+      "link": "/news/33827/weplay-academy-league-expands-with-og-00nation-apeks-and-godsent-for-season-4"
+    },
+    {
+      "name": "KaiR0N- and Spirit part ways",
+      "link": "/news/33272/kair0n-and-spirit-part-ways"
+    },
+    {
+      "name": "Spirit formalize roster with chopper and s1ren",
+      "link": "/news/33229/spirit-formalize-roster-with-chopper-and-s1ren"
+    },
+    {
+      "name": "WePlay Academy League Season 3 Finals moved online",
+      "link": "/news/33191/weplay-academy-league-season-3-finals-moved-online"
+    },
+    {
+      "name": "WePlay Academy League Season 3 group stage comes to an end",
+      "link": "/news/33122/weplay-academy-league-season-3-group-stage-comes-to-an-end"
+    },
+    {
+      "name": "Top 20 players of 2021: Jame (10)",
+      "link": "/news/33093/top-20-players-of-2021-jame-10"
+    },
+    {
+      "name": "MOUZ NXT acquire mhL",
+      "link": "/news/33058/mouz-nxt-acquire-mhl"
+    },
+    {
+      "name": "WePlay Academy League to boast two new organizations in season 3",
+      "link": "/news/33029/weplay-academy-league-to-boast-two-new-organizations-in-season-3"
+    },
+    {
+      "name": "Spirit transfer-list mir, chopper",
+      "link": "/news/32743/spirit-transfer-list-mir-chopper"
+    },
+    {
+      "name": "Team list revealed for Malta Vibes Knockout Series 3",
+      "link": "/news/32513/team-list-revealed-for-malta-vibes-knockout-series-3"
+    },
+    {
+      "name": "Fessor leaves South, team disbands*",
+      "link": "/news/32379/fessor-leaves-south-team-disbands"
+    },
+    {
+      "name": "Malta Vibes Knockout Series 2 teams announced",
+      "link": "/news/32334/malta-vibes-knockout-series-2-teams-announced"
+    },
+    {
+      "name": "VP, BIG, Spirit, FaZe join Pinnacle Fall Series 1 in playoff stage",
+      "link": "/news/32313/vp-big-spirit-faze-join-pinnacle-fall-series-1-in-playoff-stage"
+    },
+    {
+      "name": "Entropiq defeat ENCE 2-1 in Malta Vibes grand final",
+      "link": "/news/32236/entropiq-defeat-ence-2-1-in-malta-vibes-grand-final"
+    },
+    {
+      "name": "Pinnacle Fall Series announced with $84,000; FPX, forZe among invited teams",
+      "link": "/news/32198/pinnacle-fall-series-announced-with-84000-fpx-forze-among-invited-teams"
+    },
+    {
+      "name": "Entropiq, Endpoint, O PLANO among teams to play Malta Vibes Knockout Series 1",
+      "link": "/news/32168/entropiq-endpoint-o-plano-among-teams-to-play-malta-vibes-knockout-series-1"
+    },
+    {
+      "name": "MAD Lions bench SPELLAN",
+      "link": "/news/32134/mad-lions-bench-spellan"
+    },
+    {
+      "name": "Why mousesports decided to jump on the academy train",
+      "link": "/news/31973/why-mousesports-decided-to-jump-on-the-academy-train"
+    },
+    {
+      "name": "Pinnacle Cup II to feature $100,000 prize pool; Entropiq, MIBR among invitees",
+      "link": "/news/31934/pinnacle-cup-ii-to-feature-100000-prize-pool-entropiq-mibr-among-invitees"
+    },
+    {
+      "name": "Copenhagen Flames beat Spirit Academy to win BLAST Rising 2021",
+      "link": "/news/31797/copenhagen-flames-beat-spirit-academy-to-win-blast-rising-2021"
+    },
+    {
+      "name": "MAD Lions, Tricked replace Anonymo, Sprout in BLAST Rising",
+      "link": "/news/31681/mad-lions-tricked-replace-anonymo-sprout-in-blast-rising"
+    },
+    {
+      "name": "BLAST Rising 2021 teams and groups announced",
+      "link": "/news/31656/blast-rising-2021-teams-and-groups-announced"
+    },
+    {
+      "name": "Spirit unveil academy team led by Patsi",
+      "link": "/news/31457/spirit-unveil-academy-team-led-by-patsi"
+    },
+    {
+      "name": "CIS Minor Preview",
+      "link": "/news/24210/cis-minor-preview"
+    },
+    {
+      "name": "BAS completes forZe roster",
+      "link": "/news/22347/bas-completes-forze-roster"
+    },
+    {
+      "name": "Spirit release academy team",
+      "link": "/news/22259/spirit-release-academy-team"
+    },
+    {
+      "name": "CSGO.NET Cup 1 with $12,000+ prize pool",
+      "link": "/news/22145/csgonet-cup-1-with-12000-prize-pool"
+    },
+    {
+      "name": "CIS Minor preview",
+      "link": "/news/21854/cis-minor-preview"
+    },
+    {
+      "name": "seized steps down from Na`Vi active roster",
+      "link": "/news/21773/seized-steps-down-from-navi-active-roster"
+    },
+    {
+      "name": "Nemiga to replace FONTAN at CIS Minor",
+      "link": "/news/21726/nemiga-to-replace-fontan-at-cis-minor"
+    },
+    {
+      "name": "Russia book WESG EU & CIS Regional Finals spot",
+      "link": "/news/21707/russia-book-wesg-eu-cis-regional-finals-spot"
+    },
+    {
+      "name": "CIS Minor qualifier reaches end",
+      "link": "/news/21706/cis-minor-qualifier-reaches-end"
+    },
+    {
+      "name": "Spirit Academy file protest in CIS Minor qualifier",
+      "link": "/news/21695/spirit-academy-file-protest-in-cis-minor-qualifier"
+    },
+    {
+      "name": "ex-Outlaws revamp roster",
+      "link": "/news/21539/ex-outlaws-revamp-roster"
+    },
+    {
+      "name": "SL i-League Invitational Shanghai CIS qualifier announced",
+      "link": "/news/21534/sl-i-league-invitational-shanghai-cis-qualifier-announced"
+    },
+    {
+      "name": "Fierce joins Vega Squadron as coach",
+      "link": "/news/21527/fierce-joins-vega-squadron-as-coach"
+    },
+    {
+      "name": "EPICENTER 2017 closed qualifiers announced",
+      "link": "/news/21469/epicenter-2017-closed-qualifiers-announced"
+    },
+    {
+      "name": "Binary Dragons Prestige LAN with $10,000 prize pool",
+      "link": "/news/21238/binary-dragons-prestige-lan-with-10000-prize-pool"
+    },
+    {
+      "name": "dERZKIY leaves Nemiga",
+      "link": "/news/21169/derzkiy-leaves-nemiga"
+    },
+    {
+      "name": "Vega Squadron beat Tengri to win CIS Minor",
+      "link": "/news/20676/vega-squadron-beat-tengri-to-win-cis-minor"
+    },
+    {
+      "name": "Vega and Tengri to playoffs in Moscow",
+      "link": "/news/20659/vega-and-tengri-to-playoffs-in-moscow"
+    },
+    {
+      "name": "CIS Minor preview",
+      "link": "/news/20645/cis-minor-preview"
+    },
+    {
+      "name": "CIS Minor viewer's guide",
+      "link": "/news/20653/cis-minor-viewers-guide"
+    },
+    {
+      "name": "K29 sign for Nemiga",
+      "link": "/news/20641/k29-sign-for-nemiga"
+    },
+    {
+      "name": "CIS Minor group draw",
+      "link": "/news/20608/cis-minor-group-draw"
+    },
+    {
+      "name": "Journey to the PGL Major: The Minors",
+      "link": "/news/20548/journey-to-the-pgl-major-the-minors"
+    },
+    {
+      "name": "CIS Minor team list finalized",
+      "link": "/news/20518/cis-minor-team-list-finalized"
+    },
+    {
+      "name": "Quartet qualify for CIS Minor",
+      "link": "/news/20509/quartet-qualify-for-cis-minor"
+    },
+    {
+      "name": "Moscow to host CIS Minor",
+      "link": "/news/20473/moscow-to-host-cis-minor"
+    },
+    {
+      "name": "Spirit sign academy team",
+      "link": "/news/20436/spirit-sign-academy-team"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": 12878,
+  "name": "BC.Game",
+  "logo": "https://img-cdn.hltv.org/teamlogo/hitfpPKb6AhohmdksVpY3s.png?ixlib=java-2.1.0&w=50&s=0ba030a2dc4c1a0d2382447661b0c376",
+  "twitter": "https://www.twitter.com/i/user/1795854839844331521",
+  "country": {
+    "name": "Europe",
+    "code": "EU"
+  },
+  "rank": 100,
+  "players": [
+    {
+      "name": "anarkez",
+      "id": 11815,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 37,
+      "type": "Starter"
+    },
+    {
+      "name": "CacaNito",
+      "id": 18790,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 37,
+      "type": "Starter"
+    },
+    {
+      "name": "Lekr0",
+      "id": 9261,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 37,
+      "type": "Starter"
+    },
+    {
+      "name": "pr1metapz",
+      "id": 21139,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 37,
+      "type": "Starter"
+    },
+    {
+      "name": "KWERTZZ",
+      "id": 20345,
+      "timeOnTeam": "7 days",
+      "mapsPlayed": 3,
+      "type": "Starter"
+    },
+    {
+      "name": "joel",
+      "id": 20363,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 33,
+      "type": "Benched"
+    },
+    {
+      "id": 2757,
+      "name": "GuardiaN",
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 37,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    126,
+    114,
+    97,
+    97,
+    100
+  ],
+  "news": [
+    {
+      "name": "1WIN, Enterprise, AMKAL and Zero Tenacity eliminated as EU RMR CQ day two concludes",
+      "link": "/news/39683/1win-enterprise-amkal-and-zero-tenacity-eliminated-as-eu-rmr-cq-day-two-concludes"
+    },
+    {
+      "name": "SAW, Cloud9, SINNERS and Sangal qualify for Europe RMRs",
+      "link": "/news/39681/saw-cloud9-sinners-and-sangal-qualify-for-europe-rmrs"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "BC.Game add KWERTZZ",
+      "link": "/news/39628/bcgame-add-kwertzz"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "joel denies cheating as Akros shares new details behind the ban",
+      "link": "/news/39549/joel-denies-cheating-as-akros-shares-new-details-behind-the-ban"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "joel banned by Akros anti-cheat, removed from BC.Game roster amid investigation*",
+      "link": "/news/39522/joel-banned-by-akros-anti-cheat-removed-from-bcgame-roster-amid-investigation"
+    },
+    {
+      "name": "bobeksde joins Johnny Speeds",
+      "link": "/news/39327/bobeksde-joins-johnny-speeds"
+    },
+    {
+      "name": "Lekr0 and pr1metapz complete BC.Game roster",
+      "link": "/news/39325/lekr0-and-pr1metapz-complete-bcgame-roster"
+    },
+    {
+      "name": "CacaNito and joel join BC.Game",
+      "link": "/news/39316/cacanito-and-joel-join-bcgame"
+    },
+    {
+      "name": "BC.Game add anarkez",
+      "link": "/news/39311/bcgame-add-anarkez"
+    },
+    {
+      "name": "GuardiaN returns as coach of new BC.Game team",
+      "link": "/news/39306/guardian-returns-as-coach-of-new-bcgame-team"
+    }
+  ]
+}

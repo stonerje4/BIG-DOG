@@ -1,0 +1,750 @@
+[
+  {
+    "gameid": 1,
+    "time": "",
+    "team1id": 12805,
+    "team2id": 4501,
+    "team1idplayer1-5name": [
+      "BaGyZ",
+      "MAGILA",
+      "Sidivo",
+      "slokkerR",
+      "StreakN"
+    ],
+    "team1idplayer1-5id": [
+      19981,
+      22191,
+      19982,
+      19976,
+      23077
+    ],
+    "team2idplayer1-5name": [
+      "awzek",
+      "FreeZe",
+      "PerX",
+      "ArroW",
+      "hyped"
+    ],
+    "team2idplayer1-5id": [
+      14061,
+      20122,
+      12290,
+      21500,
+      21468
+    ]
+  },
+  {
+    "gameid": 2,
+    "time": "",
+    "team1id": 12374,
+    "team2id": 10695,
+    "team1idplayer1-5name": [
+      "arTisT",
+      "Girafffe",
+      "Vacancy",
+      "Diviiii",
+      "Extinct"
+    ],
+    "team1idplayer1-5id": [
+      20336,
+      20340,
+      22192,
+      19937,
+      20339
+    ],
+    "team2idplayer1-5name": [
+      "sAvana1",
+      "The eLiVe",
+      "fino",
+      "ZEDKO",
+      "manguss"
+    ],
+    "team2idplayer1-5id": [
+      21299,
+      14388,
+      20839,
+      8488,
+      16432
+    ]
+  },
+  {
+    "gameid": 3,
+    "time": "",
+    "team1id": 12878,
+    "team2id": 5996,
+    "team1idplayer1-5name": [
+      "anarkez",
+      "CacaNito",
+      "Lekr0",
+      "pr1metapz",
+      "KWERTZZ"
+    ],
+    "team1idplayer1-5id": [
+      11815,
+      18790,
+      9261,
+      21139,
+      20345
+    ],
+    "team2idplayer1-5name": [
+      "valde",
+      "Zyphon",
+      "acoR",
+      "Altekz",
+      "niko"
+    ],
+    "team2idplayer1-5id": [
+      9031,
+      20090,
+      10330,
+      16705,
+      10264
+    ]
+  },
+  {
+    "gameid": 4,
+    "time": "",
+    "team1id": 11811,
+    "team2id": 4869,
+    "team1idplayer1-5name": [
+      "DemQQ",
+      "kRaSnaL",
+      "dycha",
+      "hades",
+      "KEi"
+    ],
+    "team1idplayer1-5id": [
+      19733,
+      20282,
+      16080,
+      16848,
+      17504
+    ],
+    "team2idplayer1-5name": [
+      "gla1ve",
+      "Goofy",
+      "Kylar",
+      "podi",
+      "sdy"
+    ],
+    "team2idplayer1-5id": [
+      7412,
+      15428,
+      19114,
+      21815,
+      12731
+    ]
+  },
+  {
+    "gameid": 5,
+    "time": "",
+    "team1id": 10947,
+    "team2id": 11241,
+    "team1idplayer1-5name": [
+      "DDias",
+      "TMKj",
+      "krazy",
+      "snapy",
+      "Ag1l"
+    ],
+    "team1idplayer1-5id": [
+      20463,
+      23237,
+      23140,
+      17003,
+      21014
+    ],
+    "team2idplayer1-5name": [
+      "cptkurtka023",
+      "npl",
+      "esenthial",
+      "headtr1ck",
+      "alex666"
+    ],
+    "team2idplayer1-5id": [
+      16147,
+      21708,
+      23643,
+      19592,
+      20112
+    ]
+  },
+  {
+    "gameid": 6,
+    "time": "",
+    "team1id": 12914,
+    "team2id": 12124,
+    "team1idplayer1-5name": [
+      "Aaron",
+      "Bibu",
+      "DGL",
+      "kory",
+      "Porya"
+    ],
+    "team1idplayer1-5id": [
+      13317,
+      18163,
+      20289,
+      16495,
+      17293
+    ],
+    "team2idplayer1-5name": [
+      "Pipw",
+      "Polt",
+      "FpSSS",
+      "faydett",
+      "sugaR"
+    ],
+    "team2idplayer1-5id": [
+      21630,
+      16946,
+      20201,
+      20197,
+      18510
+    ]
+  },
+  {
+    "gameid": 7,
+    "time": "",
+    "team1id": 10459,
+    "team2id": 11712,
+    "team1idplayer1-5name": [
+      "DSSj",
+      "1NVISIBLEE",
+      "shg",
+      "synyx",
+      "Get_Jeka"
+    ],
+    "team1idplayer1-5id": [
+      18447,
+      21369,
+      21363,
+      20402,
+      18671
+    ],
+    "team2idplayer1-5name": [
+      "Cabbi",
+      "IceBerg",
+      "kwezz",
+      "Lucky",
+      "MistR"
+    ],
+    "team2idplayer1-5id": [
+      16723,
+      16731,
+      13170,
+      13843,
+      21199
+    ]
+  },
+  {
+    "gameid": 8,
+    "time": "",
+    "team1id": 12604,
+    "team2id": 12642,
+    "team1idplayer1-5name": [
+      "chawzyyy",
+      "draken",
+      "Ro1f",
+      "spooke",
+      "bobeksde"
+    ],
+    "team1idplayer1-5id": [
+      19021,
+      9255,
+      21012,
+      19064,
+      21159
+    ],
+    "team2idplayer1-5name": [
+      "casey",
+      "Flayy",
+      "kisserek",
+      "olimp",
+      "innocent"
+    ],
+    "team2idplayer1-5id": [
+      20349,
+      21715,
+      23295,
+      21263,
+      3669
+    ]
+  },
+  {
+    "gameid": 9,
+    "time": "",
+    "team1id": 12366,
+    "team2id": 10973,
+    "team1idplayer1-5name": [
+      "bl1x1",
+      "bluewh1te",
+      "VILBy",
+      "gr1ks",
+      "m1QUSE"
+    ],
+    "team1idplayer1-5id": [
+      22803,
+      23302,
+      23193,
+      22884,
+      22880
+    ],
+    "team2idplayer1-5name": [
+      "chudy",
+      "darchevile",
+      "Enzo",
+      "Nami",
+      "yvro"
+    ],
+    "team2idplayer1-5id": [
+      24242,
+      20281,
+      15901,
+      24243,
+      24244
+    ]
+  },
+  {
+    "gameid": 10,
+    "time": "",
+    "team1id": 8813,
+    "team2id": 10960,
+    "team1idplayer1-5name": [
+      "Furlan",
+      "phr",
+      "b1elany",
+      "kadziu",
+      "Markoś"
+    ],
+    "team1idplayer1-5id": [
+      8327,
+      11891,
+      20637,
+      22011,
+      11276
+    ],
+    "team2idplayer1-5name": [
+      "jocab",
+      "MisteM",
+      "Silence",
+      "xKacpersky",
+      "BluePho3nix"
+    ],
+    "team2idplayer1-5id": [
+      22759,
+      16811,
+      22874,
+      23372,
+      13618
+    ]
+  },
+  {
+    "gameid": 11,
+    "time": "",
+    "team1id": 12543,
+    "team2id": 7441,
+    "team1idplayer1-5name": [
+      "hampus",
+      "CYPHER",
+      "jkaem",
+      "nawwk",
+      "nexa"
+    ],
+    "team1idplayer1-5id": [
+      9766,
+      18571,
+      8248,
+      13670,
+      9618
+    ],
+    "team2idplayer1-5name": [
+      "nbqq",
+      "Dytor",
+      "forsyy",
+      "Blytz",
+      "kreaz"
+    ],
+    "team2idplayer1-5id": [
+      19594,
+      19815,
+      19069,
+      12945,
+      9911
+    ]
+  },
+  {
+    "gameid": 12,
+    "time": "",
+    "team1id": 12591,
+    "team2id": 12267,
+    "team1idplayer1-5name": [
+      "adamS",
+      "dav1g",
+      "JUST",
+      "mopoz",
+      "stadodo"
+    ],
+    "team1idplayer1-5id": [
+      19698,
+      19509,
+      8998,
+      9254,
+      11205
+    ],
+    "team2idplayer1-5name": [
+      "Levi",
+      "M1key",
+      "Pechyn",
+      "K1-FiDa",
+      "Blogg1s"
+    ],
+    "team2idplayer1-5id": [
+      15437,
+      21165,
+      12612,
+      15818,
+      13567
+    ]
+  },
+  {
+    "gameid": 13,
+    "time": "",
+    "team1id": 12467,
+    "team2id": 9928,
+    "team1idplayer1-5name": [
+      "ArtFr0st",
+      "Patsi",
+      "Qikert",
+      "BELCHONOKK",
+      "alpha"
+    ],
+    "team1idplayer1-5id": [
+      21348,
+      19673,
+      13239,
+      19235,
+      20430
+    ],
+    "team2idplayer1-5name": [
+      "volt",
+      "aNdu",
+      "sl3nd",
+      "FL4MUS",
+      "ztr"
+    ],
+    "team2idplayer1-5id": [
+      20358,
+      20926,
+      20870,
+      20994,
+      16486
+    ]
+  },
+  {
+    "gameid": 14,
+    "time": "",
+    "team1id": 12426,
+    "team2id": 10503,
+    "team1idplayer1-5name": [
+      "jackasmo",
+      "jambo",
+      "s-chilla",
+      "zeRRoFIX",
+      "fear"
+    ],
+    "team1idplayer1-5id": [
+      23414,
+      23046,
+      23413,
+      23415,
+      17803
+    ],
+    "team2idplayer1-5name": [
+      "F1KU",
+      "Nexius",
+      "MoDo",
+      "Chr1zN",
+      "Buzz"
+    ],
+    "team2idplayer1-5id": [
+      19044,
+      20872,
+      21113,
+      21983,
+      20941
+    ]
+  },
+  {
+    "gameid": 15,
+    "time": "",
+    "team1id": 11883,
+    "team2id": 7969,
+    "team1idplayer1-5name": [
+      "d1Ledez",
+      "glowiing",
+      "iDISBALANCE",
+      "shalfey",
+      "r3salt"
+    ],
+    "team1idplayer1-5id": [
+      20357,
+      17508,
+      14273,
+      17011,
+      20709
+    ],
+    "team2idplayer1-5name": [
+      "1eeR",
+      "khaN",
+      "riskyb0b",
+      "Xant3r",
+      "zweih"
+    ],
+    "team2idplayer1-5id": [
+      21266,
+      23317,
+      22460,
+      20387,
+      23685
+    ]
+  },
+  {
+    "gameid": 16,
+    "time": "",
+    "team1id": 12009,
+    "team2id": 7532,
+    "team1idplayer1-5name": [
+      "bnox",
+      "maaryy",
+      "mASKED",
+      "tomiko",
+      "SpavaQu"
+    ],
+    "team1idplayer1-5id": [
+      20309,
+      20284,
+      21142,
+      20283,
+      24179
+    ],
+    "team2idplayer1-5name": [
+      "tabseN",
+      "Krimbo",
+      "JDC",
+      "syrsoN",
+      "rigoN"
+    ],
+    "team2idplayer1-5id": [
+      5794,
+      19899,
+      14929,
+      7266,
+      12708
+    ]
+  },
+  {
+    "gameid": 17,
+    "time": "",
+    "team1id": 10873,
+    "team2id": 10695,
+    "team1idplayer1-5name": [
+      "bajmi",
+      "Demho",
+      "ex1st",
+      "fr3nd",
+      "Sobol"
+    ],
+    "team1idplayer1-5id": [
+      20958,
+      18070,
+      20960,
+      20018,
+      15940
+    ],
+    "team2idplayer1-5name": [
+      "sAvana1",
+      "The eLiVe",
+      "fino",
+      "ZEDKO",
+      "manguss"
+    ],
+    "team2idplayer1-5id": [
+      21299,
+      14388,
+      20839,
+      8488,
+      16432
+    ]
+  },
+  {
+    "gameid": 18,
+    "time": "",
+    "team1id": 12418,
+    "team2id": 12374,
+    "team1idplayer1-5name": [
+      "adeX",
+      "lauNX",
+      "NBK-",
+      "Nivera",
+      "reiko"
+    ],
+    "team1idplayer1-5id": [
+      21211,
+      20761,
+      7168,
+      19512,
+      15203
+    ],
+    "team2idplayer1-5name": [
+      "arTisT",
+      "Girafffe",
+      "Vacancy",
+      "Diviiii",
+      "Extinct"
+    ],
+    "team2idplayer1-5id": [
+      20336,
+      20340,
+      22192,
+      19937,
+      20339
+    ]
+  },
+  {
+    "gameid": 19,
+    "time": "",
+    "team1id": 5752,
+    "team2id": 4773,
+    "team1idplayer1-5name": [
+      "Ax1Le",
+      "Boombl4",
+      "HeavyGod",
+      "ICY",
+      "interz"
+    ],
+    "team1idplayer1-5id": [
+      16555,
+      11840,
+      20447,
+      21439,
+      15071
+    ],
+    "team2idplayer1-5name": [
+      "biguzera",
+      "kauez",
+      "lux",
+      "nqz",
+      "snow"
+    ],
+    "team2idplayer1-5id": [
+      18141,
+      20085,
+      20563,
+      19694,
+      20171
+    ]
+  },
+  {
+    "gameid": 20,
+    "time": "",
+    "team1id": 4548,
+    "team2id": 7900,
+    "team1idplayer1-5name": [
+      "szejn",
+      "Fessor",
+      "BøghmagiC",
+      "Tapewaare",
+      "sense"
+    ],
+    "team1idplayer1-5id": [
+      17113,
+      16718,
+      23104,
+      22048,
+      17450
+    ],
+    "team2idplayer1-5name": [
+      "alkarenn",
+      "kyousuke",
+      "Mokuj1n",
+      "syph0",
+      "robo"
+    ],
+    "team2idplayer1-5id": [
+      23600,
+      24177,
+      24176,
+      23319,
+      22864
+    ]
+  },
+  {
+    "gameid": 21,
+    "time": "",
+    "team1id": 7532,
+    "team2id": 9928,
+    "team1idplayer1-5name": [
+      "tabseN",
+      "Krimbo",
+      "JDC",
+      "syrsoN",
+      "rigoN"
+    ],
+    "team1idplayer1-5id": [
+      5794,
+      19899,
+      14929,
+      7266,
+      12708
+    ],
+    "team2idplayer1-5name": [
+      "volt",
+      "aNdu",
+      "sl3nd",
+      "FL4MUS",
+      "ztr"
+    ],
+    "team2idplayer1-5id": [
+      20358,
+      20926,
+      20870,
+      20994,
+      16486
+    ]
+  },
+  {
+    "gameid": 22,
+    "time": "",
+    "team1id": 10503,
+    "team2id": 12586,
+    "team1idplayer1-5name": [
+      "F1KU",
+      "Nexius",
+      "MoDo",
+      "Chr1zN",
+      "Buzz"
+    ],
+    "team1idplayer1-5id": [
+      19044,
+      20872,
+      21113,
+      21983,
+      20941
+    ],
+    "team2idplayer1-5name": [
+      "Forester",
+      "Krad",
+      "TRAVIS",
+      "topo",
+      "nota"
+    ],
+    "team2idplayer1-5id": [
+      13982,
+      12027,
+      16948,
+      24326,
+      22929
+    ]
+  }
+]

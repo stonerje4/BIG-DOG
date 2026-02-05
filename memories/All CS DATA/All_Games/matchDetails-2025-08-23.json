@@ -1,0 +1,217 @@
+[
+  {
+    "mapStatsId": 205836,
+    "match": "aurora-vs-falcons",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205834,
+    "match": "falcons-vs-aurora",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205835,
+    "match": "1win-vs-gun5",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205833,
+    "match": "gun5-vs-1win",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205831,
+    "match": "gun5-vs-1win",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205832,
+    "match": "partizan-vs-arcred",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205828,
+    "match": "arcred-vs-partizan",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205827,
+    "match": "the-mongolz-vs-vitality",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205825,
+    "match": "the-mongolz-vs-vitality",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205820,
+    "match": "vitality-vs-the-mongolz",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205822,
+    "match": "cybershoke-vs-betera",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205819,
+    "match": "betera-vs-cybershoke",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205826,
+    "match": "sparta-vs-arcred",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205821,
+    "match": "sparta-vs-arcred",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205818,
+    "match": "sparta-vs-arcred",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205829,
+    "match": "novaq-vs-vpprodigy",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205823,
+    "match": "vpprodigy-vs-novaq",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205817,
+    "match": "novaq-vs-vpprodigy",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205816,
+    "match": "favbet-vs-500",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205814,
+    "match": "favbet-vs-500",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205810,
+    "match": "500-vs-favbet",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205813,
+    "match": "ruby-vs-9boompro",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205811,
+    "match": "ruby-vs-9boompro",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205807,
+    "match": "flame-sharks-vs-vpprodigy",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205801,
+    "match": "vpprodigy-vs-flame-sharks",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205804,
+    "match": "amkal-vs-tpudcatb-tpu",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205799,
+    "match": "amkal-vs-tpudcatb-tpu",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205815,
+    "match": "eyeballers-vs-alliance",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205812,
+    "match": "eyeballers-vs-alliance",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205809,
+    "match": "alliance-vs-eyeballers",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205803,
+    "match": "eyeballers-vs-alliance",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205800,
+    "match": "alliance-vs-eyeballers",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205806,
+    "match": "reason-vs-nexus",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205802,
+    "match": "reason-vs-nexus",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205798,
+    "match": "nexus-vs-reason",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205797,
+    "match": "lag-vs-aspyre",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205795,
+    "match": "lag-vs-aspyre",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205790,
+    "match": "aspyre-vs-lag",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205796,
+    "match": "legacy-kingdom-vs-flyquest-red",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205794,
+    "match": "flyquest-red-vs-legacy-kingdom",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205793,
+    "match": "aether-vs-shimmer",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205791,
+    "match": "shimmer-vs-aether",
+    "date": "2025-08-23"
+  },
+  {
+    "mapStatsId": 205792,
+    "match": "boss-vs-marsborne",
+    "date": "2025-08-23"
+  }
+]

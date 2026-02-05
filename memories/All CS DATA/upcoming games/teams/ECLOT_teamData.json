@@ -1,0 +1,261 @@
+{
+  "id": 7441,
+  "name": "ECLOT",
+  "logo": "https://img-cdn.hltv.org/teamlogo/_hHH1jUhX-4DfQpnVo6Gv-.png?ixlib=java-2.1.0&w=50&s=2c4728b37003e75e724612383c869247",
+  "twitter": "https://www.twitter.com/dynamoeclot",
+  "instagram": "https://www.instagram.com/dynamoeclot",
+  "country": {
+    "name": "Czech Republic",
+    "code": "CZ"
+  },
+  "rank": 84,
+  "players": [
+    {
+      "name": "nbqq",
+      "id": 19594,
+      "timeOnTeam": "3 years",
+      "mapsPlayed": 717,
+      "type": "Starter"
+    },
+    {
+      "name": "Dytor",
+      "id": 19815,
+      "timeOnTeam": "2 years6 months",
+      "mapsPlayed": 598,
+      "type": "Starter"
+    },
+    {
+      "name": "forsyy",
+      "id": 19069,
+      "timeOnTeam": "8 months",
+      "mapsPlayed": 166,
+      "type": "Starter"
+    },
+    {
+      "name": "Blytz",
+      "id": 12945,
+      "timeOnTeam": "8 months",
+      "mapsPlayed": 148,
+      "type": "Starter"
+    },
+    {
+      "name": "kreaz",
+      "id": 9911,
+      "timeOnTeam": "8 months",
+      "mapsPlayed": 166,
+      "type": "Starter"
+    },
+    {
+      "id": 21739,
+      "name": "replay",
+      "timeOnTeam": "1 year1 month",
+      "mapsPlayed": 270,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    126,
+    138,
+    173,
+    173,
+    180,
+    179,
+    195,
+    119,
+    82,
+    79,
+    70,
+    68,
+    61,
+    59,
+    58,
+    60,
+    71,
+    75,
+    79,
+    79,
+    80,
+    80,
+    72,
+    87,
+    86,
+    87,
+    86,
+    86,
+    97,
+    93,
+    84,
+    89,
+    84
+  ],
+  "news": [
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "BC.Game add KWERTZZ",
+      "link": "/news/39628/bcgame-add-kwertzz"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Revenant, TSM among Shuffle Masters invites",
+      "link": "/news/39374/revenant-tsm-among-shuffle-masters-invites"
+    },
+    {
+      "name": "SINNERS bench NEOFRAG \"due to factors not rooted in performance rather than team vision\"",
+      "link": "/news/38978/sinners-bench-neofrag-due-to-factors-not-rooted-in-performance-rather-than-team-vision"
+    },
+    {
+      "name": "TSM bench JACKZ",
+      "link": "/news/37974/tsm-bench-jackz"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "ECLOT add kreaz and Blytz",
+      "link": "/news/37829/eclot-add-kreaz-and-blytz"
+    },
+    {
+      "name": "ECLOT recruit forsyy",
+      "link": "/news/37787/eclot-recruit-forsyy"
+    },
+    {
+      "name": "NEOFRAG returns to SINNERS",
+      "link": "/news/37784/neofrag-returns-to-sinners"
+    },
+    {
+      "name": "SINNERS part ways with KWERTZZ",
+      "link": "/news/37764/sinners-part-ways-with-kwertzz"
+    },
+    {
+      "name": "ECLOT part ways with anarkez",
+      "link": "/news/37651/eclot-part-ways-with-anarkez"
+    },
+    {
+      "name": "NEOFRAG becomes free agent",
+      "link": "/news/37642/neofrag-becomes-free-agent"
+    },
+    {
+      "name": "YaLLa to run $450,000 tournament series with finals in UAE",
+      "link": "/news/37237/yalla-to-run-450000-tournament-series-with-finals-in-uae"
+    },
+    {
+      "name": "NEOFRAG replaces Dytor on ECLOT",
+      "link": "/news/37035/neofrag-replaces-dytor-on-eclot"
+    },
+    {
+      "name": "Pompa sign Let us cook",
+      "link": "/news/36873/pompa-sign-let-us-cook"
+    },
+    {
+      "name": "BetBoom, Victory Zigzag secure IEM Sydney closed qualifier spots; FURIA, Spirit lose out",
+      "link": "/news/36854/betboom-victory-zigzag-secure-iem-sydney-closed-qualifier-spots-furia-spirit-lose-out"
+    },
+    {
+      "name": "Ambush place roster on transfer list; withdraw from Counter-Strike",
+      "link": "/news/36680/ambush-place-roster-on-transfer-list-withdraw-from-counter-strike"
+    },
+    {
+      "name": "Eternal Fire, ORKS clinch final ESL Pro League Season 18 slots",
+      "link": "/news/36667/eternal-fire-orks-clinch-final-esl-pro-league-season-18-slots"
+    },
+    {
+      "name": "Into the Breach sign Bymas, NEOFRAG",
+      "link": "/news/36630/into-the-breach-sign-bymas-neofrag"
+    },
+    {
+      "name": "ECLOT go international with anarkez signing",
+      "link": "/news/35562/eclot-go-international-with-anarkez-signing"
+    },
+    {
+      "name": "Astralis' IEM Katowice hopes in jeopardy as CPH Flames win CCT Central Europe Series 4",
+      "link": "/news/35272/astralis-iem-katowice-hopes-in-jeopardy-as-cph-flames-win-cct-central-europe-series-4"
+    },
+    {
+      "name": "ENCE beat GamerLegion to reach CCT North Europe Series 2 grand final",
+      "link": "/news/35208/ence-beat-gamerlegion-to-reach-cct-north-europe-series-2-grand-final"
+    },
+    {
+      "name": "Astralis suffer early exit from CCT North Europe Series 2",
+      "link": "/news/35205/astralis-suffer-early-exit-from-cct-north-europe-series-2"
+    },
+    {
+      "name": "CCT North Europe Series 2 gets underway",
+      "link": "/news/35142/cct-north-europe-series-2-gets-underway"
+    },
+    {
+      "name": "oskar returns to SINNERS; forsyy benched",
+      "link": "/news/35134/oskar-returns-to-sinners-forsyy-benched"
+    },
+    {
+      "name": "Copenhagen Flames secure CCT South Europe Series 1 title over Monte",
+      "link": "/news/34885/copenhagen-flames-secure-cct-south-europe-series-1-title-over-monte"
+    },
+    {
+      "name": "CCT Central Europe Series 3 group stage teams confirmed",
+      "link": "/news/34819/cct-central-europe-series-3-group-stage-teams-confirmed"
+    },
+    {
+      "name": "Pinnacle Cup IV groups teams announced",
+      "link": "/news/33666/pinnacle-cup-iv-groups-teams-announced"
+    },
+    {
+      "name": "Apeks claim LAN trophy at Tipsport Bratislava Cup",
+      "link": "/news/33528/apeks-claim-lan-trophy-at-tipsport-bratislava-cup"
+    },
+    {
+      "name": "Tipsport Bratislava Cup LAN set to start with ~$45,000 in prizes",
+      "link": "/news/33502/tipsport-bratislava-cup-lan-set-to-start-with-45000-in-prizes"
+    },
+    {
+      "name": "Spirit, ECSTATIC headline Malta Vibes Knockout Series 6 team list",
+      "link": "/news/33207/spirit-ecstatic-headline-malta-vibes-knockout-series-6-team-list"
+    },
+    {
+      "name": "fnatic, Copenhagen Flames among teams in Malta Vibes Knockout Series 5",
+      "link": "/news/33095/fnatic-copenhagen-flames-among-teams-in-malta-vibes-knockout-series-5"
+    },
+    {
+      "name": "Malta Vibes Knockout Series 4 team list revealed",
+      "link": "/news/32856/malta-vibes-knockout-series-4-team-list-revealed"
+    },
+    {
+      "name": "REPUBLEAGUE Season 2 playoff invites include Virtus.pro, CPH Flames, fnatic",
+      "link": "/news/32667/republeague-season-2-playoff-invites-include-virtuspro-cph-flames-fnatic"
+    },
+    {
+      "name": "Rejin makes return as Entropiq Prague analyst",
+      "link": "/news/32409/rejin-makes-return-as-entropiq-prague-analyst"
+    },
+    {
+      "name": "REPUBLEAGUE TIPOS Season 2 groups drawn",
+      "link": "/news/32377/republeague-tipos-season-2-groups-drawn"
+    },
+    {
+      "name": "eXtatus win Czech Championship over eSuba",
+      "link": "/news/22013/extatus-win-czech-championship-over-esuba"
+    }
+  ]
+}

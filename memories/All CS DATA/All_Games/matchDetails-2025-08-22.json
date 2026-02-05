@@ -1,0 +1,207 @@
+[
+  {
+    "mapStatsId": 205786,
+    "match": "bcgame-vs-betboom",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205781,
+    "match": "bcgame-vs-betboom",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205789,
+    "match": "falcons-vs-mouz",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205785,
+    "match": "falcons-vs-mouz",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205782,
+    "match": "mouz-vs-falcons",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205784,
+    "match": "zero-tenacity-vs-partizan",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205783,
+    "match": "partizan-vs-zero-tenacity",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205780,
+    "match": "zero-tenacity-vs-partizan",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205778,
+    "match": "heroic-vs-aurora",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205775,
+    "match": "aurora-vs-heroic",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205777,
+    "match": "alliance-vs-arcred",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205774,
+    "match": "arcred-vs-alliance",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205779,
+    "match": "betboom-vs-tnl",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205776,
+    "match": "betboom-vs-tnl",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205772,
+    "match": "tnl-vs-betboom",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205771,
+    "match": "cybershoke-vs-metizport",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205764,
+    "match": "metizport-vs-cybershoke",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205758,
+    "match": "cybershoke-vs-metizport",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205773,
+    "match": "eyeballers-vs-forze-reload",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205766,
+    "match": "eyeballers-vs-forze-reload",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205761,
+    "match": "forze-reload-vs-eyeballers",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205765,
+    "match": "og-vs-bcgame",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205759,
+    "match": "bcgame-vs-og",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205756,
+    "match": "betclic-vs-sparta",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205754,
+    "match": "sparta-vs-betclic",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205751,
+    "match": "betclic-vs-sparta",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205755,
+    "match": "eyeballers-vs-big-academy",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205752,
+    "match": "big-academy-vs-eyeballers",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205747,
+    "match": "bluejays-vs-marsborne",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205741,
+    "match": "marsborne-vs-bluejays",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205746,
+    "match": "legacy-kingdom-vs-boss",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205743,
+    "match": "legacy-kingdom-vs-boss",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205738,
+    "match": "boss-vs-legacy-kingdom",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205745,
+    "match": "wildcard-vs-getting-info",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205739,
+    "match": "getting-info-vs-wildcard",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205744,
+    "match": "lag-vs-tsg",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205740,
+    "match": "tsg-vs-lag",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205736,
+    "match": "chicken-coop-vs-full-send",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205735,
+    "match": "full-send-vs-chicken-coop",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205737,
+    "match": "nyx-vs-little-bocks",
+    "date": "2025-08-22"
+  },
+  {
+    "mapStatsId": 205734,
+    "match": "little-bocks-vs-nyx",
+    "date": "2025-08-22"
+  }
+]

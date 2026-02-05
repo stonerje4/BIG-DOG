@@ -1,0 +1,481 @@
+{
+  "id": 11712,
+  "name": "Sashi",
+  "logo": "https://img-cdn.hltv.org/teamlogo/xa5M31PECYUvHs6wlM9nzM.png?ixlib=java-2.1.0&w=50&s=e3f81637bc8dc9f9e3ab89a0a5c78d7d",
+  "twitter": "https://www.twitter.com/Sashi_Esport",
+  "country": {
+    "name": "Denmark",
+    "code": "DK"
+  },
+  "rank": 30,
+  "players": [
+    {
+      "name": "Cabbi",
+      "id": 16723,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 146,
+      "type": "Starter"
+    },
+    {
+      "name": "IceBerg",
+      "id": 16731,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 146,
+      "type": "Starter"
+    },
+    {
+      "name": "kwezz",
+      "id": 13170,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 146,
+      "type": "Starter"
+    },
+    {
+      "name": "Lucky",
+      "id": 13843,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 146,
+      "type": "Starter"
+    },
+    {
+      "name": "MistR",
+      "id": 21199,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 146,
+      "type": "Starter"
+    },
+    {
+      "name": "PR1mE",
+      "id": 19038,
+      "timeOnTeam": "9 months",
+      "mapsPlayed": 46,
+      "type": "Benched"
+    },
+    {
+      "id": 7415,
+      "name": "HUNDEN",
+      "timeOnTeam": "1 year1 month",
+      "mapsPlayed": 225,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    75,
+    84,
+    63,
+    69,
+    69,
+    70,
+    70,
+    71,
+    70,
+    71,
+    78,
+    80,
+    77,
+    62,
+    63,
+    65,
+    67,
+    71,
+    53,
+    47,
+    44,
+    48,
+    46,
+    48,
+    49,
+    38,
+    39,
+    45,
+    45,
+    45,
+    45,
+    44,
+    51,
+    52,
+    56,
+    53,
+    51,
+    68,
+    76,
+    85,
+    81,
+    88,
+    81,
+    91,
+    112,
+    127,
+    131,
+    130,
+    129,
+    159,
+    97,
+    98,
+    84,
+    81,
+    79,
+    76,
+    71,
+    51,
+    44,
+    45,
+    44,
+    38,
+    38,
+    39,
+    39,
+    42,
+    52,
+    53,
+    53,
+    66,
+    71,
+    74,
+    70,
+    79,
+    72,
+    68,
+    71,
+    79,
+    83,
+    87,
+    92,
+    88,
+    88,
+    96,
+    94,
+    105,
+    73,
+    53,
+    49,
+    52,
+    53,
+    53,
+    49,
+    49,
+    48,
+    71,
+    61,
+    40,
+    40,
+    32,
+    30,
+    30,
+    31,
+    30,
+    32,
+    34,
+    33,
+    33,
+    32,
+    32,
+    27,
+    28,
+    28,
+    30,
+    30
+  ],
+  "news": [
+    {
+      "name": "ENCE and TSM in trouble as EU RMR CQ day 1 reaches end",
+      "link": "/news/39675/ence-and-tsm-in-trouble-as-eu-rmr-cq-day-1-reaches-end"
+    },
+    {
+      "name": "JiJieHao bench Kjaerbye",
+      "link": "/news/39669/jijiehao-bench-kjaerbye"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "C9, B8 secure last Rio EU closed qualifier spots",
+      "link": "/news/39657/c9-b8-secure-last-rio-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "Monte, B8 among teams through to ESL Challenger Atlanta EU closed qualifier",
+      "link": "/news/39646/monte-b8-among-teams-through-to-esl-challenger-atlanta-eu-closed-qualifier"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Metizport to BLAST Showdown as Johnny Speeds suffer another narrow miss",
+      "link": "/news/39551/metizport-to-blast-showdown-as-johnny-speeds-suffer-another-narrow-miss"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Editoral: HLTV writers predict IEM Cologne surprises and disappointments",
+      "link": "/news/39517/editoral-hltv-writers-predict-iem-cologne-surprises-and-disappointments"
+    },
+    {
+      "name": "The EVPs and Best Five of Esports World Cup",
+      "link": "/news/39450/the-evps-and-best-five-of-esports-world-cup"
+    },
+    {
+      "name": "ISSAA: \"Counter-Strike is in my blood\"",
+      "link": "/news/39439/issaa-counter-strike-is-in-my-blood"
+    },
+    {
+      "name": "PARIVISION round out roster with alpha",
+      "link": "/news/39422/parivision-round-out-roster-with-alpha"
+    },
+    {
+      "name": "sidde: \"I always had the dream of working with skullz again\"",
+      "link": "/news/39419/sidde-i-always-had-the-dream-of-working-with-skullz-again"
+    },
+    {
+      "name": "FURIA seal playoff berth over The MongolZ",
+      "link": "/news/39415/furia-seal-playoff-berth-over-the-mongolz"
+    },
+    {
+      "name": "FURIA beat Sashi in double OT to stay alive in EWC Last Chance",
+      "link": "/news/39412/furia-beat-sashi-in-double-ot-to-stay-alive-in-ewc-last-chance"
+    },
+    {
+      "name": "M80 upset Complexity, The MongolZ trounce MIBR in LCQ",
+      "link": "/news/39411/m80-upset-complexity-the-mongolz-trounce-mibr-in-lcq"
+    },
+    {
+      "name": "FURIA and Sashi stave off elimination in Riyadh",
+      "link": "/news/39410/furia-and-sashi-stave-off-elimination-in-riyadh"
+    },
+    {
+      "name": "FURIA vs FlyQuest headlines EWC Last Chance Stage Round 1",
+      "link": "/news/39406/furia-vs-flyquest-headlines-ewc-last-chance-stage-round-1"
+    },
+    {
+      "name": "MOUZ and FaZe uncomfortable but victorious in seasonal debut at EWC",
+      "link": "/news/39402/mouz-and-faze-uncomfortable-but-victorious-in-seasonal-debut-at-ewc"
+    },
+    {
+      "name": "Esports World Cup opens $10,000 fantasy season",
+      "link": "/news/39390/esports-world-cup-opens-10000-fantasy-season"
+    },
+    {
+      "name": "Esports World Cup 2024 teams, format, schedule, talent, prizes, fantasy",
+      "link": "/news/39386/esports-world-cup-2024-teams-format-schedule-talent-prizes-fantasy"
+    },
+    {
+      "name": "New TSM debuts with SkinClub Summer Cup win",
+      "link": "/news/39385/new-tsm-debuts-with-skinclub-summer-cup-win"
+    },
+    {
+      "name": "TSM sign trio to complete Danish roster",
+      "link": "/news/39330/tsm-sign-trio-to-complete-danish-roster"
+    },
+    {
+      "name": "The EVPs and Best Five of YaLLa Compass",
+      "link": "/news/39202/the-evps-and-best-five-of-yalla-compass"
+    },
+    {
+      "name": "3DMAX qualify for Skyesports Championship",
+      "link": "/news/39262/3dmax-qualify-for-skyesports-championship"
+    },
+    {
+      "name": "910 on winning MVP: \"Indescribable feeling\"",
+      "link": "/news/39198/910-on-winning-mvp-indescribable-feeling"
+    },
+    {
+      "name": "NIP and The MongolZ secure YaLLa Compass playoff berths",
+      "link": "/news/39166/nip-and-the-mongolz-secure-yalla-compass-playoff-berths"
+    },
+    {
+      "name": "ENCE dodge early elimination as YaLLa Compass day one reaches end",
+      "link": "/news/39164/ence-dodge-early-elimination-as-yalla-compass-day-one-reaches-end"
+    },
+    {
+      "name": "Sashi stun Astralis in Abu Dhabi",
+      "link": "/news/39159/sashi-stun-astralis-in-abu-dhabi"
+    },
+    {
+      "name": "Season’s penultimate Fantasy game underway with YaLLa Compass",
+      "link": "/news/39154/seasons-penultimate-fantasy-game-underway-with-yalla-compass"
+    },
+    {
+      "name": "HUNDEN: \"I think we’ve succeeded in creating the next talent place in Denmark\"",
+      "link": "/news/39150/hunden-i-think-weve-succeeded-in-creating-the-next-talent-place-in-denmark"
+    },
+    {
+      "name": "fnatic replace Cloud9 at YaLLa Compass",
+      "link": "/news/39087/fnatic-replace-cloud9-at-yalla-compass"
+    },
+    {
+      "name": "TheMongolz and BetBoom invited to YaLLa Compass",
+      "link": "/news/39071/themongolz-and-betboom-invited-to-yalla-compass"
+    },
+    {
+      "name": "Eternal Fire defeat Liquid 3-1 to claim $250,000",
+      "link": "/news/39058/eternal-fire-defeat-liquid-3-1-to-claim-250000"
+    },
+    {
+      "name": "Sangal steal RES title from Zero Tenacity",
+      "link": "/news/39053/sangal-steal-res-title-from-zero-tenacity"
+    },
+    {
+      "name": "NIP and Complexity invited to YaLLa Compass",
+      "link": "/news/38980/nip-and-complexity-invited-to-yalla-compass"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "Team ranking: April 2024",
+      "link": "/news/38925/team-ranking-april-2024"
+    },
+    {
+      "name": "Astralis and ENCE invited to YaLLa Compass",
+      "link": "/news/38921/astralis-and-ence-invited-to-yalla-compass"
+    },
+    {
+      "name": "Sashi complete 32-map campaign to qualify for YaLLa Compass 2024",
+      "link": "/news/38900/sashi-complete-32-map-campaign-to-qualify-for-yalla-compass-2024"
+    },
+    {
+      "name": "jL's golden card among most picked as EPL Groups C and D fantasy goes live",
+      "link": "/news/38867/jls-golden-card-among-most-picked-as-epl-groups-c-and-d-fantasy-goes-live"
+    },
+    {
+      "name": "Sashi defeat Cloud9 and Eternal Fire in shock EWC qualification run",
+      "link": "/news/38820/sashi-defeat-cloud9-and-eternal-fire-in-shock-ewc-qualification-run"
+    },
+    {
+      "name": "FlyQuest qualify for Esports World Cup",
+      "link": "/news/38819/flyquest-qualify-for-esports-world-cup"
+    },
+    {
+      "name": "Falcons, HEROIC miss out on Esports World Cup as BetBoom, Sashi pass open qualifiers",
+      "link": "/news/38806/falcons-heroic-miss-out-on-esports-world-cup-as-betboom-sashi-pass-open-qualifiers"
+    },
+    {
+      "name": "Sashi pick up full Espionage lineup",
+      "link": "/news/38776/sashi-pick-up-full-espionage-lineup"
+    },
+    {
+      "name": "sL1m3 joins Sashi, n1Xen benched",
+      "link": "/news/38702/sl1m3-joins-sashi-n1xen-benched"
+    },
+    {
+      "name": "niko departs Sashi as loan expires",
+      "link": "/news/38673/niko-departs-sashi-as-loan-expires"
+    },
+    {
+      "name": "Sashi bring back PR1mE",
+      "link": "/news/38245/sashi-bring-back-pr1me"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "Road to PGL Major Copenhagen set to begin with spree of open qualifiers",
+      "link": "/news/37909/road-to-pgl-major-copenhagen-set-to-begin-with-spree-of-open-qualifiers"
+    },
+    {
+      "name": "A look at 2024 on HLTV Confirmed: road map and predictions",
+      "link": "/news/37905/a-look-at-2024-on-hltv-confirmed-road-map-and-predictions"
+    },
+    {
+      "name": "00NATION add FASHR and VLDN",
+      "link": "/news/37904/00nation-add-fashr-and-vldn"
+    },
+    {
+      "name": "Official: TSM add Rejin as head coach",
+      "link": "/news/37889/official-tsm-add-rejin-as-head-coach"
+    },
+    {
+      "name": "Sashi sign b0RUP on short-term deal",
+      "link": "/news/37880/sashi-sign-b0rup-on-short-term-deal"
+    },
+    {
+      "name": "CPH Wolves return to CS with European lineup",
+      "link": "/news/37879/cph-wolves-return-to-cs-with-european-lineup"
+    },
+    {
+      "name": "Sashi add Fessor, niko",
+      "link": "/news/37872/sashi-add-fessor-niko"
+    },
+    {
+      "name": "aizy parts ways with Sashi",
+      "link": "/news/37792/aizy-parts-ways-with-sashi"
+    },
+    {
+      "name": "Sources: Rejin to take over as TSM head coach",
+      "link": "/news/37705/sources-rejin-to-take-over-as-tsm-head-coach"
+    },
+    {
+      "name": "tOPZ joins Astralis Talent",
+      "link": "/news/37634/topz-joins-astralis-talent"
+    },
+    {
+      "name": "Sashi part ways with Rejin amid restructuring within organization",
+      "link": "/news/37407/sashi-part-ways-with-rejin-amid-restructuring-within-organization"
+    },
+    {
+      "name": "Pompa sign emi",
+      "link": "/news/37324/pompa-sign-emi"
+    },
+    {
+      "name": "The moments that defined MSL's career",
+      "link": "/news/37090/the-moments-that-defined-msls-career"
+    },
+    {
+      "name": "Valve reduce Rejin's Major ban following appeal",
+      "link": "/news/37088/valve-reduce-rejins-major-ban-following-appeal"
+    },
+    {
+      "name": "MSL announces retirement",
+      "link": "/news/37087/msl-announces-retirement"
+    },
+    {
+      "name": "AcilioN announces switch to coaching",
+      "link": "/news/37025/acilion-announces-switch-to-coaching"
+    },
+    {
+      "name": "Sashi unveil new lineup featuring aizy, AcilioN",
+      "link": "/news/36816/sashi-unveil-new-lineup-featuring-aizy-acilion"
+    },
+    {
+      "name": "Sashi appoint HUNDEN as head coach",
+      "link": "/news/36669/sashi-appoint-hunden-as-head-coach"
+    },
+    {
+      "name": "9INE secure final spot at Gamers8",
+      "link": "/news/36635/9ine-secure-final-spot-at-gamers8"
+    },
+    {
+      "name": "Sashi revamp roster with MSL and aizy",
+      "link": "/news/36057/sashi-revamp-roster-with-msl-and-aizy"
+    },
+    {
+      "name": "Sprout, Endpoint, SINNERS among teams invited to Elisa Invitational Fall",
+      "link": "/news/34559/sprout-endpoint-sinners-among-teams-invited-to-elisa-invitational-fall"
+    },
+    {
+      "name": "Movistar Riders to miss IEM Rio RMR after falling short in open qualifier",
+      "link": "/news/34487/movistar-riders-to-miss-iem-rio-rmr-after-falling-short-in-open-qualifier"
+    },
+    {
+      "name": "Eternal Fire, Sangal, B8, and FANTASY secure Europe RMR spots",
+      "link": "/news/34471/eternal-fire-sangal-b8-and-fantasy-secure-europe-rmr-spots"
+    }
+  ]
+}

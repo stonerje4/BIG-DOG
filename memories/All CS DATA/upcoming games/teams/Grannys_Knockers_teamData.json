@@ -1,0 +1,90 @@
+{
+  "id": 12805,
+  "name": "Grannys Knockers",
+  "logo": "https://img-cdn.hltv.org/teamlogo/V8IGaJ4wmidxlX_Sj4ewLu.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=b9af61cff9a1d5dbb27849e7e2252e58",
+  "twitter": "https://www.twitter.com/i/user/1501942913609048064",
+  "country": {
+    "name": "Lithuania",
+    "code": "LT"
+  },
+  "rank": 145,
+  "players": [
+    {
+      "name": "BaGyZ",
+      "id": 19981,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 25,
+      "type": "Starter"
+    },
+    {
+      "name": "MAGILA",
+      "id": 22191,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 25,
+      "type": "Starter"
+    },
+    {
+      "name": "Sidivo",
+      "id": 19982,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 25,
+      "type": "Starter"
+    },
+    {
+      "name": "slokkerR",
+      "id": 19976,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 25,
+      "type": "Starter"
+    },
+    {
+      "name": "StreakN",
+      "id": 23077,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 25,
+      "type": "Starter"
+    }
+  ],
+  "rankingDevelopment": [
+    74,
+    86,
+    87,
+    90,
+    88,
+    89,
+    103,
+    97,
+    140,
+    141,
+    145,
+    142,
+    138,
+    137,
+    161,
+    166,
+    167,
+    103,
+    105,
+    110,
+    105,
+    103,
+    103,
+    104,
+    107,
+    125,
+    128,
+    130,
+    131,
+    145
+  ],
+  "news": [
+    {
+      "name": "TSM sign trio to complete Danish roster",
+      "link": "/news/39330/tsm-sign-trio-to-complete-danish-roster"
+    },
+    {
+      "name": "CCT unveils Global Finals team changes, groups",
+      "link": "/news/38956/cct-unveils-global-finals-team-changes-groups"
+    }
+  ]
+}

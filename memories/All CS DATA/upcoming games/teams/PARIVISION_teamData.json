@@ -1,0 +1,278 @@
+{
+  "id": 12467,
+  "name": "PARIVISION",
+  "logo": "https://img-cdn.hltv.org/teamlogo/6LmMX-SC5VWhlmfE3UO0CB.png?ixlib=java-2.1.0&w=50&s=7769d3dec7b4a737379fcfd760269595",
+  "twitter": "https://www.twitter.com/parivisiongg",
+  "instagram": "https://www.instagram.com/parivision",
+  "country": {
+    "name": "Russia",
+    "code": "RU"
+  },
+  "rank": 38,
+  "players": [
+    {
+      "name": "ArtFr0st",
+      "id": 21348,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 140,
+      "type": "Starter"
+    },
+    {
+      "name": "Patsi",
+      "id": 19673,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 140,
+      "type": "Starter"
+    },
+    {
+      "name": "Qikert",
+      "id": 13239,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 140,
+      "type": "Starter"
+    },
+    {
+      "name": "BELCHONOKK",
+      "id": 19235,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 104,
+      "type": "Starter"
+    },
+    {
+      "name": "alpha",
+      "id": 20430,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 45,
+      "type": "Starter"
+    },
+    {
+      "name": "Jerry",
+      "id": 13157,
+      "timeOnTeam": "11 months",
+      "mapsPlayed": 112,
+      "type": "Benched"
+    },
+    {
+      "id": 511,
+      "name": "F_1N",
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 45,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    244,
+    247,
+    247,
+    248,
+    255,
+    252,
+    233,
+    101,
+    67,
+    59,
+    54,
+    51,
+    69,
+    65,
+    46,
+    56,
+    64,
+    68,
+    70,
+    81,
+    64,
+    66,
+    65,
+    65,
+    65,
+    66,
+    90,
+    58,
+    50,
+    43,
+    38
+  ],
+  "news": [
+    {
+      "name": "ENCE and TSM in trouble as EU RMR CQ day 1 reaches end",
+      "link": "/news/39675/ence-and-tsm-in-trouble-as-eu-rmr-cq-day-1-reaches-end"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "fnatic, OG advance to IEM Rio EU closed qualifier",
+      "link": "/news/39629/fnatic-og-advance-to-iem-rio-eu-closed-qualifier"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Sangal secure consecutive titles with CCT S2 EU Series 7 victory",
+      "link": "/news/39539/sangal-secure-consecutive-titles-with-cct-s2-eu-series-7-victory"
+    },
+    {
+      "name": "The MongolZ and 3DMAX march on in Mumbai",
+      "link": "/news/39461/the-mongolz-and-3dmax-march-on-in-mumbai"
+    },
+    {
+      "name": "Aurora and Eternal Fire top groups at Skyesports Championship",
+      "link": "/news/39458/aurora-and-eternal-fire-top-groups-at-skyesports-championship"
+    },
+    {
+      "name": "Playoff race wide open after smooth day two at Skyesports Championship",
+      "link": "/news/39451/playoff-race-wide-open-after-smooth-day-two-at-skyesports-championship"
+    },
+    {
+      "name": "PARIVISION round out roster with alpha",
+      "link": "/news/39422/parivision-round-out-roster-with-alpha"
+    },
+    {
+      "name": "Skyesports Championship groups and schedule",
+      "link": "/news/39383/skyesports-championship-groups-and-schedule"
+    },
+    {
+      "name": "BLEED, PARIVISION and DMS invited to Skyesports Championship; FURIA withdraw",
+      "link": "/news/39373/bleed-parivision-and-dms-invited-to-skyesports-championship-furia-withdraw"
+    },
+    {
+      "name": "F_1N returns to activity as PARIVISION coach",
+      "link": "/news/39293/f-1n-returns-to-activity-as-parivision-coach"
+    },
+    {
+      "name": "Sangal steal RES title from Zero Tenacity",
+      "link": "/news/39053/sangal-steal-res-title-from-zero-tenacity"
+    },
+    {
+      "name": "Jerry benched in PARIVISION",
+      "link": "/news/39043/jerry-benched-in-parivision"
+    },
+    {
+      "name": "Eternal Fire and Aurora through to CCT Global Finals playoffs",
+      "link": "/news/39011/eternal-fire-and-aurora-through-to-cct-global-finals-playoffs"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "CCT unveils Global Finals team changes, groups",
+      "link": "/news/38956/cct-unveils-global-finals-team-changes-groups"
+    },
+    {
+      "name": "EPL S19 playoffs fantasy padding explained",
+      "link": "/news/38926/epl-s19-playoffs-fantasy-padding-explained"
+    },
+    {
+      "name": "BetBoom among invites to CCT Series 2 playoffs",
+      "link": "/news/38924/betboom-among-invites-to-cct-series-2-playoffs"
+    },
+    {
+      "name": "fnatic, OG & more to play in CCT Series 1 playoffs",
+      "link": "/news/38876/fnatic-og-more-to-play-in-cct-series-1-playoffs"
+    },
+    {
+      "name": "jL's golden card among most picked as EPL Groups C and D fantasy goes live",
+      "link": "/news/38867/jls-golden-card-among-most-picked-as-epl-groups-c-and-d-fantasy-goes-live"
+    },
+    {
+      "name": "CCT Europe Series 1 group teams announced",
+      "link": "/news/38810/cct-europe-series-1-group-teams-announced"
+    },
+    {
+      "name": "Belgrade to host $500,000 BetBoom Dacha event",
+      "link": "/news/38665/belgrade-to-host-500000-betboom-dacha-event"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "fnatic claim RES Series 1 title over BLEED",
+      "link": "/news/38438/fnatic-claim-res-series-1-title-over-bleed"
+    },
+    {
+      "name": "Espionage, Nemiga clinch final IEM Chengdu EU closed qualifier spots",
+      "link": "/news/38080/espionage-nemiga-clinch-final-iem-chengdu-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "Guild Eagles, AMKAL make IEM Chengdu closed qualifier",
+      "link": "/news/37986/guild-eagles-amkal-make-iem-chengdu-closed-qualifier"
+    },
+    {
+      "name": "PGL Copenhagen EU Closed Qualifiers team list finalized*",
+      "link": "/news/37971/pgl-copenhagen-eu-closed-qualifiers-team-list-finalized"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "Road to PGL Major Copenhagen set to begin with spree of open qualifiers",
+      "link": "/news/37909/road-to-pgl-major-copenhagen-set-to-begin-with-spree-of-open-qualifiers"
+    },
+    {
+      "name": "PARIVISION sign Patsi, ArtFr0st, Qikert",
+      "link": "/news/37908/parivision-sign-patsi-artfr0st-qikert"
+    },
+    {
+      "name": "Spirit make ArtFr0st available for transfer",
+      "link": "/news/37820/spirit-make-artfr0st-available-for-transfer"
+    },
+    {
+      "name": "Eternal Fire, 9 Pandas qualify for PARI Please playoffs",
+      "link": "/news/37533/eternal-fire-9-pandas-qualify-for-pari-please-playoffs"
+    },
+    {
+      "name": "BetBoom upset by 9 Pandas as day one of PARI Please concludes",
+      "link": "/news/37527/betboom-upset-by-9-pandas-as-day-one-of-pari-please-concludes"
+    },
+    {
+      "name": "BLAST Fall Final Fantasy live with 5 debuting teams",
+      "link": "/news/37520/blast-fall-final-fantasy-live-with-5-debuting-teams"
+    },
+    {
+      "name": "PARI announce new Belgrade event",
+      "link": "/news/37510/pari-announce-new-belgrade-event"
+    },
+    {
+      "name": "Krad returns to FORZE, gokushima takes El1an's place in starting five**",
+      "link": "/news/37385/krad-returns-to-forze-gokushima-takes-el1ans-place-in-starting-five"
+    },
+    {
+      "name": "Favorites falter in ESL's first CS2 qualifier",
+      "link": "/news/37198/favorites-falter-in-esls-first-cs2-qualifier"
+    },
+    {
+      "name": "1WIN, BNE among teams to reach RO16 of first CS2 open qualifier",
+      "link": "/news/37192/1win-bne-among-teams-to-reach-ro16-of-first-cs2-open-qualifier"
+    },
+    {
+      "name": "Jerry returns to action with PARIVISION",
+      "link": "/news/37089/jerry-returns-to-action-with-parivision"
+    }
+  ]
+}

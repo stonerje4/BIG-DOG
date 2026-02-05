@@ -1,0 +1,117 @@
+{
+  "id": 12914,
+  "name": "Qiang",
+  "logo": "https://img-cdn.hltv.org/teamlogo/HSEDjBp0zgGPWwDai8vtsZ.png?ixlib=java-2.1.0&w=50&s=50c26a2769189e34716913cb11a12c1b",
+  "country": {
+    "name": "Europe",
+    "code": "EU"
+  },
+  "rank": 62,
+  "players": [
+    {
+      "name": "Aaron",
+      "id": 13317,
+      "timeOnTeam": "16 days",
+      "mapsPlayed": 9,
+      "type": "Starter"
+    },
+    {
+      "name": "Bibu",
+      "id": 18163,
+      "timeOnTeam": "16 days",
+      "mapsPlayed": 9,
+      "type": "Starter"
+    },
+    {
+      "name": "DGL",
+      "id": 20289,
+      "timeOnTeam": "16 days",
+      "mapsPlayed": 9,
+      "type": "Starter"
+    },
+    {
+      "name": "kory",
+      "id": 16495,
+      "timeOnTeam": "16 days",
+      "mapsPlayed": 9,
+      "type": "Starter"
+    },
+    {
+      "name": "Porya",
+      "id": 17293,
+      "timeOnTeam": "16 days",
+      "mapsPlayed": 9,
+      "type": "Starter"
+    },
+    {
+      "id": 2799,
+      "name": "bubble",
+      "timeOnTeam": "16 days",
+      "mapsPlayed": 9,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    52,
+    53,
+    52,
+    44,
+    41,
+    41,
+    41,
+    43,
+    39,
+    35,
+    34,
+    41,
+    46,
+    45,
+    51,
+    55,
+    60,
+    90,
+    101,
+    94,
+    89,
+    111,
+    97,
+    53,
+    40,
+    38,
+    34,
+    36,
+    40,
+    38,
+    38,
+    38,
+    36,
+    36,
+    36,
+    45,
+    43,
+    49,
+    62
+  ],
+  "news": [
+    {
+      "name": "ENCE and TSM in trouble as EU RMR CQ day 1 reaches end",
+      "link": "/news/39675/ence-and-tsm-in-trouble-as-eu-rmr-cq-day-1-reaches-end"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    }
+  ]
+}

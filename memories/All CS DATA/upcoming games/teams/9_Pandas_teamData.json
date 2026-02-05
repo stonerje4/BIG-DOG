@@ -1,0 +1,633 @@
+{
+  "id": 11883,
+  "name": "9 Pandas",
+  "logo": "https://img-cdn.hltv.org/teamlogo/u4ZlTBpqD-bXOZRqxYY385.png?ixlib=java-2.1.0&w=50&s=38f37be55f5116fd1b09664a7547042d",
+  "twitter": "https://www.twitter.com/9pesports",
+  "country": {
+    "name": "Russia",
+    "code": "RU"
+  },
+  "rank": 42,
+  "players": [
+    {
+      "name": "d1Ledez",
+      "id": 20357,
+      "timeOnTeam": "2 years2 months",
+      "mapsPlayed": 507,
+      "type": "Starter"
+    },
+    {
+      "name": "glowiing",
+      "id": 17508,
+      "timeOnTeam": "1 year4 months",
+      "mapsPlayed": 447,
+      "type": "Starter"
+    },
+    {
+      "name": "iDISBALANCE",
+      "id": 14273,
+      "timeOnTeam": "1 year4 months",
+      "mapsPlayed": 447,
+      "type": "Starter"
+    },
+    {
+      "name": "shalfey",
+      "id": 17011,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 55,
+      "type": "Starter"
+    },
+    {
+      "name": "r3salt",
+      "id": 20709,
+      "timeOnTeam": "5 days",
+      "mapsPlayed": 8,
+      "type": "Starter"
+    },
+    {
+      "name": "seized",
+      "id": 3347,
+      "timeOnTeam": "2 years1 month",
+      "mapsPlayed": 448,
+      "type": "Benched"
+    },
+    {
+      "id": 1084,
+      "name": "Fierce",
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 55,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    91,
+    80,
+    72,
+    72,
+    70,
+    63,
+    61,
+    58,
+    52,
+    52,
+    43,
+    41,
+    39,
+    41,
+    38,
+    42,
+    42,
+    45,
+    42,
+    32,
+    35,
+    37,
+    38,
+    36,
+    40,
+    37,
+    42,
+    48,
+    48,
+    44,
+    39,
+    20,
+    21,
+    21,
+    20,
+    21,
+    21,
+    21,
+    21,
+    21,
+    22,
+    22,
+    24,
+    26,
+    28,
+    22,
+    20,
+    20,
+    21,
+    24,
+    23,
+    21,
+    29,
+    37,
+    42,
+    40,
+    38,
+    37,
+    36,
+    46,
+    44,
+    45,
+    46,
+    46,
+    45,
+    45,
+    45,
+    44,
+    41,
+    38,
+    42
+  ],
+  "news": [
+    {
+      "name": "SAW, Cloud9, SINNERS and Sangal qualify for Europe RMRs",
+      "link": "/news/39681/saw-cloud9-sinners-and-sangal-qualify-for-europe-rmrs"
+    },
+    {
+      "name": "Dramatic r3salt-clax swap finalized moments before 9 Pandas' RMR qualifier campaign",
+      "link": "/news/39674/dramatic-r3salt-clax-swap-finalized-moments-before-9-pandas-rmr-qualifier-campaign"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "FISSURE announce BB Dacha Belgrade S2 Play-in groups",
+      "link": "/news/39655/fissure-announce-bb-dacha-belgrade-s2-play-in-groups"
+    },
+    {
+      "name": "BetBoom Dacha Belgrade S2 team list finalized",
+      "link": "/news/39643/betboom-dacha-belgrade-s2-team-list-finalized"
+    },
+    {
+      "name": "Aurora and 9 Pandas trade r3salt and clax",
+      "link": "/news/39639/aurora-and-9-pandas-trade-r3salt-and-clax"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Metizport to BLAST Showdown as Johnny Speeds suffer another narrow miss",
+      "link": "/news/39551/metizport-to-blast-showdown-as-johnny-speeds-suffer-another-narrow-miss"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "9 Pandas qualify for BetBoom Dacha Belgrade Play-In",
+      "link": "/news/39525/9-pandas-qualify-for-betboom-dacha-belgrade-play-in"
+    },
+    {
+      "name": "ash interview: Hardship after Paris Major and GamerLegion's bet on youth in latest overhaul",
+      "link": "/news/39352/ash-interview-hardship-after-paris-major-and-gamerlegions-bet-on-youth-in-latest-overhaul"
+    },
+    {
+      "name": "GamerLegion bid farewell to acoR",
+      "link": "/news/39323/gamerlegion-bid-farewell-to-acor"
+    },
+    {
+      "name": "Into the Breach announce Keoz signing",
+      "link": "/news/39256/into-the-breach-announce-keoz-signing"
+    },
+    {
+      "name": "Sangal complete heroic lower bracket run to qualify for EPL S20",
+      "link": "/news/39191/sangal-complete-heroic-lower-bracket-run-to-qualify-for-epl-s20"
+    },
+    {
+      "name": "9 Pandas add shalfey and Fierce",
+      "link": "/news/39146/9-pandas-add-shalfey-and-fierce"
+    },
+    {
+      "name": "seized benched by 9 Pandas",
+      "link": "/news/39143/seized-benched-by-9-pandas"
+    },
+    {
+      "name": "Xoma named new Virtus.pro coach",
+      "link": "/news/39142/xoma-named-new-virtuspro-coach"
+    },
+    {
+      "name": "Sangal steal RES title from Zero Tenacity",
+      "link": "/news/39053/sangal-steal-res-title-from-zero-tenacity"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "EPL S19 playoffs fantasy padding explained",
+      "link": "/news/38926/epl-s19-playoffs-fantasy-padding-explained"
+    },
+    {
+      "name": "BetBoom among invites to CCT Series 2 playoffs",
+      "link": "/news/38924/betboom-among-invites-to-cct-series-2-playoffs"
+    },
+    {
+      "name": "fnatic, OG & more to play in CCT Series 1 playoffs",
+      "link": "/news/38876/fnatic-og-more-to-play-in-cct-series-1-playoffs"
+    },
+    {
+      "name": "Falcons, HEROIC miss out on Esports World Cup as BetBoom, Sashi pass open qualifiers",
+      "link": "/news/38806/falcons-heroic-miss-out-on-esports-world-cup-as-betboom-sashi-pass-open-qualifiers"
+    },
+    {
+      "name": "Aurora qualify for BetBoom Dacha Belgrade",
+      "link": "/news/38764/aurora-qualify-for-betboom-dacha-belgrade"
+    },
+    {
+      "name": "Belgrade to host $500,000 BetBoom Dacha event",
+      "link": "/news/38665/belgrade-to-host-500000-betboom-dacha-event"
+    },
+    {
+      "name": "GamerLegion announce Keoz benching",
+      "link": "/news/38639/gamerlegion-announce-keoz-benching"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "CSGOEmpire announces $50,000 online tournament",
+      "link": "/news/38624/csgoempire-announces-50000-online-tournament"
+    },
+    {
+      "name": "rain: \"I feel some nerves\"",
+      "link": "/news/38591/rain-i-feel-some-nerves"
+    },
+    {
+      "name": "Valve release Copenhagen Major stickers",
+      "link": "/news/38494/valve-release-copenhagen-major-stickers"
+    },
+    {
+      "name": "volt: \"When it came to the BO3s, our map pool lacked a lot\"",
+      "link": "/news/38549/volt-when-it-came-to-the-bo3s-our-map-pool-lacked-a-lot"
+    },
+    {
+      "name": "svyat: \"ICY's really good individually but makes a lot of mistakes\"",
+      "link": "/news/38522/svyat-icys-really-good-individually-but-makes-a-lot-of-mistakes"
+    },
+    {
+      "name": "Keoz on Major invite: \"I was chilling with my girlfriend in Dubai getting a bubble tea\"",
+      "link": "/news/38518/keoz-on-major-invite-i-was-chilling-with-my-girlfriend-in-dubai-getting-a-bubble-tea"
+    },
+    {
+      "name": "Heroic, GamerLegion join 1-0 pool in Copenhagen",
+      "link": "/news/38504/heroic-gamerlegion-join-1-0-pool-in-copenhagen"
+    },
+    {
+      "name": "From Paris to Copenhagen, what's changed?",
+      "link": "/news/38487/from-paris-to-copenhagen-whats-changed"
+    },
+    {
+      "name": "Official: GamerLegion replace 9 Pandas at Copenhagen Major",
+      "link": "/news/38493/official-gamerlegion-replace-9-pandas-at-copenhagen-major"
+    },
+    {
+      "name": "Sources: 9 Pandas at risk of missing Copenhagen Major; GamerLegion on standby",
+      "link": "/news/38491/sources-9-pandas-at-risk-of-missing-copenhagen-major-gamerlegion-on-standby"
+    },
+    {
+      "name": "Visualized: All 24 teams at PGL Major Copenhagen",
+      "link": "/news/38488/visualized-all-24-teams-at-pgl-major-copenhagen"
+    },
+    {
+      "name": "PGL Major Copenhagen teams, format, schedule, prizes, talent",
+      "link": "/news/38486/pgl-major-copenhagen-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "How Portugal went from Antwerp heartbreak to fielding seven players at a Major",
+      "link": "/news/38481/how-portugal-went-from-antwerp-heartbreak-to-fielding-seven-players-at-a-major"
+    },
+    {
+      "name": "glowiing in his 30s: Who is 9 Pandas' star rifler?",
+      "link": "/news/38469/glowiing-in-his-30s-who-is-9-pandas-star-rifler"
+    },
+    {
+      "name": "Meet PGL Copenhagen Major's 34 rookies",
+      "link": "/news/38463/meet-pgl-copenhagen-majors-34-rookies"
+    },
+    {
+      "name": "Infographic: 10 things to know about PGL Major Copenhagen",
+      "link": "/news/38461/infographic-10-things-to-know-about-pgl-major-copenhagen"
+    },
+    {
+      "name": "Team ranking: February 2024",
+      "link": "/news/38426/team-ranking-february-2024"
+    },
+    {
+      "name": "PGL Major Copenhagen attendees finalized",
+      "link": "/news/38424/pgl-major-copenhagen-attendees-finalized"
+    },
+    {
+      "name": "Aurora qualify for ESL Challenger Melbourne",
+      "link": "/news/38388/aurora-qualify-for-esl-challenger-melbourne"
+    },
+    {
+      "name": "When pressure meets mismatched roles and a lack of leadership, Astralis' RMR is the result",
+      "link": "/news/38366/when-pressure-meets-mismatched-roles-and-a-lack-of-leadership-astralis-rmr-is-the-result"
+    },
+    {
+      "name": "Astralis bench blameF after RMR fiasco",
+      "link": "/news/38363/astralis-bench-blamef-after-rmr-fiasco"
+    },
+    {
+      "name": "TheMongolz crush Lynn Vision to qualify for PGL Major Copenhagen",
+      "link": "/news/38361/themongolz-crush-lynn-vision-to-qualify-for-pgl-major-copenhagen"
+    },
+    {
+      "name": "Jumpy named new Sangal coach",
+      "link": "/news/38349/jumpy-named-new-sangal-coach"
+    },
+    {
+      "name": "seized on Major return: \"In other teams I doubted it, but with this team I believed\"",
+      "link": "/news/38339/seized-on-major-return-in-other-teams-i-doubted-it-but-with-this-team-i-believed"
+    },
+    {
+      "name": "30-year-old glowiing shines to secure 9 Pandas Major berth",
+      "link": "/news/38338/30-year-old-glowiing-shines-to-secure-9-pandas-major-berth"
+    },
+    {
+      "name": "GamerLegion through to LCQ final over Guild Eagles",
+      "link": "/news/38335/gamerlegion-through-to-lcq-final-over-guild-eagles"
+    },
+    {
+      "name": "Community reacts: Astralis miss out on PGL Major Copenhagen",
+      "link": "/news/38331/community-reacts-astralis-miss-out-on-pgl-major-copenhagen"
+    },
+    {
+      "name": "TSM finalize roster with poizon and KWERTZZ",
+      "link": "/news/38327/tsm-finalize-roster-with-poizon-and-kwertzz"
+    },
+    {
+      "name": "Guild Eagles eliminate BetBoom from last chance qualifier",
+      "link": "/news/38325/guild-eagles-eliminate-betboom-from-last-chance-qualifier"
+    },
+    {
+      "name": "Astralis' dismal RMR run ended by 9 Pandas",
+      "link": "/news/38323/astralis-dismal-rmr-run-ended-by-9-pandas"
+    },
+    {
+      "name": "Six teams fight for one Major spot in EU LCQ",
+      "link": "/news/38319/six-teams-fight-for-one-major-spot-in-eu-lcq"
+    },
+    {
+      "name": "ECSTATIC book spot at home Major",
+      "link": "/news/38315/ecstatic-book-spot-at-home-major"
+    },
+    {
+      "name": "ENCE vs Astralis headlines Europe RMR round 5",
+      "link": "/news/38308/ence-vs-astralis-headlines-europe-rmr-round-5"
+    },
+    {
+      "name": "PGL Major Copenhagen Europe RMR B teams, format, schedule, prizes, talent",
+      "link": "/news/38259/pgl-major-copenhagen-europe-rmr-b-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "SAW stomp fnatic en route to PGL Major",
+      "link": "/news/38252/saw-stomp-fnatic-en-route-to-pgl-major"
+    },
+    {
+      "name": "Krad: \"Through all the RMR we felt so shaky\"",
+      "link": "/news/38251/krad-through-all-the-rmr-we-felt-so-shaky"
+    },
+    {
+      "name": "AMKAL book PGL Major ticket after 9 Pandas win",
+      "link": "/news/38250/amkal-book-pgl-major-ticket-after-9-pandas-win"
+    },
+    {
+      "name": "ropz: \"RMRs have more pressure than the Major\"",
+      "link": "/news/38246/ropz-rmrs-have-more-pressure-than-the-major"
+    },
+    {
+      "name": "Round 5 matchups set at Europe RMR A",
+      "link": "/news/38243/round-5-matchups-set-at-europe-rmr-a"
+    },
+    {
+      "name": "9 Pandas oust 3DMAX from Europe RMR",
+      "link": "/news/38240/9-pandas-oust-3dmax-from-europe-rmr"
+    },
+    {
+      "name": "mopoz on rebuilding: \"If I'm here, you can believe [in us]\"",
+      "link": "/news/38238/mopoz-on-rebuilding-if-im-here-you-can-believe-in-us"
+    },
+    {
+      "name": "FaZe qualify for the Major in Copenhagen",
+      "link": "/news/38239/faze-qualify-for-the-major-in-copenhagen"
+    },
+    {
+      "name": "NIP crash out of Europe RMR after SAW stomp",
+      "link": "/news/38222/nip-crash-out-of-europe-rmr-after-saw-stomp"
+    },
+    {
+      "name": "Eternal Fire, KOI enter 2-1 pool in Bucharest",
+      "link": "/news/38219/eternal-fire-koi-enter-2-1-pool-in-bucharest"
+    },
+    {
+      "name": "FaZe-G2, NAVI-VP headline Europe RMR A day two",
+      "link": "/news/38215/faze-g2-navi-vp-headline-europe-rmr-a-day-two"
+    },
+    {
+      "name": "seized: \"It's really bad that we are playing a qualifier for the first CS2 Major on bad PCs\"",
+      "link": "/news/38210/seized-its-really-bad-that-we-are-playing-a-qualifier-for-the-first-cs2-major-on-bad-pcs"
+    },
+    {
+      "name": "9 Pandas, BetBoom, AMKAL move on to 1-1 pool",
+      "link": "/news/38209/9-pandas-betboom-amkal-move-on-to-1-1-pool"
+    },
+    {
+      "name": "FaZe, VP open EU RMR A with convincing wins",
+      "link": "/news/38205/faze-vp-open-eu-rmr-a-with-convincing-wins"
+    },
+    {
+      "name": "Europe RMR A fantasy open; poll on donk’s price for RMR B",
+      "link": "/news/38192/europe-rmr-a-fantasy-open-poll-on-donks-price-for-rmr-b"
+    },
+    {
+      "name": "PGL Major Copenhagen Europe RMR A teams, format, schedule, prizes, talent",
+      "link": "/news/38191/pgl-major-copenhagen-europe-rmr-a-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "PGL CS2 Europe RMR A opening round schedule revealed",
+      "link": "/news/38155/pgl-cs2-europe-rmr-a-opening-round-schedule-revealed"
+    },
+    {
+      "name": "Espionage, Nemiga clinch final IEM Chengdu EU closed qualifier spots",
+      "link": "/news/38080/espionage-nemiga-clinch-final-iem-chengdu-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "PGL unveils EU RMRs team distribution",
+      "link": "/news/38014/pgl-unveils-eu-rmrs-team-distribution"
+    },
+    {
+      "name": "EU RMR team list set as Preasy, 3DMAX clinch final slots",
+      "link": "/news/38010/eu-rmr-team-list-set-as-preasy-3dmax-clinch-final-slots"
+    },
+    {
+      "name": "Five EU RMR spots remain as closed qualifiers reach end",
+      "link": "/news/37999/five-eu-rmr-spots-remain-as-closed-qualifiers-reach-end"
+    },
+    {
+      "name": "Spirit, Astralis among slew of squads to move on to EU RMRs",
+      "link": "/news/37997/spirit-astralis-among-slew-of-squads-to-move-on-to-eu-rmrs"
+    },
+    {
+      "name": "PGL Copenhagen EU Closed Qualifiers team list finalized*",
+      "link": "/news/37971/pgl-copenhagen-eu-closed-qualifiers-team-list-finalized"
+    },
+    {
+      "name": "PGL confirm invites for PGL CS2 Major Copenhagen closed qualifiers",
+      "link": "/news/37862/pgl-confirm-invites-for-pgl-cs2-major-copenhagen-closed-qualifiers"
+    },
+    {
+      "name": "Initial invites for PGL CS2 Major Copenhagen closed qualifiers revealed",
+      "link": "/news/37818/initial-invites-for-pgl-cs2-major-copenhagen-closed-qualifiers-revealed"
+    },
+    {
+      "name": "G2 eliminated from CCT Online Finals 5",
+      "link": "/news/37698/g2-eliminated-from-cct-online-finals-5"
+    },
+    {
+      "name": "G2 battered by Aurora in CCT Online Finals 5",
+      "link": "/news/37691/g2-battered-by-aurora-in-cct-online-finals-5"
+    },
+    {
+      "name": "Team ranking: November 2023",
+      "link": "/news/37678/team-ranking-november-2023"
+    },
+    {
+      "name": "tomiko joins Into the Breach on loan",
+      "link": "/news/37623/tomiko-joins-into-the-breach-on-loan"
+    },
+    {
+      "name": "nexa to debut for G2 in CCT Online Finals 5",
+      "link": "/news/37585/nexa-to-debut-for-g2-in-cct-online-finals-5"
+    },
+    {
+      "name": "seized: \"LANs always charged me\"",
+      "link": "/news/37550/seized-lans-always-charged-me"
+    },
+    {
+      "name": "9 Pandas beat Eternal Fire to win PARI Please",
+      "link": "/news/37547/9-pandas-beat-eternal-fire-to-win-pari-please"
+    },
+    {
+      "name": "9 Pandas, Eternal Fire to face in PARI Please final",
+      "link": "/news/37544/9-pandas-eternal-fire-to-face-in-pari-please-final"
+    },
+    {
+      "name": "MIBR, FURIA book final PARI Please playoff spots",
+      "link": "/news/37538/mibr-furia-book-final-pari-please-playoff-spots"
+    },
+    {
+      "name": "Eternal Fire, 9 Pandas qualify for PARI Please playoffs",
+      "link": "/news/37533/eternal-fire-9-pandas-qualify-for-pari-please-playoffs"
+    },
+    {
+      "name": "BetBoom upset by 9 Pandas as day one of PARI Please concludes",
+      "link": "/news/37527/betboom-upset-by-9-pandas-as-day-one-of-pari-please-concludes"
+    },
+    {
+      "name": "BLAST Fall Final Fantasy live with 5 debuting teams",
+      "link": "/news/37520/blast-fall-final-fantasy-live-with-5-debuting-teams"
+    },
+    {
+      "name": "PARI announce new Belgrade event",
+      "link": "/news/37510/pari-announce-new-belgrade-event"
+    },
+    {
+      "name": "500 revamp roster",
+      "link": "/news/37449/500-revamp-roster"
+    },
+    {
+      "name": "69% of players going double FaZe in CS Asia Championships fantasy",
+      "link": "/news/37440/69-of-players-going-double-faze-in-cs-asia-championships-fantasy"
+    },
+    {
+      "name": "1WIN clinch CCT East Europe Series 3 title",
+      "link": "/news/37356/1win-clinch-cct-east-europe-series-3-title"
+    },
+    {
+      "name": "BIG beat Spirit to win CCT North Europe Series 8",
+      "link": "/news/37329/big-beat-spirit-to-win-cct-north-europe-series-8"
+    },
+    {
+      "name": "innersh1ne joins BetBoom",
+      "link": "/news/37204/innersh1ne-joins-betboom"
+    },
+    {
+      "name": "innersh1ne set to depart Aurora*",
+      "link": "/news/37131/innersh1ne-set-to-depart-aurora"
+    },
+    {
+      "name": "FURIA among invites for Pinnacle Cup VI",
+      "link": "/news/37107/furia-among-invites-for-pinnacle-cup-vi"
+    },
+    {
+      "name": "EPL Group C: Three facts and quotes from each team",
+      "link": "/news/37031/epl-group-c-three-facts-and-quotes-from-each-team"
+    },
+    {
+      "name": "00NATION claim Pinnacle Cup V title over FURIA",
+      "link": "/news/36937/00nation-claim-pinnacle-cup-v-title-over-furia"
+    },
+    {
+      "name": "PARI Dunav Party reaches playoffs",
+      "link": "/news/36936/pari-dunav-party-reaches-playoffs"
+    },
+    {
+      "name": "seized: \"I'll use [CS2] as motivation and I feel like it will help me a lot\"",
+      "link": "/news/36935/seized-ill-use-cs2-as-motivation-and-i-feel-like-it-will-help-me-a-lot"
+    },
+    {
+      "name": "flamie: \"I want to come back and I think that I still have something to show\"",
+      "link": "/news/36927/flamie-i-want-to-come-back-and-i-think-that-i-still-have-something-to-show"
+    },
+    {
+      "name": "innersh1ne on joining Aurora: \"In terms of team structure, they are similar to FaZe\"",
+      "link": "/news/36925/innersh1ne-on-joining-aurora-in-terms-of-team-structure-they-are-similar-to-faze"
+    },
+    {
+      "name": "PARI Dunav Party among Fantasy games about to start",
+      "link": "/news/36917/pari-dunav-party-among-fantasy-games-about-to-start"
+    },
+    {
+      "name": "Space complete underdog run to win CCT East Europe Series 1",
+      "link": "/news/36911/space-complete-underdog-run-to-win-cct-east-europe-series-1"
+    },
+    {
+      "name": "00NATION confirms signing of roster featuring syrsoN, JDC",
+      "link": "/news/36880/00nation-confirms-signing-of-roster-featuring-syrson-jdc"
+    },
+    {
+      "name": "Fantasy games for Gamers8, CCT Central Europe 7 Playoffs open to play",
+      "link": "/news/36860/fantasy-games-for-gamers8-cct-central-europe-7-playoffs-open-to-play"
+    },
+    {
+      "name": "BetBoom, Victory Zigzag secure IEM Sydney closed qualifier spots; FURIA, Spirit lose out",
+      "link": "/news/36854/betboom-victory-zigzag-secure-iem-sydney-closed-qualifier-spots-furia-spirit-lose-out"
+    },
+    {
+      "name": "FURIA, BIG among teams to make IEM Sydney EU open qualifier 1 Ro16",
+      "link": "/news/36850/furia-big-among-teams-to-make-iem-sydney-eu-open-qualifier-1-ro16"
+    },
+    {
+      "name": "PARI Dunav Party LAN announced featuring Virtus.pro",
+      "link": "/news/36846/pari-dunav-party-lan-announced-featuring-virtuspro"
+    },
+    {
+      "name": "NIP, GODSENT secure final IEM Dallas Europe closed qualifier spots",
+      "link": "/news/35881/nip-godsent-secure-final-iem-dallas-europe-closed-qualifier-spots"
+    },
+    {
+      "name": "Astralis, sYnck pass first IEM Dallas open qualifier",
+      "link": "/news/35850/astralis-synck-pass-first-iem-dallas-open-qualifier"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "Apeks and Copenhagen Flames out of IEM Road to Rio Open Qualifier 3",
+      "link": "/news/34462/apeks-and-copenhagen-flames-out-of-iem-road-to-rio-open-qualifier-3"
+    }
+  ]
+}

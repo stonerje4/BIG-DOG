@@ -1,0 +1,257 @@
+{
+  "id": 12642,
+  "name": "Rebels",
+  "logo": "https://img-cdn.hltv.org/teamlogo/vfupmnriFumqC8u48wFIdm.png?ixlib=java-2.1.0&w=50&s=f88ee3468bbd8661c4d9e40b2eddda29",
+  "twitter": "https://www.twitter.com/i/user/1439211891197415428",
+  "country": {
+    "name": "Poland",
+    "code": "PL"
+  },
+  "rank": 49,
+  "players": [
+    {
+      "name": "casey",
+      "id": 20349,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 135,
+      "type": "Starter"
+    },
+    {
+      "name": "Flayy",
+      "id": 21715,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 135,
+      "type": "Starter"
+    },
+    {
+      "name": "kisserek",
+      "id": 23295,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 135,
+      "type": "Starter"
+    },
+    {
+      "name": "olimp",
+      "id": 21263,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 135,
+      "type": "Starter"
+    },
+    {
+      "name": "innocent",
+      "id": 3669,
+      "timeOnTeam": "4 months",
+      "mapsPlayed": 100,
+      "type": "Starter"
+    },
+    {
+      "id": 973,
+      "name": "SZPERO",
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 133,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    91,
+    85,
+    95,
+    96,
+    93,
+    93,
+    110,
+    113,
+    118,
+    27,
+    25,
+    29,
+    31,
+    31,
+    34,
+    34,
+    34,
+    42,
+    42,
+    44,
+    43,
+    41,
+    44,
+    43,
+    41,
+    41,
+    44,
+    46,
+    47,
+    47,
+    47,
+    46,
+    46,
+    46,
+    43,
+    42,
+    47,
+    49
+  ],
+  "news": [
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "fnatic, OG advance to IEM Rio EU closed qualifier",
+      "link": "/news/39629/fnatic-og-advance-to-iem-rio-eu-closed-qualifier"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "MIBR win ESL Challenger Melbourne, qualify for ESL Pro League Season 20",
+      "link": "/news/38866/mibr-win-esl-challenger-melbourne-qualify-for-esl-pro-league-season-20"
+    },
+    {
+      "name": "Aurora, MIBR qualify for ESL Challenger Melbourne playoffs",
+      "link": "/news/38861/aurora-mibr-qualify-for-esl-challenger-melbourne-playoffs"
+    },
+    {
+      "name": "Apeks, Rebels through to playoffs in Melbourne",
+      "link": "/news/38851/apeks-rebels-through-to-playoffs-in-melbourne"
+    },
+    {
+      "name": "Newhappy dispute Melbourne replacement, ESL responds",
+      "link": "/news/38811/newhappy-dispute-melbourne-replacement-esl-responds"
+    },
+    {
+      "name": "Media: M80 target s1n as new IGL",
+      "link": "/news/38621/media-m80-target-s1n-as-new-igl"
+    },
+    {
+      "name": "Rebels sign innocent on trial",
+      "link": "/news/38617/rebels-sign-innocent-on-trial"
+    },
+    {
+      "name": "fnatic claim RES Series 1 title over BLEED",
+      "link": "/news/38438/fnatic-claim-res-series-1-title-over-bleed"
+    },
+    {
+      "name": "Aurora qualify for ESL Challenger Melbourne",
+      "link": "/news/38388/aurora-qualify-for-esl-challenger-melbourne"
+    },
+    {
+      "name": "Party Astronauts qualify for ESL Challenger Melbourne",
+      "link": "/news/38297/party-astronauts-qualify-for-esl-challenger-melbourne"
+    },
+    {
+      "name": "ESL Challenger Melbourne invites revealed",
+      "link": "/news/38292/esl-challenger-melbourne-invites-revealed"
+    },
+    {
+      "name": "SZPERO on Rebels run: \"We wanted to prove we are capable of playing a good game on LAN\"",
+      "link": "/news/38199/szpero-on-rebels-run-we-wanted-to-prove-we-are-capable-of-playing-a-good-game-on-lan"
+    },
+    {
+      "name": "nawrot departs 9INE",
+      "link": "/news/38200/nawrot-departs-9ine"
+    },
+    {
+      "name": "The EVPs and Best Five of IEM Katowice",
+      "link": "/news/38196/the-evps-and-best-five-of-iem-katowice"
+    },
+    {
+      "name": "From foes to friends to foes again: TaZ and NEO meet in Katowice playoffs",
+      "link": "/news/38168/from-foes-to-friends-to-foes-again-taz-and-neo-meet-in-katowice-playoffs"
+    },
+    {
+      "name": "frozen: \"With the positions I took over in FaZe, it's in my hands how I'm going to perform\"",
+      "link": "/news/38164/frozen-with-the-positions-i-took-over-in-faze-its-in-my-hands-how-im-going-to-perform"
+    },
+    {
+      "name": "SunPayus: \"No one expected us to qualify [for the playoffs], even we didn't expect it\"",
+      "link": "/news/38156/sunpayus-no-one-expected-us-to-qualify-for-the-playoffs-even-we-didnt-expect-it"
+    },
+    {
+      "name": "FaZe take on G2 as IEM Katowice reaches playoffs",
+      "link": "/news/38152/faze-take-on-g2-as-iem-katowice-reaches-playoffs"
+    },
+    {
+      "name": "Falcons make the Spodek at expense of NAVI",
+      "link": "/news/38147/falcons-make-the-spodek-at-expense-of-navi"
+    },
+    {
+      "name": "Falcons overcome Rebels to stay alive at IEM",
+      "link": "/news/38129/falcons-overcome-rebels-to-stay-alive-at-iem"
+    },
+    {
+      "name": "Spirit thrash Complexity to reach Spodek",
+      "link": "/news/38126/spirit-thrash-complexity-to-reach-spodek"
+    },
+    {
+      "name": "FaZe move past Rebels 2-0 in Katowice",
+      "link": "/news/38116/faze-move-past-rebels-2-0-in-katowice"
+    },
+    {
+      "name": "Eternal Fire outclass Falcons with ease",
+      "link": "/news/38114/eternal-fire-outclass-falcons-with-ease"
+    },
+    {
+      "name": "IEM Katowice Group Stage Fantasy set with Play-in teams",
+      "link": "/news/38108/iem-katowice-group-stage-fantasy-set-with-play-in-teams"
+    },
+    {
+      "name": "NAVI vs Spirit headlines first round of IEM Katowice group stage",
+      "link": "/news/38109/navi-vs-spirit-headlines-first-round-of-iem-katowice-group-stage"
+    },
+    {
+      "name": "Rebels beat M80 to qualify for IEM Katowice group stage",
+      "link": "/news/38106/rebels-beat-m80-to-qualify-for-iem-katowice-group-stage"
+    },
+    {
+      "name": "ENCE qualify for IEM Katowice group stage over TheMongolz",
+      "link": "/news/38104/ence-qualify-for-iem-katowice-group-stage-over-themongolz"
+    },
+    {
+      "name": "Cloud9 send Virtus.pro packing to enter IEM Katowice group stage",
+      "link": "/news/38103/cloud9-send-virtuspro-packing-to-enter-iem-katowice-group-stage"
+    },
+    {
+      "name": "M80 eliminate Rooster to set up Rebels match for group stage",
+      "link": "/news/38095/m80-eliminate-rooster-to-set-up-rebels-match-for-group-stage"
+    },
+    {
+      "name": "Eternal Fire trounce Rebels to book IEM Katowice group stage spot",
+      "link": "/news/38087/eternal-fire-trounce-rebels-to-book-iem-katowice-group-stage-spot"
+    },
+    {
+      "name": "Rebels stun Cloud9 in IEM Katowice Play-In",
+      "link": "/news/38083/rebels-stun-cloud9-in-iem-katowice-play-in"
+    },
+    {
+      "name": "IEM Katowice's Play-in and Group Stage fantasy games are live",
+      "link": "/news/38077/iem-katowices-play-in-and-group-stage-fantasy-games-are-live"
+    },
+    {
+      "name": "IEM Katowice teams, format, schedule, prizes, talent",
+      "link": "/news/38076/iem-katowice-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "SZPERO joins Rebels as head coach",
+      "link": "/news/38018/szpero-joins-rebels-as-head-coach"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    }
+  ]
+}

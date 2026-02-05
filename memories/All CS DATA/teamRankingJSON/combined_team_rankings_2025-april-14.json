@@ -1,0 +1,2542 @@
+[
+  {
+    "points": 1000,
+    "place": 1,
+    "team": {
+      "name": "Vitality",
+      "id": 9565
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 860,
+    "place": 2,
+    "team": {
+      "name": "Spirit",
+      "id": 7020
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 656,
+    "place": 3,
+    "team": {
+      "name": "MOUZ",
+      "id": 4494
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 551,
+    "place": 4,
+    "team": {
+      "name": "Aurora",
+      "id": 11861
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 542,
+    "place": 5,
+    "team": {
+      "name": "Natus Vincere",
+      "id": 4608
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 415,
+    "place": 6,
+    "team": {
+      "name": "The MongolZ",
+      "id": 6248
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 300,
+    "place": 7,
+    "team": {
+      "name": "FaZe",
+      "id": 6667
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 264,
+    "place": 8,
+    "team": {
+      "name": "Falcons",
+      "id": 11283
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 233,
+    "place": 9,
+    "team": {
+      "name": "Virtus.pro",
+      "id": 5378
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 200,
+    "place": 10,
+    "team": {
+      "name": "3DMAX",
+      "id": 4914
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 189,
+    "place": 11,
+    "team": {
+      "name": "GamerLegion",
+      "id": 9928
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 160,
+    "place": 12,
+    "team": {
+      "name": "Astralis",
+      "id": 6665
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 137,
+    "place": 13,
+    "team": {
+      "name": "Complexity",
+      "id": 5005
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 120,
+    "place": 14,
+    "team": {
+      "name": "paiN",
+      "id": 4773
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 108,
+    "place": 15,
+    "team": {
+      "name": "FURIA",
+      "id": 8297
+    },
+    "change": -2,
+    "isNew": false
+  },
+  {
+    "points": 106,
+    "place": 16,
+    "team": {
+      "name": "SAW",
+      "id": 10567
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 82,
+    "place": 17,
+    "team": {
+      "name": "M80",
+      "id": 12376
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 76,
+    "place": 18,
+    "team": {
+      "name": "MIBR",
+      "id": 9215
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 75,
+    "place": 19,
+    "team": {
+      "name": "HEROIC",
+      "id": 7175
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 63,
+    "place": 20,
+    "team": {
+      "name": "TYLOO",
+      "id": 4863
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 60,
+    "place": 21,
+    "team": {
+      "name": "BetBoom",
+      "id": 12394
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 52,
+    "place": 22,
+    "team": {
+      "name": "Betclic",
+      "id": 12916
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 52,
+    "place": 23,
+    "team": {
+      "name": "BIG",
+      "id": 7532
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 45,
+    "place": 24,
+    "team": {
+      "name": "FlyQuest",
+      "id": 12774
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 41,
+    "place": 25,
+    "team": {
+      "name": "Legacy",
+      "id": 12468
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 41,
+    "place": 26,
+    "team": {
+      "name": "Rare Atom",
+      "id": 11514
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 40,
+    "place": 27,
+    "team": {
+      "name": "Nemiga",
+      "id": 7969
+    },
+    "change": -2,
+    "isNew": false
+  },
+  {
+    "points": 39,
+    "place": 28,
+    "team": {
+      "name": "OG",
+      "id": 10503
+    },
+    "change": -2,
+    "isNew": false
+  },
+  {
+    "points": 32,
+    "place": 29,
+    "team": {
+      "name": "Imperial",
+      "id": 9455
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 31,
+    "place": 30,
+    "team": {
+      "name": "Lynn Vision",
+      "id": 8840
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 30,
+    "place": 31,
+    "team": {
+      "name": "B8",
+      "id": 11241
+    },
+    "change": -2,
+    "isNew": false
+  },
+  {
+    "points": 27,
+    "place": 32,
+    "team": {
+      "name": "BC.Game",
+      "id": 12878
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 25,
+    "place": 33,
+    "team": {
+      "name": "NAVI Junior",
+      "id": 10371
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 24,
+    "place": 34,
+    "team": {
+      "name": "NRG",
+      "id": 6673
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 24,
+    "place": 35,
+    "team": {
+      "name": "ENCE",
+      "id": 4869
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 24,
+    "place": 36,
+    "team": {
+      "name": "PARIVISION",
+      "id": 12467
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 23,
+    "place": 37,
+    "team": {
+      "name": "Metizport",
+      "id": 11641
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 23,
+    "place": 38,
+    "team": {
+      "name": "500",
+      "id": 12000
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 23,
+    "place": 39,
+    "team": {
+      "name": "fnatic",
+      "id": 4991
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 22,
+    "place": 40,
+    "team": {
+      "name": "9 Pandas",
+      "id": 11883
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 22,
+    "place": 41,
+    "team": {
+      "name": "The Huns",
+      "id": 12510
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 20,
+    "place": 42,
+    "team": {
+      "name": "SINNERS",
+      "id": 10577
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 20,
+    "place": 43,
+    "team": {
+      "name": "ECSTATIC",
+      "id": 11419
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 19,
+    "place": 44,
+    "team": {
+      "name": "BLUEJAYS",
+      "id": 5347
+    },
+    "change": -6,
+    "isNew": false
+  },
+  {
+    "points": 19,
+    "place": 45,
+    "team": {
+      "name": "Getting Info",
+      "id": 13106
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 18,
+    "place": 46,
+    "team": {
+      "name": "Nouns",
+      "id": 11948
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 18,
+    "place": 47,
+    "team": {
+      "name": "9INE",
+      "id": 10278
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 18,
+    "place": 48,
+    "team": {
+      "name": "Spirit Academy",
+      "id": 7900
+    },
+    "change": -6,
+    "isNew": false
+  },
+  {
+    "points": 18,
+    "place": 49,
+    "team": {
+      "name": "CYBERSHOKE",
+      "id": 12380
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 17,
+    "place": 50,
+    "team": {
+      "name": "Sharks",
+      "id": 8113
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 17,
+    "place": 51,
+    "team": {
+      "name": "TNL",
+      "id": 12833
+    },
+    "change": 18,
+    "isNew": false
+  },
+  {
+    "points": 16,
+    "place": 52,
+    "team": {
+      "name": "Fluxo",
+      "id": 11837
+    },
+    "change": -4,
+    "isNew": false
+  },
+  {
+    "points": 16,
+    "place": 53,
+    "team": {
+      "name": "ECLOT",
+      "id": 7441
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 16,
+    "place": 54,
+    "team": {
+      "name": "Iberian Soul",
+      "id": 13104
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 15,
+    "place": 55,
+    "team": {
+      "name": "ODDIK",
+      "id": 11768
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 15,
+    "place": 56,
+    "team": {
+      "name": "Ninjas in Pyjamas",
+      "id": 4411
+    },
+    "change": -9,
+    "isNew": false
+  },
+  {
+    "points": 15,
+    "place": 57,
+    "team": {
+      "name": "GUN5",
+      "id": 12471
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 14,
+    "place": 58,
+    "team": {
+      "name": "Marsborne",
+      "id": 13124
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 14,
+    "place": 59,
+    "team": {
+      "name": "Zero Tenacity",
+      "id": 11523
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 14,
+    "place": 60,
+    "team": {
+      "name": "HOTU",
+      "id": 11581
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 14,
+    "place": 61,
+    "team": {
+      "name": "Partizan",
+      "id": 11838
+    },
+    "change": -8,
+    "isNew": false
+  },
+  {
+    "points": 14,
+    "place": 62,
+    "team": {
+      "name": "Chinggis Warriors",
+      "id": 12646
+    },
+    "change": -5,
+    "isNew": false
+  },
+  {
+    "points": 13,
+    "place": 63,
+    "team": {
+      "name": "LFO 4",
+      "id": 13219
+    },
+    "change": 9,
+    "isNew": false
+  },
+  {
+    "points": 13,
+    "place": 64,
+    "team": {
+      "name": "Solid",
+      "id": 12233
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 13,
+    "place": 65,
+    "team": {
+      "name": "Leo",
+      "id": 11446
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 12,
+    "place": 66,
+    "team": {
+      "name": "RED Canids",
+      "id": 7176
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 12,
+    "place": 67,
+    "team": {
+      "name": "9z",
+      "id": 9996
+    },
+    "change": -4,
+    "isNew": false
+  },
+  {
+    "points": 12,
+    "place": 68,
+    "team": {
+      "name": "RUSH B",
+      "id": 12559
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 12,
+    "place": 69,
+    "team": {
+      "name": "Fisher College",
+      "id": 12769
+    },
+    "change": 15,
+    "isNew": false
+  },
+  {
+    "points": 11,
+    "place": 70,
+    "team": {
+      "name": "Mythic",
+      "id": 5479
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 11,
+    "place": 71,
+    "team": {
+      "name": "Vagrants",
+      "id": 12611
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 11,
+    "place": 72,
+    "team": {
+      "name": "Sashi",
+      "id": 11712
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 10,
+    "place": 73,
+    "team": {
+      "name": "SemperFi",
+      "id": 12901
+    },
+    "change": -6,
+    "isNew": false
+  },
+  {
+    "points": 10,
+    "place": 74,
+    "team": {
+      "name": "Swingers",
+      "id": 13109
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 10,
+    "place": 75,
+    "team": {
+      "name": "Monte",
+      "id": 11811
+    },
+    "change": -13,
+    "isNew": false
+  },
+  {
+    "points": 10,
+    "place": 76,
+    "team": {
+      "name": "Johnny Speeds",
+      "id": 12604
+    },
+    "change": 32,
+    "isNew": false
+  },
+  {
+    "points": 10,
+    "place": 77,
+    "team": {
+      "name": "Fire Flux",
+      "id": 12960
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 10,
+    "place": 78,
+    "team": {
+      "name": "FAVBET",
+      "id": 12818
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 10,
+    "place": 79,
+    "team": {
+      "name": "AMKAL",
+      "id": 12586
+    },
+    "change": -2,
+    "isNew": false
+  },
+  {
+    "points": 10,
+    "place": 80,
+    "team": {
+      "name": "DogEvil",
+      "id": 13148
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 81,
+    "team": {
+      "name": "Housebets",
+      "id": 12921
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 82,
+    "team": {
+      "name": "Mindfreak",
+      "id": 11668
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 83,
+    "team": {
+      "name": "ex-TALON",
+      "id": 13212
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 84,
+    "team": {
+      "name": "BESTIA",
+      "id": 12144
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 85,
+    "team": {
+      "name": "Flamengo",
+      "id": 12065
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 86,
+    "team": {
+      "name": "Betera",
+      "id": 12431
+    },
+    "change": -2,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 87,
+    "team": {
+      "name": "WildLotus",
+      "id": 13184
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 88,
+    "team": {
+      "name": "JiJieHao",
+      "id": 10245
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 9,
+    "place": 89,
+    "team": {
+      "name": "FengDa",
+      "id": 12899
+    },
+    "change": 15,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 90,
+    "team": {
+      "name": "SUPER EVIL GANG",
+      "id": 13177
+    },
+    "change": 21,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 91,
+    "team": {
+      "name": "Bad News Capybaras",
+      "id": 13112
+    },
+    "change": 14,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 92,
+    "team": {
+      "name": "Party Astronauts",
+      "id": 8038
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 93,
+    "team": {
+      "name": "Take Flyte",
+      "id": 11660
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 94,
+    "team": {
+      "name": "MIGHT",
+      "id": 12483
+    },
+    "change": -5,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 95,
+    "team": {
+      "name": "Nexus",
+      "id": 7187
+    },
+    "change": -13,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 96,
+    "team": {
+      "name": "RUBY",
+      "id": 12694
+    },
+    "change": -10,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 97,
+    "team": {
+      "name": "BASEMENT BOYS",
+      "id": 13181
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 98,
+    "team": {
+      "name": "ARCRED",
+      "id": 10459
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 99,
+    "team": {
+      "name": "Eruption",
+      "id": 12097
+    },
+    "change": -4,
+    "isNew": false
+  },
+  {
+    "points": 8,
+    "place": 100,
+    "team": {
+      "name": "ATOX",
+      "id": 12312
+    },
+    "change": -32,
+    "isNew": false
+  },
+  {
+    "points": 7,
+    "place": 101,
+    "team": {
+      "name": "Rooster",
+      "id": 9881
+    },
+    "change": -6,
+    "isNew": false
+  },
+  {
+    "points": 7,
+    "place": 102,
+    "team": {
+      "name": "THE",
+      "id": 12955
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 7,
+    "place": 103,
+    "team": {
+      "name": "Tricked",
+      "id": 4602
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 7,
+    "place": 104,
+    "team": {
+      "name": "Alliance",
+      "id": 12474
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 7,
+    "place": 105,
+    "team": {
+      "name": "NOVAQ",
+      "id": 13178
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 7,
+    "place": 106,
+    "team": {
+      "name": "Chimera",
+      "id": 13098
+    },
+    "change": 13,
+    "isNew": false
+  },
+  {
+    "points": 7,
+    "place": 107,
+    "team": {
+      "name": "Passion UA",
+      "id": 12426
+    },
+    "change": -2,
+    "isNew": false
+  },
+  {
+    "points": 7,
+    "place": 108,
+    "team": {
+      "name": "Gods Reign",
+      "id": 12415
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 109,
+    "team": {
+      "name": "Wanted Goons",
+      "id": 12971
+    },
+    "change": 30,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 110,
+    "team": {
+      "name": "Chicken Coop",
+      "id": 13107
+    },
+    "change": 21,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 111,
+    "team": {
+      "name": "Bounty Hunters",
+      "id": 12776
+    },
+    "change": -4,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 112,
+    "team": {
+      "name": "Dusty Roots",
+      "id": 12548
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 113,
+    "team": {
+      "name": "2GAME",
+      "id": 12491
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 114,
+    "team": {
+      "name": "GameHunters",
+      "id": 12988
+    },
+    "change": 42,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 115,
+    "team": {
+      "name": "KRÜ",
+      "id": 10900
+    },
+    "change": 11,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 116,
+    "team": {
+      "name": "ShindeN",
+      "id": 12959
+    },
+    "change": -14,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 117,
+    "team": {
+      "name": "GhoulsW",
+      "id": 12377
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 118,
+    "team": {
+      "name": "Rebels",
+      "id": 12642
+    },
+    "change": -23,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 119,
+    "team": {
+      "name": "Immigrants peek",
+      "id": 13067
+    },
+    "change": -17,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 120,
+    "team": {
+      "name": "Insilio",
+      "id": 12124
+    },
+    "change": 48,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 121,
+    "team": {
+      "name": "GenOne",
+      "id": 11609
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 122,
+    "team": {
+      "name": "GTZ",
+      "id": 9466
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 123,
+    "team": {
+      "name": "Sangal",
+      "id": 10333
+    },
+    "change": 24,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 124,
+    "team": {
+      "name": "LFO 2",
+      "id": 13114
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 125,
+    "team": {
+      "name": "EYEBALLERS",
+      "id": 11737
+    },
+    "change": 16,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 126,
+    "team": {
+      "name": "NEVERMORE",
+      "id": 13157
+    },
+    "change": -6,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 127,
+    "team": {
+      "name": "benched",
+      "id": 11138
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 128,
+    "team": {
+      "name": "Imperial Valkyries",
+      "id": 12828
+    },
+    "change": -48,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 129,
+    "team": {
+      "name": "CPH Wolves",
+      "id": 4548
+    },
+    "change": -19,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 130,
+    "team": {
+      "name": "Hesta",
+      "id": 13153
+    },
+    "change": -31,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 131,
+    "team": {
+      "name": "NomadS",
+      "id": 12900
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 6,
+    "place": 132,
+    "team": {
+      "name": "Akimbo",
+      "id": 12567
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 133,
+    "team": {
+      "name": "Supernova Comets",
+      "id": 13146
+    },
+    "change": 11,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 134,
+    "team": {
+      "name": "Yawara",
+      "id": 11933
+    },
+    "change": -16,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 135,
+    "team": {
+      "name": "UNO MILLE",
+      "id": 11555
+    },
+    "change": -4,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 136,
+    "team": {
+      "name": "Mercenaires",
+      "id": 13172
+    },
+    "change": -6,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 137,
+    "team": {
+      "name": "Young Ninjas",
+      "id": 10960
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 138,
+    "team": {
+      "name": "Garden Garage",
+      "id": 13191
+    },
+    "change": -5,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 139,
+    "team": {
+      "name": "kONO",
+      "id": 12858
+    },
+    "change": -26,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 140,
+    "team": {
+      "name": "JANO",
+      "id": 11827
+    },
+    "change": -5,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 141,
+    "team": {
+      "name": "Inner Circle",
+      "id": 13117
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 142,
+    "team": {
+      "name": "1win",
+      "id": 10621
+    },
+    "change": -9,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 143,
+    "team": {
+      "name": "Nuclear TigeRES",
+      "id": 13027
+    },
+    "change": 15,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 144,
+    "team": {
+      "name": "Astralis Talent",
+      "id": 10954
+    },
+    "change": 31,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 145,
+    "team": {
+      "name": "Spray Jutsu",
+      "id": 13204
+    },
+    "change": -15,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 146,
+    "team": {
+      "name": "Just Swing",
+      "id": 13053
+    },
+    "change": 10,
+    "isNew": false
+  },
+  {
+    "points": 5,
+    "place": 147,
+    "team": {
+      "name": "Shika",
+      "id": 13147
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 148,
+    "team": {
+      "name": "MANTRA",
+      "id": 12472
+    },
+    "change": 15,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 149,
+    "team": {
+      "name": "Marca Registrada",
+      "id": 12927
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 150,
+    "team": {
+      "name": "Tsunami",
+      "id": 12180
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 151,
+    "team": {
+      "name": "InControl",
+      "id": 7720
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 152,
+    "team": {
+      "name": "regain",
+      "id": 12554
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 153,
+    "team": {
+      "name": "Elevate",
+      "id": 5775
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 154,
+    "team": {
+      "name": "LaChampionsLiga",
+      "id": 12789
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 155,
+    "team": {
+      "name": "ESC",
+      "id": 4532
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 156,
+    "team": {
+      "name": "Bad News Eagles",
+      "id": 11518
+    },
+    "change": -14,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 157,
+    "team": {
+      "name": "Kubix",
+      "id": 12847
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 158,
+    "team": {
+      "name": "-72c",
+      "id": 12546
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 159,
+    "team": {
+      "name": "Wildcard Academy",
+      "id": 13127
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 160,
+    "team": {
+      "name": "SKYFURY",
+      "id": 12982
+    },
+    "change": 0,
+    "isNew": true
+  },
+  {
+    "points": 4,
+    "place": 161,
+    "team": {
+      "name": "PCIFIC",
+      "id": 13054
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 162,
+    "team": {
+      "name": "Preasy",
+      "id": 12334
+    },
+    "change": 21,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 163,
+    "team": {
+      "name": "Delta",
+      "id": 13057
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 164,
+    "team": {
+      "name": "Twenty Seven",
+      "id": 13236
+    },
+    "change": -15,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 165,
+    "team": {
+      "name": "8Sins",
+      "id": 13024
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 166,
+    "team": {
+      "name": "Leça",
+      "id": 13210
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 167,
+    "team": {
+      "name": "UNiTY",
+      "id": 12267
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 168,
+    "team": {
+      "name": "ALASKA",
+      "id": 13105
+    },
+    "change": 20,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 169,
+    "team": {
+      "name": "harizma",
+      "id": 13115
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 170,
+    "team": {
+      "name": "NinJa",
+      "id": 13211
+    },
+    "change": 9,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 171,
+    "team": {
+      "name": "Change The Game",
+      "id": 13175
+    },
+    "change": 11,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 172,
+    "team": {
+      "name": "IHC",
+      "id": 11585
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 4,
+    "place": 173,
+    "team": {
+      "name": "DEPO",
+      "id": 12536
+    },
+    "change": 0,
+    "isNew": true
+  },
+  {
+    "points": 4,
+    "place": 174,
+    "team": {
+      "name": "ScarX",
+      "id": 13217
+    },
+    "change": 0,
+    "isNew": true
+  },
+  {
+    "points": 3,
+    "place": 175,
+    "team": {
+      "name": "KZG",
+      "id": 12152
+    },
+    "change": 20,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 176,
+    "team": {
+      "name": "América",
+      "id": 4326
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 177,
+    "team": {
+      "name": "Players",
+      "id": 11711
+    },
+    "change": -1,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 178,
+    "team": {
+      "name": "LOBOARMY",
+      "id": 13198
+    },
+    "change": -31,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 179,
+    "team": {
+      "name": "W7M",
+      "id": 8574
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 180,
+    "team": {
+      "name": "paiN Academy",
+      "id": 11905
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 181,
+    "team": {
+      "name": "FURIA fe",
+      "id": 10976
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 182,
+    "team": {
+      "name": "Floripa Stars",
+      "id": 12867
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 183,
+    "team": {
+      "name": "Tropa do KinGui",
+      "id": 13151
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 184,
+    "team": {
+      "name": "BURN",
+      "id": 13228
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 185,
+    "team": {
+      "name": "Permitta",
+      "id": 12009
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 186,
+    "team": {
+      "name": "FORZE Reload",
+      "id": 12857
+    },
+    "change": -33,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 187,
+    "team": {
+      "name": "Worms",
+      "id": 13218
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 188,
+    "team": {
+      "name": "WOPA",
+      "id": 12787
+    },
+    "change": 15,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 189,
+    "team": {
+      "name": "ALLINNERS",
+      "id": 12812
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 190,
+    "team": {
+      "name": "Volt",
+      "id": 13090
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 191,
+    "team": {
+      "name": "K27",
+      "id": 12895
+    },
+    "change": -27,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 192,
+    "team": {
+      "name": "PLUSH",
+      "id": 13174
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 193,
+    "team": {
+      "name": "ENCE Academy",
+      "id": 11790
+    },
+    "change": -2,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 194,
+    "team": {
+      "name": "Lazer Cats",
+      "id": 12087
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 195,
+    "team": {
+      "name": "LFO 3",
+      "id": 13154
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 196,
+    "team": {
+      "name": "ex-Heimo",
+      "id": 13203
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 3,
+    "place": 197,
+    "team": {
+      "name": "The QUBE",
+      "id": 12825
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 198,
+    "team": {
+      "name": "Underground",
+      "id": 12707
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 199,
+    "team": {
+      "name": "FlyQuest RED",
+      "id": 12301
+    },
+    "change": 9,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 200,
+    "team": {
+      "name": "Amped",
+      "id": 13006
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 201,
+    "team": {
+      "name": "Revel",
+      "id": 11194
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 202,
+    "team": {
+      "name": "Galorys",
+      "id": 12677
+    },
+    "change": 10,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 203,
+    "team": {
+      "name": "VELOX",
+      "id": 10978
+    },
+    "change": 9,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 204,
+    "team": {
+      "name": "MIBR Academy",
+      "id": 3044
+    },
+    "change": -6,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 205,
+    "team": {
+      "name": "MIBR fe",
+      "id": 10975
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 206,
+    "team": {
+      "name": "2070",
+      "id": 13052
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 207,
+    "team": {
+      "name": "seoul",
+      "id": 13194
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 208,
+    "team": {
+      "name": "M1",
+      "id": 11034
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 209,
+    "team": {
+      "name": "Viperio",
+      "id": 9506
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 210,
+    "team": {
+      "name": "NIP Impact",
+      "id": 11917
+    },
+    "change": -4,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 211,
+    "team": {
+      "name": "VP.Prodigy",
+      "id": 10864
+    },
+    "change": 0,
+    "isNew": true
+  },
+  {
+    "points": 2,
+    "place": 212,
+    "team": {
+      "name": "Rhyno",
+      "id": 10947
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 213,
+    "team": {
+      "name": "Prototype Blaze",
+      "id": 13133
+    },
+    "change": 12,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 214,
+    "team": {
+      "name": "Victores Sumus",
+      "id": 12929
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 2,
+    "place": 215,
+    "team": {
+      "name": "Flshbck",
+      "id": 13189
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 216,
+    "team": {
+      "name": "Blahaj",
+      "id": 13202
+    },
+    "change": 6,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 217,
+    "team": {
+      "name": "Aether",
+      "id": 12908
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 218,
+    "team": {
+      "name": "Ghost",
+      "id": 7801
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 219,
+    "team": {
+      "name": "Nouns fe",
+      "id": 12556
+    },
+    "change": 10,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 220,
+    "team": {
+      "name": "Black Mold",
+      "id": 13143
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 221,
+    "team": {
+      "name": "O PLANO",
+      "id": 10994
+    },
+    "change": 0,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 222,
+    "team": {
+      "name": "Martians",
+      "id": 13230
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 223,
+    "team": {
+      "name": "thekillaz fe",
+      "id": 12912
+    },
+    "change": -3,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 224,
+    "team": {
+      "name": "Quem Sao Elas",
+      "id": 11756
+    },
+    "change": -4,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 225,
+    "team": {
+      "name": "X7",
+      "id": 13227
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 226,
+    "team": {
+      "name": "Lumen fe",
+      "id": 12913
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 227,
+    "team": {
+      "name": "HAVU",
+      "id": 7865
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 228,
+    "team": {
+      "name": "SPARTA",
+      "id": 13214
+    },
+    "change": -9,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 229,
+    "team": {
+      "name": "BIG EQUIPA",
+      "id": 11718
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 230,
+    "team": {
+      "name": "MASONIC",
+      "id": 10867
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 231,
+    "team": {
+      "name": "RUSTEC",
+      "id": 12834
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 232,
+    "team": {
+      "name": "Eco Warriors",
+      "id": 13121
+    },
+    "change": 1,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 233,
+    "team": {
+      "name": "undeRRRated",
+      "id": 13225
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 234,
+    "team": {
+      "name": "DMS",
+      "id": 12747
+    },
+    "change": 10,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 235,
+    "team": {
+      "name": "MINLATE",
+      "id": 6626
+    },
+    "change": -58,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 236,
+    "team": {
+      "name": "BRUTE",
+      "id": 9139
+    },
+    "change": 7,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 237,
+    "team": {
+      "name": "Lausanne",
+      "id": 11645
+    },
+    "change": 8,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 238,
+    "team": {
+      "name": "AKA HERO KAJO",
+      "id": 13142
+    },
+    "change": 11,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 239,
+    "team": {
+      "name": "Let Her Cook",
+      "id": 12421
+    },
+    "change": 13,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 240,
+    "team": {
+      "name": "Belfast Storm",
+      "id": 12934
+    },
+    "change": 2,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 241,
+    "team": {
+      "name": "Kronjyllands",
+      "id": 12797
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 242,
+    "team": {
+      "name": "Spray and Slay",
+      "id": 13187
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 243,
+    "team": {
+      "name": "Akuma",
+      "id": 13134
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 244,
+    "team": {
+      "name": "Steel Helmet",
+      "id": 11273
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 245,
+    "team": {
+      "name": "Justice For Tomorrow",
+      "id": 13113
+    },
+    "change": -19,
+    "isNew": false
+  },
+  {
+    "points": 1,
+    "place": 246,
+    "team": {
+      "name": "st4rboys",
+      "id": 12983
+    },
+    "change": 3,
+    "isNew": false
+  },
+  {
+    "points": 0,
+    "place": 247,
+    "team": {
+      "name": "MEGA JUNERS",
+      "id": 13135
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 0,
+    "place": 248,
+    "team": {
+      "name": "Nyx Empyre",
+      "id": 13176
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 0,
+    "place": 249,
+    "team": {
+      "name": "Messitas",
+      "id": 13144
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 0,
+    "place": 250,
+    "team": {
+      "name": "Brave Bears",
+      "id": 13145
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 0,
+    "place": 251,
+    "team": {
+      "name": "CS2News Ladies",
+      "id": 13168
+    },
+    "change": 4,
+    "isNew": false
+  },
+  {
+    "points": 0,
+    "place": 252,
+    "team": {
+      "name": "Reason",
+      "id": 4822
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 0,
+    "place": 253,
+    "team": {
+      "name": "ANTARCTICA",
+      "id": 13207
+    },
+    "change": 5,
+    "isNew": false
+  },
+  {
+    "points": 0,
+    "place": 254,
+    "team": {
+      "name": "nomercy fe",
+      "id": 13122
+    },
+    "change": 5,
+    "isNew": false
+  }
+]

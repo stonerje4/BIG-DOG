@@ -1,0 +1,1208 @@
+{
+  "id": 7969,
+  "name": "Nemiga",
+  "logo": "https://img-cdn.hltv.org/teamlogo/6ZPCm5r3XyGByXkFGiRnLh.png?ixlib=java-2.1.0&w=50&s=daa0328ebd0143763544b564610721e9",
+  "twitter": "https://www.twitter.com/nemigagg",
+  "instagram": "https://www.instagram.com/nemigagg",
+  "country": {
+    "name": "Russia",
+    "code": "RU"
+  },
+  "rank": 31,
+  "players": [
+    {
+      "name": "1eeR",
+      "id": 21266,
+      "timeOnTeam": "2 years",
+      "mapsPlayed": 256,
+      "type": "Starter"
+    },
+    {
+      "name": "khaN",
+      "id": 23317,
+      "timeOnTeam": "10 months",
+      "mapsPlayed": 166,
+      "type": "Starter"
+    },
+    {
+      "name": "riskyb0b",
+      "id": 22460,
+      "timeOnTeam": "8 months",
+      "mapsPlayed": 165,
+      "type": "Starter"
+    },
+    {
+      "name": "Xant3r",
+      "id": 20387,
+      "timeOnTeam": "8 months",
+      "mapsPlayed": 160,
+      "type": "Starter"
+    },
+    {
+      "name": "zweih",
+      "id": 23685,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 49,
+      "type": "Starter"
+    },
+    {
+      "id": 13976,
+      "name": "boX",
+      "timeOnTeam": "9 months",
+      "mapsPlayed": 165,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    171,
+    166,
+    164,
+    163,
+    193,
+    205,
+    198,
+    119,
+    52,
+    54,
+    54,
+    50,
+    48,
+    46,
+    47,
+    46,
+    82,
+    36,
+    35,
+    36,
+    33,
+    37,
+    36,
+    37,
+    40,
+    43,
+    42,
+    42,
+    42,
+    40,
+    41,
+    38,
+    41,
+    37,
+    32,
+    31
+  ],
+  "news": [
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "9 Pandas qualify for BetBoom Dacha Belgrade Play-In",
+      "link": "/news/39525/9-pandas-qualify-for-betboom-dacha-belgrade-play-in"
+    },
+    {
+      "name": "GamerLegion bid farewell to acoR",
+      "link": "/news/39323/gamerlegion-bid-farewell-to-acor"
+    },
+    {
+      "name": "Sources: Talon looking to return to CS with team captained by AZR",
+      "link": "/news/39313/sources-talon-looking-to-return-to-cs-with-team-captained-by-azr"
+    },
+    {
+      "name": "fnatic miss CCT playoffs in blameF's debut event",
+      "link": "/news/39022/fnatic-miss-cct-playoffs-in-blamefs-debut-event"
+    },
+    {
+      "name": "GamerLegion confirm FL4MUS signing",
+      "link": "/news/38939/gamerlegion-confirm-fl4mus-signing"
+    },
+    {
+      "name": "EPL S19 playoffs fantasy padding explained",
+      "link": "/news/38926/epl-s19-playoffs-fantasy-padding-explained"
+    },
+    {
+      "name": "BetBoom among invites to CCT Series 2 playoffs",
+      "link": "/news/38924/betboom-among-invites-to-cct-series-2-playoffs"
+    },
+    {
+      "name": "CCT Europe Series 1 group teams announced",
+      "link": "/news/38810/cct-europe-series-1-group-teams-announced"
+    },
+    {
+      "name": "FaZe set up Liquid clash at IEM Chengdu",
+      "link": "/news/38745/faze-set-up-liquid-clash-at-iem-chengdu"
+    },
+    {
+      "name": "FaZe and FlyQuest set to clash for IEM Chengdu playoff berth",
+      "link": "/news/38742/faze-and-flyquest-set-to-clash-for-iem-chengdu-playoff-berth"
+    },
+    {
+      "name": "G2 end last home team's hopes of reaching arena days in Chengdu",
+      "link": "/news/38736/g2-end-last-home-teams-hopes-of-reaching-arena-days-in-chengdu"
+    },
+    {
+      "name": "Steel Helmet replace Monte at IEM Chengdu",
+      "link": "/news/38714/steel-helmet-replace-monte-at-iem-chengdu"
+    },
+    {
+      "name": "Everything you need to know about the IEM Chengdu & Skyesports fantasy games",
+      "link": "/news/38713/everything-you-need-to-know-about-the-iem-chengdu-skyesports-fantasy-games"
+    },
+    {
+      "name": "1WIN announce new roster with buster, neaLaN",
+      "link": "/news/38705/1win-announce-new-roster-with-buster-nealan"
+    },
+    {
+      "name": "IEM Chengdu teams, format, schedule, prizes, talent",
+      "link": "/news/38704/iem-chengdu-teams-format-schedule-prizes-talent"
+    },
+    {
+      "name": "FlyQuest sign ex-Grayhound roster",
+      "link": "/news/38645/flyquest-sign-ex-grayhound-roster"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "IEM Chengdu groups and opening matchups revealed",
+      "link": "/news/38633/iem-chengdu-groups-and-opening-matchups-revealed"
+    },
+    {
+      "name": "Liquid and Wildcard to replace Complexity and M80 at IEM Chengdu",
+      "link": "/news/38620/liquid-and-wildcard-to-replace-complexity-and-m80-at-iem-chengdu"
+    },
+    {
+      "name": "Nemiga complete IEM Chengdu team list",
+      "link": "/news/38183/nemiga-complete-iem-chengdu-team-list"
+    },
+    {
+      "name": "donk Fantasy picks crater as price spikes ahead of IEM Katowice playoffs",
+      "link": "/news/38160/donk-fantasy-picks-crater-as-price-spikes-ahead-of-iem-katowice-playoffs"
+    },
+    {
+      "name": "Falcons, Eternal Fire and BIG pull out of IEM Chengdu closed qualifier",
+      "link": "/news/38161/falcons-eternal-fire-and-big-pull-out-of-iem-chengdu-closed-qualifier"
+    },
+    {
+      "name": "Espionage, Nemiga clinch final IEM Chengdu EU closed qualifier spots",
+      "link": "/news/38080/espionage-nemiga-clinch-final-iem-chengdu-eu-closed-qualifier-spots"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "Jerry returns to action with PARIVISION",
+      "link": "/news/37089/jerry-returns-to-action-with-parivision"
+    },
+    {
+      "name": "FORZE complete new roster with tN1R",
+      "link": "/news/36871/forze-complete-new-roster-with-tn1r"
+    },
+    {
+      "name": "shox to miss BLAST.tv Paris Major as day one of EU RMR open qualifier 2 concludes",
+      "link": "/news/35610/shox-to-miss-blasttv-paris-major-as-day-one-of-eu-rmr-open-qualifier-2-concludes"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "Top 20 players of 2022: m0NESY (7)",
+      "link": "/news/35334/top-20-players-of-2022-m0nesy-7"
+    },
+    {
+      "name": "lollipop21k joins Websterz to form Belarusian five-stack",
+      "link": "/news/35303/lollipop21k-joins-websterz-to-form-belarusian-five-stack"
+    },
+    {
+      "name": "K23 add trio to complete team",
+      "link": "/news/35146/k23-add-trio-to-complete-team"
+    },
+    {
+      "name": "xsepower joins Nemiga",
+      "link": "/news/35145/xsepower-joins-nemiga"
+    },
+    {
+      "name": "Eternal Fire, TYLOO among invitees to CCT North Europe Series 1 playoffs",
+      "link": "/news/34853/eternal-fire-tyloo-among-invitees-to-cct-north-europe-series-1-playoffs"
+    },
+    {
+      "name": "Movistar Riders to miss IEM Rio RMR after falling short in open qualifier",
+      "link": "/news/34487/movistar-riders-to-miss-iem-rio-rmr-after-falling-short-in-open-qualifier"
+    },
+    {
+      "name": "Apeks and Copenhagen Flames out of IEM Road to Rio Open Qualifier 3",
+      "link": "/news/34462/apeks-and-copenhagen-flames-out-of-iem-road-to-rio-open-qualifier-3"
+    },
+    {
+      "name": "Nemiga reveal new lineup",
+      "link": "/news/34345/nemiga-reveal-new-lineup"
+    },
+    {
+      "name": "lollipop21k joins 1WIN",
+      "link": "/news/33960/lollipop21k-joins-1win"
+    },
+    {
+      "name": "K23, Mythic qualify for ESL Challenger League S41",
+      "link": "/news/33531/k23-mythic-qualify-for-esl-challenger-league-s41"
+    },
+    {
+      "name": "PGL Major Antwerp Europe RMR team list set",
+      "link": "/news/33383/pgl-major-antwerp-europe-rmr-team-list-set"
+    },
+    {
+      "name": "Europe RMR Open Qualifier 4 day one comes to an end, Round of 16 bracket set",
+      "link": "/news/33376/europe-rmr-open-qualifier-4-day-one-comes-to-an-end-round-of-16-bracket-set"
+    },
+    {
+      "name": "EU RMR qualifier #3: BIG, Sprout, fnatic survive as day one ends",
+      "link": "/news/33368/eu-rmr-qualifier-3-big-sprout-fnatic-survive-as-day-one-ends"
+    },
+    {
+      "name": "Europe RMR Open Qualifier 2 day one ends, 16 teams left alive",
+      "link": "/news/33360/europe-rmr-open-qualifier-2-day-one-ends-16-teams-left-alive"
+    },
+    {
+      "name": "Spirit, ECSTATIC headline Malta Vibes Knockout Series 6 team list",
+      "link": "/news/33207/spirit-ecstatic-headline-malta-vibes-knockout-series-6-team-list"
+    },
+    {
+      "name": "fostar trialling for 1WIN",
+      "link": "/news/33089/fostar-trialling-for-1win"
+    },
+    {
+      "name": "Copenhagen Flames claim Malta Vibes victory",
+      "link": "/news/32940/copenhagen-flames-claim-malta-vibes-victory"
+    },
+    {
+      "name": "IronWar owners alleged of owing upwards of $30,000 in prize money to teams",
+      "link": "/news/32926/ironwar-owners-alleged-of-owing-upwards-of-30000-in-prize-money-to-teams"
+    },
+    {
+      "name": "Malta Vibes Knockout Series 4 team list revealed",
+      "link": "/news/32856/malta-vibes-knockout-series-4-team-list-revealed"
+    },
+    {
+      "name": "Movistar Riders win ESL Masters, qualify for ESL Conference",
+      "link": "/news/32792/movistar-riders-win-esl-masters-qualify-for-esl-conference"
+    },
+    {
+      "name": "Entropiq lock in LAN Sweet LAN spot with Pinnacle Fall Series 2 victory",
+      "link": "/news/32783/entropiq-lock-in-lan-sweet-lan-spot-with-pinnacle-fall-series-2-victory"
+    },
+    {
+      "name": "lollipop21k set for Nemiga exit after three years with organization",
+      "link": "/news/32713/lollipop21k-set-for-nemiga-exit-after-three-years-with-organization"
+    },
+    {
+      "name": "AGO qualify for ESL Pro League after strong ESEA Premier season",
+      "link": "/news/32576/ago-qualify-for-esl-pro-league-after-strong-esea-premier-season"
+    },
+    {
+      "name": "Akuma disband",
+      "link": "/news/32473/akuma-disband"
+    },
+    {
+      "name": "Entropiq qualify for Major after three-way tiebreaker matches at IEM Fall CIS",
+      "link": "/news/32467/entropiq-qualify-for-major-after-three-way-tiebreaker-matches-at-iem-fall-cis"
+    },
+    {
+      "name": "Pinnacle Fall Series 2 announced, Regionals to feature Eternal Fire, Lyngby Vikings",
+      "link": "/news/32463/pinnacle-fall-series-2-announced-regionals-to-feature-eternal-fire-lyngby-vikings"
+    },
+    {
+      "name": "Gambit, Spirit guarantee Contender spots at PGL Major Stockholm",
+      "link": "/news/32458/gambit-spirit-guarantee-contender-spots-at-pgl-major-stockholm"
+    },
+    {
+      "name": "RMR standings breakdown: Where teams need to place to qualify for the Major",
+      "link": "/news/32425/rmr-standings-breakdown-where-teams-need-to-place-to-qualify-for-the-major"
+    },
+    {
+      "name": "IEM Fall groups revealed",
+      "link": "/news/32415/iem-fall-groups-revealed"
+    },
+    {
+      "name": "IEM Fall CIS qualification reaches conclusion",
+      "link": "/news/32406/iem-fall-cis-qualification-reaches-conclusion"
+    },
+    {
+      "name": "AVE and Trasko emerge victorious from CIS IEM Fall open qualifier",
+      "link": "/news/32369/ave-and-trasko-emerge-victorious-from-cis-iem-fall-open-qualifier"
+    },
+    {
+      "name": "Singularity, INDE IRAE make IEM Fall CIS Closed Qualifier",
+      "link": "/news/32356/singularity-inde-irae-make-iem-fall-cis-closed-qualifier"
+    },
+    {
+      "name": "IEM Fall invites revealed",
+      "link": "/news/32349/iem-fall-invites-revealed"
+    },
+    {
+      "name": "Entropiq, Endpoint, O PLANO among teams to play Malta Vibes Knockout Series 1",
+      "link": "/news/32168/entropiq-endpoint-o-plano-among-teams-to-play-malta-vibes-knockout-series-1"
+    },
+    {
+      "name": "Sinners sweep AGO to qualify for ESL Pro League Season 14",
+      "link": "/news/31970/sinners-sweep-ago-to-qualify-for-esl-pro-league-season-14"
+    },
+    {
+      "name": "StarLadder CIS RMR groups and schedule revealed",
+      "link": "/news/31955/starladder-cis-rmr-groups-and-schedule-revealed"
+    },
+    {
+      "name": "StarLadder CIS RMR closed qualifier team list set",
+      "link": "/news/31917/starladder-cis-rmr-closed-qualifier-team-list-set"
+    },
+    {
+      "name": "StarLadder announces RMR invites, responds to CIS teams' open letter",
+      "link": "/news/31900/starladder-announces-rmr-invites-responds-to-cis-teams-open-letter"
+    },
+    {
+      "name": "Gambit, Virtus.pro, K23 secure final EPIC League CIS playoffs spots",
+      "link": "/news/31795/gambit-virtuspro-k23-secure-final-epic-league-cis-playoffs-spots"
+    },
+    {
+      "name": "Spirit, forZe through to EPIC League playoffs",
+      "link": "/news/31779/spirit-forze-through-to-epic-league-playoffs"
+    },
+    {
+      "name": "Entropiq upset NAVI in EPIC League CIS",
+      "link": "/news/31760/entropiq-upset-navi-in-epic-league-cis"
+    },
+    {
+      "name": "EPIC League CIS and Oceania RMR events announced",
+      "link": "/news/31668/epic-league-cis-and-oceania-rmr-events-announced"
+    },
+    {
+      "name": "K23, Movistar Riders through to IEM Summer closed qualifier",
+      "link": "/news/31526/k23-movistar-riders-through-to-iem-summer-closed-qualifier"
+    },
+    {
+      "name": "Nemiga sign iDISBALANCE",
+      "link": "/news/31482/nemiga-sign-idisbalance"
+    },
+    {
+      "name": "Winstrike lose team over alleged breaches of contract",
+      "link": "/news/31476/winstrike-lose-team-over-alleged-breaches-of-contract"
+    },
+    {
+      "name": "Winstrike CIS Spring Cup groups revealed",
+      "link": "/news/31397/winstrike-cis-spring-cup-groups-revealed"
+    },
+    {
+      "name": "Funspark announces 2021 tournament series with $630,000 prize pool",
+      "link": "/news/31378/funspark-announces-2021-tournament-series-with-630000-prize-pool"
+    },
+    {
+      "name": "SKADE add SHiPZ",
+      "link": "/news/31357/skade-add-shipz"
+    },
+    {
+      "name": "Winstrike to host CIS qualifier for BLAST Spring Showdown; invites announced",
+      "link": "/news/31338/winstrike-to-host-cis-qualifier-for-blast-spring-showdown-invites-announced"
+    },
+    {
+      "name": "AIm returns to SAW",
+      "link": "/news/31305/aim-returns-to-saw"
+    },
+    {
+      "name": "Team Ranking: February 2021",
+      "link": "/news/31291/team-ranking-february-2021"
+    },
+    {
+      "name": "Pinnacle Cup with $100,000 announced",
+      "link": "/news/31236/pinnacle-cup-with-100000-announced"
+    },
+    {
+      "name": "Fantasy game for European Development Championship 2 live with prizes",
+      "link": "/news/31132/fantasy-game-for-european-development-championship-2-live-with-prizes"
+    },
+    {
+      "name": "European Development Championship Season 2 team list unveiled",
+      "link": "/news/31090/european-development-championship-season-2-team-list-unveiled"
+    },
+    {
+      "name": "innocent leaves MAD Lions",
+      "link": "/news/30996/innocent-leaves-mad-lions"
+    },
+    {
+      "name": "Relog Media unveil \"flagship teams\" for 2021; announce Snow Sweet Snow Cup 1 team list",
+      "link": "/news/30957/relog-media-unveil-flagship-teams-for-2021-announce-snow-sweet-snow-cup-1-team-list"
+    },
+    {
+      "name": "Team Ranking: December 2020",
+      "link": "/news/30907/team-ranking-december-2020"
+    },
+    {
+      "name": "Virtus.pro defeat sAw to claim DreamHack Open December title",
+      "link": "/news/30829/virtuspro-defeat-saw-to-claim-dreamhack-open-december-title"
+    },
+    {
+      "name": "DreamHack Open December groups revealed",
+      "link": "/news/30769/dreamhack-open-december-groups-revealed"
+    },
+    {
+      "name": "FURIA defeat G2; advance to DreamHack Masters Winter playoffs",
+      "link": "/news/30745/furia-defeat-g2-advance-to-dreamhack-masters-winter-playoffs"
+    },
+    {
+      "name": "Nemiga replace Sprout in DreamHack Masters Winter",
+      "link": "/news/30718/nemiga-replace-sprout-in-dreamhack-masters-winter"
+    },
+    {
+      "name": "DreamHack Open November reaches playoffs",
+      "link": "/news/30713/dreamhack-open-november-reaches-playoffs"
+    },
+    {
+      "name": "DreamHack Open November groups and first matches announced",
+      "link": "/news/30699/dreamhack-open-november-groups-and-first-matches-announced"
+    },
+    {
+      "name": "c0ntact, Sinners, Poland, 9INE advance to DreamHack Masters Winter closed qualifier",
+      "link": "/news/30584/c0ntact-sinners-poland-9ine-advance-to-dreamhack-masters-winter-closed-qualifier"
+    },
+    {
+      "name": "Team Ranking: October 2020",
+      "link": "/news/30571/team-ranking-october-2020"
+    },
+    {
+      "name": "Nemiga replace GODSENT at IEM Beijing closed qualifier",
+      "link": "/news/30553/nemiga-replace-godsent-at-iem-beijing-closed-qualifier"
+    },
+    {
+      "name": "Virtus.pro sweep Nemiga to win IEM New York CIS",
+      "link": "/news/30528/virtuspro-sweep-nemiga-to-win-iem-new-york-cis"
+    },
+    {
+      "name": "Virtus.pro extend unbeaten streak with win over NAVI to reach IEM New York CIS grand final",
+      "link": "/news/30522/virtuspro-extend-unbeaten-streak-with-win-over-navi-to-reach-iem-new-york-cis-grand-final"
+    },
+    {
+      "name": "Playoffs teams decided at IEM New York CIS",
+      "link": "/news/30504/playoffs-teams-decided-at-iem-new-york-cis"
+    },
+    {
+      "name": "Groups announced for IEM New York North America, Europe, CIS",
+      "link": "/news/30374/groups-announced-for-iem-new-york-north-america-europe-cis"
+    },
+    {
+      "name": "LOOT.BET Season 8 announced",
+      "link": "/news/30369/lootbet-season-8-announced"
+    },
+    {
+      "name": "MIBR, Hard Legion replaced in IEM New York following RMR points reset",
+      "link": "/news/30336/mibr-hard-legion-replaced-in-iem-new-york-following-rmr-points-reset"
+    },
+    {
+      "name": "#PlayForBelarus charity tournament announced",
+      "link": "/news/30300/playforbelarus-charity-tournament-announced"
+    },
+    {
+      "name": "AVEZ, Nexus, Secret top ESEA MDL Europe Relegation; finalize Season 35 team list",
+      "link": "/news/30177/avez-nexus-secret-top-esea-mdl-europe-relegation-finalize-season-35-team-list"
+    },
+    {
+      "name": "Chaos beat ZPG to qualify for FunSpark ULTI",
+      "link": "/news/30125/chaos-beat-zpg-to-qualify-for-funspark-ulti"
+    },
+    {
+      "name": "IEM New York: Online announced, to feature as Fall Regional Major Ranking event in North America and CIS",
+      "link": "/news/30046/iem-new-york-online-announced-to-feature-as-fall-regional-major-ranking-event-in-north-america-and-cis"
+    },
+    {
+      "name": "Match-ups for Europe & NA qualifiers for FunSpark ULTI announced",
+      "link": "/news/30033/match-ups-for-europe-na-qualifiers-for-funspark-ulti-announced"
+    },
+    {
+      "name": "Jerry: \"Our biggest mistake this year has likely been our underestimation of opponents\"",
+      "link": "/news/29999/jerry-our-biggest-mistake-this-year-has-likely-been-our-underestimation-of-opponents"
+    },
+    {
+      "name": "GamerLegion unveil European roster featuring Zero",
+      "link": "/news/29975/gamerlegion-unveil-european-roster-featuring-zero"
+    },
+    {
+      "name": "Spirit and NAVI top the CIS Regional Major Rankings; forZe qualification in doubt",
+      "link": "/news/29917/spirit-and-navi-top-the-cis-regional-major-rankings-forze-qualification-in-doubt"
+    },
+    {
+      "name": "NAVI advance to WePlay! Clutch Island grand final; VP to face Spirit in consolidation final rematch",
+      "link": "/news/29906/navi-advance-to-weplay-clutch-island-grand-final-vp-to-face-spirit-in-consolidation-final-rematch"
+    },
+    {
+      "name": "Hellcase Cup 8 playoffs Fantasy goes live with prizes",
+      "link": "/news/29901/hellcase-cup-8-playoffs-fantasy-goes-live-with-prizes"
+    },
+    {
+      "name": "NAVI survive Nemiga scare; Virtus.pro overcome Spirit in WePlay! Clutch Island",
+      "link": "/news/29896/navi-survive-nemiga-scare-virtuspro-overcome-spirit-in-weplay-clutch-island"
+    },
+    {
+      "name": "Spirit and NAVI round out WePlay! Clutch Island playoffs",
+      "link": "/news/29892/spirit-and-navi-round-out-weplay-clutch-island-playoffs"
+    },
+    {
+      "name": "Nemiga, Virtus.pro through to WePlay! Clutch Island playoffs; Winstrike and Hard Legion eliminated",
+      "link": "/news/29887/nemiga-virtuspro-through-to-weplay-clutch-island-playoffs-winstrike-and-hard-legion-eliminated"
+    },
+    {
+      "name": "WePlay! Clutch Island groups announced",
+      "link": "/news/29850/weplay-clutch-island-groups-announced"
+    },
+    {
+      "name": "BIG hammer forZe to qualify for ESL Pro League Season 12",
+      "link": "/news/29846/big-hammer-forze-to-qualify-for-esl-pro-league-season-12"
+    },
+    {
+      "name": "Espada, Nemiga & Gambit Youngsters finalize WePlay! Clutch Island team list, forZe miss out",
+      "link": "/news/29843/espada-nemiga-gambit-youngsters-finalize-weplay-clutch-island-team-list-forze-miss-out"
+    },
+    {
+      "name": "Apeks confirm dennis signing",
+      "link": "/news/29825/apeks-confirm-dennis-signing"
+    },
+    {
+      "name": "FATE add blocker in roster revamp",
+      "link": "/news/29811/fate-add-blocker-in-roster-revamp"
+    },
+    {
+      "name": "WePlay! Clutch Island Closed Qualifier team list finalised",
+      "link": "/news/29801/weplay-clutch-island-closed-qualifier-team-list-finalised"
+    },
+    {
+      "name": "LOOT.BET Season 7 Fantasy goes lives with prizes",
+      "link": "/news/29776/lootbet-season-7-fantasy-goes-lives-with-prizes"
+    },
+    {
+      "name": "WePlay! Clutch Island invites revealed",
+      "link": "/news/29763/weplay-clutch-island-invites-revealed"
+    },
+    {
+      "name": "LOOT.BET Season 7 announced",
+      "link": "/news/29750/lootbet-season-7-announced"
+    },
+    {
+      "name": "WePlay! Clutch Island to serve as Summer RMR tournament in CIS",
+      "link": "/news/29745/weplay-clutch-island-to-serve-as-summer-rmr-tournament-in-cis"
+    },
+    {
+      "name": "Spirit defeat Virtus.pro to reach ESL One: Road to Rio - CIS final",
+      "link": "/news/29642/spirit-defeat-virtuspro-to-reach-esl-one-road-to-rio-cis-final"
+    },
+    {
+      "name": "WINNERS League Invite S4 set to start",
+      "link": "/news/29636/winners-league-invite-s4-set-to-start"
+    },
+    {
+      "name": "CIS Cup - BLAST Premier Qualifier groups drawn",
+      "link": "/news/29625/cis-cup-blast-premier-qualifier-groups-drawn"
+    },
+    {
+      "name": "NAVI knocked out in Road to Rio CIS; Hard Legion top Group B",
+      "link": "/news/29615/navi-knocked-out-in-road-to-rio-cis-hard-legion-top-group-b"
+    },
+    {
+      "name": "forZe eliminated as Road to Rio CIS Group A comes to a close; Spirit through to semi-finals",
+      "link": "/news/29607/forze-eliminated-as-road-to-rio-cis-group-a-comes-to-a-close-spirit-through-to-semi-finals"
+    },
+    {
+      "name": "Hellcase Cup 8 groups revealed",
+      "link": "/news/29595/hellcase-cup-8-groups-revealed"
+    },
+    {
+      "name": "OG, Virtus.pro, Spirit headline team list for Hellcase Cup 8",
+      "link": "/news/29551/og-virtuspro-spirit-headline-team-list-for-hellcase-cup-8"
+    },
+    {
+      "name": "ESL One: Road to Rio groups revealed",
+      "link": "/news/29476/esl-one-road-to-rio-groups-revealed"
+    },
+    {
+      "name": "Event status update: How the coronavirus is affecting LAN tournaments*",
+      "link": "/news/29302/event-status-update-how-the-coronavirus-is-affecting-lan-tournaments"
+    },
+    {
+      "name": "Wisla Krakow transfer jedqr to Illuminar; trial new players",
+      "link": "/news/29176/wisla-krakow-transfer-jedqr-to-illuminar-trial-new-players"
+    },
+    {
+      "name": "Spirit beat forZe to qualify for WESG 2019 Global Finals",
+      "link": "/news/29168/spirit-beat-forze-to-qualify-for-wesg-2019-global-finals"
+    },
+    {
+      "name": "CR4ZY unveil new roster under the wing of Johnta",
+      "link": "/news/29069/cr4zy-unveil-new-roster-under-the-wing-of-johnta"
+    },
+    {
+      "name": "CIS Minor closed qualifier team list finalised",
+      "link": "/news/29055/cis-minor-closed-qualifier-team-list-finalised"
+    },
+    {
+      "name": "PACT to play MDL Season 33 Europe as MAD Lions rescind license",
+      "link": "/news/28832/pact-to-play-mdl-season-33-europe-as-mad-lions-rescind-license"
+    },
+    {
+      "name": "AGO, MAD Lions finalize IEM Katowice Europe closed qualifier list",
+      "link": "/news/28796/ago-mad-lions-finalize-iem-katowice-europe-closed-qualifier-list"
+    },
+    {
+      "name": "EPICENTER 2019 CIS closed qualifier invites revealed",
+      "link": "/news/28421/epicenter-2019-cis-closed-qualifier-invites-revealed"
+    },
+    {
+      "name": "WESG 2019 closed qualifier invites announced",
+      "link": "/news/28363/wesg-2019-closed-qualifier-invites-announced"
+    },
+    {
+      "name": "LOOT.BET Season 5 unveiled with $30,000 prize pool",
+      "link": "/news/28352/lootbet-season-5-unveiled-with-30000-prize-pool"
+    },
+    {
+      "name": "WePlay! Forge of Masters S2 Finals team list finalized",
+      "link": "/news/28327/weplay-forge-of-masters-s2-finals-team-list-finalized"
+    },
+    {
+      "name": "dimasick joins pro100",
+      "link": "/news/28198/dimasick-joins-pro100"
+    },
+    {
+      "name": "Heroic qualify for StarSeries i-League Season 8",
+      "link": "/news/28083/heroic-qualify-for-starseries-i-league-season-8"
+    },
+    {
+      "name": "Playoff invites for StarSeries i-League S8 EU qualifier revealed",
+      "link": "/news/28035/playoff-invites-for-starseries-i-league-s8-eu-qualifier-revealed"
+    },
+    {
+      "name": "StarSeries i-League Season 8 qualifiers announced",
+      "link": "/news/27972/starseries-i-league-season-8-qualifiers-announced"
+    },
+    {
+      "name": "SECTOR: MOSTBET set to begin, featuring $50,000 prize pool",
+      "link": "/news/27959/sector-mostbet-set-to-begin-featuring-50000-prize-pool"
+    },
+    {
+      "name": "WePlay! Forge of Masters S2 CIS teams revealed",
+      "link": "/news/27920/weplay-forge-of-masters-s2-cis-teams-revealed"
+    },
+    {
+      "name": "OGA Counter Pit Season 6 announced",
+      "link": "/news/27903/oga-counter-pit-season-6-announced"
+    },
+    {
+      "name": "NEST Pro Series Europe & CIS closed qualifier announced",
+      "link": "/news/27852/nest-pro-series-europe-cis-closed-qualifier-announced"
+    },
+    {
+      "name": "StarLadder Major rookie: DreamEaters",
+      "link": "/news/27592/starladder-major-rookie-dreameaters"
+    },
+    {
+      "name": "forZe and AVANGAR advance to BLAST Pro Series Moscow Play-In",
+      "link": "/news/27545/forze-and-avangar-advance-to-blast-pro-series-moscow-play-in"
+    },
+    {
+      "name": "StarLadder Major rookie: Syman",
+      "link": "/news/27524/starladder-major-rookie-syman"
+    },
+    {
+      "name": "Gambit Youngsters and buaksib round out BLAST Pro Series Moscow CIS closed qualifier team list",
+      "link": "/news/27522/gambit-youngsters-and-buaksib-round-out-blast-pro-series-moscow-cis-closed-qualifier-team-list"
+    },
+    {
+      "name": "Gospadarov: \"Everyone had to sacrifice something in order to make it here\"",
+      "link": "/news/27474/gospadarov-everyone-had-to-sacrifice-something-in-order-to-make-it-here"
+    },
+    {
+      "name": "COLDYY1: \"Our game is a little bit raw, we have things to work on\"",
+      "link": "/news/27469/coldyy1-our-game-is-a-little-bit-raw-we-have-things-to-work-on"
+    },
+    {
+      "name": "forZe, DreamEaters through to playoffs at CIS Minor",
+      "link": "/news/27460/forze-dreameaters-through-to-playoffs-at-cis-minor"
+    },
+    {
+      "name": "Gambit Youngsters, Warthox win opening CIS Minor matches",
+      "link": "/news/27456/gambit-youngsters-warthox-win-opening-cis-minor-matches"
+    },
+    {
+      "name": "CIS and Asia Minors viewer's guide",
+      "link": "/news/27443/cis-and-asia-minors-viewers-guide"
+    },
+    {
+      "name": "CIS Minor groups, schedule revealed",
+      "link": "/news/27334/cis-minor-groups-schedule-revealed"
+    },
+    {
+      "name": "Heretics sign FrenchFrogs roster",
+      "link": "/news/27311/heretics-sign-frenchfrogs-roster"
+    },
+    {
+      "name": "BLAST Pro Series Moscow qualifiers announced",
+      "link": "/news/27189/blast-pro-series-moscow-qualifiers-announced"
+    },
+    {
+      "name": "CIS Esports Championships announced with $30,000 in prize money",
+      "link": "/news/27118/cis-esports-championships-announced-with-30000-in-prize-money"
+    },
+    {
+      "name": "Four teams round out CIS Minor team list",
+      "link": "/news/27050/four-teams-round-out-cis-minor-team-list"
+    },
+    {
+      "name": "Spirit, Nemiga, Syman & forZe through to CIS Minor",
+      "link": "/news/27044/spirit-nemiga-syman-forze-through-to-cis-minor"
+    },
+    {
+      "name": "LOOT.BET Smack My Beach Cup with $15,000 announced",
+      "link": "/news/27020/lootbet-smack-my-beach-cup-with-15000-announced"
+    },
+    {
+      "name": "CIS Minor Closed Qualifier bracket and schedule announced",
+      "link": "/news/26990/cis-minor-closed-qualifier-bracket-and-schedule-announced"
+    },
+    {
+      "name": "NONAME, Extremum qualify for CIS Minor closed qualifier; conclude participants' list",
+      "link": "/news/26980/noname-extremum-qualify-for-cis-minor-closed-qualifier-conclude-participants-list"
+    },
+    {
+      "name": "Dracarys, Se7en qualify for CIS Minor Closed Qualifier",
+      "link": "/news/26949/dracarys-se7en-qualify-for-cis-minor-closed-qualifier"
+    },
+    {
+      "name": "NOTBAD, Warthox through to CIS Minor closed qualifier",
+      "link": "/news/26916/notbad-warthox-through-to-cis-minor-closed-qualifier"
+    },
+    {
+      "name": "pro100 and Unique lock CIS Minor closed qualifier spots",
+      "link": "/news/26883/pro100-and-unique-lock-cis-minor-closed-qualifier-spots"
+    },
+    {
+      "name": "CIS Minor closed qualifier invites unveiled",
+      "link": "/news/26785/cis-minor-closed-qualifier-invites-unveiled"
+    },
+    {
+      "name": "UCC Summer Smash announced with $30,000 prize pool",
+      "link": "/news/26724/ucc-summer-smash-announced-with-30000-prize-pool"
+    },
+    {
+      "name": "LOOT.BET HotShot Series Season 3 announced with $20,000 prize pool",
+      "link": "/news/26642/lootbet-hotshot-series-season-3-announced-with-20000-prize-pool"
+    },
+    {
+      "name": "WePlay! Forge of Masters Season 1 Finals participants determined",
+      "link": "/news/26604/weplay-forge-of-masters-season-1-finals-participants-determined"
+    },
+    {
+      "name": "VulkanBet Invitational announced with $20,000 prize pool",
+      "link": "/news/26544/vulkanbet-invitational-announced-with-20000-prize-pool"
+    },
+    {
+      "name": "GameAgents League returns with Season 3, $20,000 prize pool",
+      "link": "/news/26477/gameagents-league-returns-with-season-3-20000-prize-pool"
+    },
+    {
+      "name": "LOOT.BET Season 2 details revealed",
+      "link": "/news/26408/lootbet-season-2-details-revealed"
+    },
+    {
+      "name": "Winners League Invite S2 set to start with $15,000 in EU&NA",
+      "link": "/news/26406/winners-league-invite-s2-set-to-start-with-15000-in-euna"
+    },
+    {
+      "name": "WePlay! Forge of Masters S1 participants revealed",
+      "link": "/news/26405/weplay-forge-of-masters-s1-participants-revealed"
+    },
+    {
+      "name": "Epsilon defeat Nemiga to qualify for Charleroi Esports",
+      "link": "/news/26333/epsilon-defeat-nemiga-to-qualify-for-charleroi-esports"
+    },
+    {
+      "name": "boX joins Nemiga following successful trial",
+      "link": "/news/26308/box-joins-nemiga-following-successful-trial"
+    },
+    {
+      "name": "AGO replace ENCE in ECS Pinnacle Cup",
+      "link": "/news/26232/ago-replace-ence-in-ecs-pinnacle-cup"
+    },
+    {
+      "name": "FACEIT reveals ECS Season 7 Pinnacle Cup invites",
+      "link": "/news/26221/faceit-reveals-ecs-season-7-pinnacle-cup-invites"
+    },
+    {
+      "name": "ECS S7 Challenger Cup qualifying round #3 reaches end",
+      "link": "/news/26166/ecs-s7-challenger-cup-qualifying-round-3-reaches-end"
+    },
+    {
+      "name": "LOOT.BET HotShot Series S2 announced with $20,000 prize pool",
+      "link": "/news/26084/lootbet-hotshot-series-s2-announced-with-20000-prize-pool"
+    },
+    {
+      "name": "Nemiga remove hitMouse from starting roster",
+      "link": "/news/26002/nemiga-remove-hitmouse-from-starting-roster"
+    },
+    {
+      "name": "OGA Counter PIT Season 4 set to start with $20,000 in prize money",
+      "link": "/news/25951/oga-counter-pit-season-4-set-to-start-with-20000-in-prize-money"
+    },
+    {
+      "name": "LOOT.BET CS League announced with $30,000 prize pool",
+      "link": "/news/25928/lootbet-cs-league-announced-with-30000-prize-pool"
+    },
+    {
+      "name": "bondik: \"We still have a lot of gaps, we only had 11 days to play with each other\"",
+      "link": "/news/25850/bondik-we-still-have-a-lot-of-gaps-we-only-had-11-days-to-play-with-each-other"
+    },
+    {
+      "name": "Syman upset Gambit; Spirit overcome Nemiga in overtime",
+      "link": "/news/25830/syman-upset-gambit-spirit-overcome-nemiga-in-overtime"
+    },
+    {
+      "name": "CIS & Europe Minors viewer's guide",
+      "link": "/news/25822/cis-europe-minors-viewers-guide"
+    },
+    {
+      "name": "IEM Katowice 2019 Minors groups revealed",
+      "link": "/news/25788/iem-katowice-2019-minors-groups-revealed"
+    },
+    {
+      "name": "LOOT.BET HotShot Series S1 with $20,000 prize pool",
+      "link": "/news/25775/lootbet-hotshot-series-s1-with-20000-prize-pool"
+    },
+    {
+      "name": "StarSeries S7 EU & NA qualifiers announced",
+      "link": "/news/25527/starseries-s7-eu-na-qualifiers-announced"
+    },
+    {
+      "name": "Rivalry.gg Rising Stars announced with $15,000 prize pool",
+      "link": "/news/25425/rivalrygg-rising-stars-announced-with-15000-prize-pool"
+    },
+    {
+      "name": "UnderPressure, Syman, pro100, Gambit round off CIS Minor team list",
+      "link": "/news/25402/underpressure-syman-pro100-gambit-round-off-cis-minor-team-list"
+    },
+    {
+      "name": "Spirit, Nemiga, Winstrike, AVANGAR to CIS Minor",
+      "link": "/news/25398/spirit-nemiga-winstrike-avangar-to-cis-minor"
+    },
+    {
+      "name": "LAN DODGERS and PUGSTAR5 round up CIS Minor Closed qualifier list",
+      "link": "/news/25351/lan-dodgers-and-pugstar5-round-up-cis-minor-closed-qualifier-list"
+    },
+    {
+      "name": "Syman, MOLLIHblE through to CIS Minor closed qualifier",
+      "link": "/news/25304/syman-mollihble-through-to-cis-minor-closed-qualifier"
+    },
+    {
+      "name": "Atlants & UnderPressure to CIS Minor closed qualifier",
+      "link": "/news/25189/atlants-underpressure-to-cis-minor-closed-qualifier"
+    },
+    {
+      "name": "IEM Katowice closed qualifier invites revealed",
+      "link": "/news/25125/iem-katowice-closed-qualifier-invites-revealed"
+    },
+    {
+      "name": "ESL to host all Minors in Katowice",
+      "link": "/news/25045/esl-to-host-all-minors-in-katowice"
+    },
+    {
+      "name": "lollipop21k joins Nemiga",
+      "link": "/news/24429/lollipop21k-joins-nemiga"
+    },
+    {
+      "name": "DreamEaters win MID.TV Cyber Cup",
+      "link": "/news/24411/dreameaters-win-midtv-cyber-cup"
+    },
+    {
+      "name": "Tempo Storm to field Happy, RpK in StarSeries qualifier",
+      "link": "/news/24302/tempo-storm-to-field-happy-rpk-in-starseries-qualifier"
+    },
+    {
+      "name": "StarSeries i-League S6 Europe Qualifier details revealed",
+      "link": "/news/24298/starseries-i-league-s6-europe-qualifier-details-revealed"
+    },
+    {
+      "name": "CIS Minor Preview",
+      "link": "/news/24210/cis-minor-preview"
+    },
+    {
+      "name": "CIS Minor viewer's guide",
+      "link": "/news/24208/cis-minor-viewers-guide"
+    },
+    {
+      "name": "CIS Minor to feature just seven teams; PLINK, Monolith with stand-ins",
+      "link": "/news/24203/cis-minor-to-feature-just-seven-teams-plink-monolith-with-stand-ins"
+    },
+    {
+      "name": "Road to the FACEIT Major: the Minors",
+      "link": "/news/24168/road-to-the-faceit-major-the-minors"
+    },
+    {
+      "name": "Nemiga confirmed out of CIS Minor",
+      "link": "/news/24160/nemiga-confirmed-out-of-cis-minor"
+    },
+    {
+      "name": "Groups for London Minors revealed",
+      "link": "/news/24149/groups-for-london-minors-revealed"
+    },
+    {
+      "name": "Nemiga \"unlikely\" to attend Minor due to visa issues",
+      "link": "/news/24089/nemiga-unlikely-to-attend-minor-due-to-visa-issues"
+    },
+    {
+      "name": "CIS Minor teams determined",
+      "link": "/news/23839/cis-minor-teams-determined"
+    },
+    {
+      "name": "HellRaisers, Spirit qualify for CIS Minor",
+      "link": "/news/23826/hellraisers-spirit-qualify-for-cis-minor"
+    },
+    {
+      "name": "CIS Minor closed qualifier set to start",
+      "link": "/news/23803/cis-minor-closed-qualifier-set-to-start"
+    },
+    {
+      "name": "FLuffy Gangsters and Atlants to CIS Minor closed qualifier",
+      "link": "/news/23706/fluffy-gangsters-and-atlants-to-cis-minor-closed-qualifier"
+    },
+    {
+      "name": "GG.BET Majestic with $25,000 prize and ESL One Cologne 2018 spot",
+      "link": "/news/23574/ggbet-majestic-with-25000-prize-and-esl-one-cologne-2018-spot"
+    },
+    {
+      "name": "FACEIT Major CIS closed qualifier and Asia Minor invites revealed",
+      "link": "/news/23555/faceit-major-cis-closed-qualifier-and-asia-minor-invites-revealed"
+    },
+    {
+      "name": "M.Game League #2 announced with $10,000 prize pool, LAN final in Moscow",
+      "link": "/news/23428/mgame-league-2-announced-with-10000-prize-pool-lan-final-in-moscow"
+    },
+    {
+      "name": "ForceDrop.net Cup 1 set to start",
+      "link": "/news/22975/forcedropnet-cup-1-set-to-start"
+    },
+    {
+      "name": "Wind and Rain sign Stifmeister",
+      "link": "/news/22843/wind-and-rain-sign-stifmeister"
+    },
+    {
+      "name": "Hellcase Cup 7 announced",
+      "link": "/news/22689/hellcase-cup-7-announced"
+    },
+    {
+      "name": "seized continues Gambit stint; to play in IEM Katowice qualifier",
+      "link": "/news/22683/seized-continues-gambit-stint-to-play-in-iem-katowice-qualifier"
+    },
+    {
+      "name": "QB.Fire: An unpredictable journey",
+      "link": "/news/22616/qbfire-an-unpredictable-journey"
+    },
+    {
+      "name": "CyberFocus leaves Nemiga",
+      "link": "/news/22605/cyberfocus-leaves-nemiga"
+    },
+    {
+      "name": "Teams for ESEA S27 MDL announced",
+      "link": "/news/22452/teams-for-esea-s27-mdl-announced"
+    },
+    {
+      "name": "LOOT.BET Cup 2 to qualify team for cs_summit 2",
+      "link": "/news/22309/lootbet-cup-2-to-qualify-team-for-cs-summit-2"
+    },
+    {
+      "name": "LOOT.BET Cup 2 to qualify team for $150,000 US event",
+      "link": "/news/22261/lootbet-cup-2-to-qualify-team-for-150000-us-event"
+    },
+    {
+      "name": "CSGO.NET Cup 1 with $12,000+ prize pool",
+      "link": "/news/22145/csgonet-cup-1-with-12000-prize-pool"
+    },
+    {
+      "name": "Team Ukraine win WESG EU & CIS Regional Finals",
+      "link": "/news/22135/team-ukraine-win-wesg-eu-cis-regional-finals"
+    },
+    {
+      "name": "Wololos claim Group B top spot at WESG EU & CIS Regional Finals",
+      "link": "/news/22101/wololos-claim-group-b-top-spot-at-wesg-eu-cis-regional-finals"
+    },
+    {
+      "name": "gob b: \"Trying to use this kind of LAN experience to get our groove back\"",
+      "link": "/news/22099/gob-b-trying-to-use-this-kind-of-lan-experience-to-get-our-groove-back"
+    },
+    {
+      "name": "GODSENT top Group A in Barcelona",
+      "link": "/news/22096/godsent-top-group-a-in-barcelona"
+    },
+    {
+      "name": "WESG EU & CIS Finals viewer's guide",
+      "link": "/news/22088/wesg-eu-cis-finals-viewers-guide"
+    },
+    {
+      "name": "DESPE to stand in for Space Soldiers at WESG EU & CIS Finals",
+      "link": "/news/22080/despe-to-stand-in-for-space-soldiers-at-wesg-eu-cis-finals"
+    },
+    {
+      "name": "WESG EU & CIS groups, schedule revealed",
+      "link": "/news/22037/wesg-eu-cis-groups-schedule-revealed"
+    },
+    {
+      "name": "Wololos win WESG Iberia LAN; finalize EU & CIS Regional Finals team list",
+      "link": "/news/21995/wololos-win-wesg-iberia-lan-finalize-eu-cis-regional-finals-team-list"
+    },
+    {
+      "name": "AVANGAR win CIS Minor after beating QB.Fire",
+      "link": "/news/21900/avangar-win-cis-minor-after-beating-qbfire"
+    },
+    {
+      "name": "Spirit defeat Nemiga, to CIS Minor playoffs",
+      "link": "/news/21874/spirit-defeat-nemiga-to-cis-minor-playoffs"
+    },
+    {
+      "name": "pro100 through to CIS Minor playoffs",
+      "link": "/news/21868/pro100-through-to-cis-minor-playoffs"
+    },
+    {
+      "name": "Road to ELEAGUE Major: The Minors",
+      "link": "/news/21799/road-to-eleague-major-the-minors"
+    },
+    {
+      "name": "CIS Minor preview",
+      "link": "/news/21854/cis-minor-preview"
+    },
+    {
+      "name": "CIS Minor viewer's guide",
+      "link": "/news/21858/cis-minor-viewers-guide"
+    },
+    {
+      "name": "Fragsters beat Heroic to qualify for WESG EU & CIS Finals",
+      "link": "/news/21820/fragsters-beat-heroic-to-qualify-for-wesg-eu-cis-finals"
+    },
+    {
+      "name": "North Academy qualify for WESG EU & CIS Finals",
+      "link": "/news/21816/north-academy-qualify-for-wesg-eu-cis-finals"
+    },
+    {
+      "name": "VP join the team list for WESG EU & CIS Regional Finals",
+      "link": "/news/21812/vp-join-the-team-list-for-wesg-eu-cis-regional-finals"
+    },
+    {
+      "name": "AGO book WESG EU & CIS Regional Finals spot",
+      "link": "/news/21808/ago-book-wesg-eu-cis-regional-finals-spot"
+    },
+    {
+      "name": "Groups for CIS Minor revealed",
+      "link": "/news/21805/groups-for-cis-minor-revealed"
+    },
+    {
+      "name": "VenatoreS qualify for WESG EU & CIS Regional Finals",
+      "link": "/news/21797/venatores-qualify-for-wesg-eu-cis-regional-finals"
+    },
+    {
+      "name": "fnatic secure WESG EU & CIS Finals spot",
+      "link": "/news/21794/fnatic-secure-wesg-eu-cis-finals-spot"
+    },
+    {
+      "name": "NOREG book WESG EU & CIS Finals spot",
+      "link": "/news/21787/noreg-book-wesg-eu-cis-finals-spot"
+    },
+    {
+      "name": "GODSENT qualify for WESG EU & CIS Regional Finals",
+      "link": "/news/21785/godsent-qualify-for-wesg-eu-cis-regional-finals"
+    },
+    {
+      "name": "forZe top Last Chance Qualifier, advance to CIS Minor",
+      "link": "/news/21752/forze-top-last-chance-qualifier-advance-to-cis-minor"
+    },
+    {
+      "name": "Trio to fight for CIS Minor spot in last-chance qualifier",
+      "link": "/news/21745/trio-to-fight-for-cis-minor-spot-in-last-chance-qualifier"
+    },
+    {
+      "name": "Quantum Bellator Fire top WESG Russia qualifier 2 ",
+      "link": "/news/21728/quantum-bellator-fire-top-wesg-russia-qualifier-2"
+    },
+    {
+      "name": "Nemiga to replace FONTAN at CIS Minor",
+      "link": "/news/21726/nemiga-to-replace-fontan-at-cis-minor"
+    },
+    {
+      "name": "Russia book WESG EU & CIS Regional Finals spot",
+      "link": "/news/21707/russia-book-wesg-eu-cis-regional-finals-spot"
+    },
+    {
+      "name": "CIS Minor qualifier reaches end",
+      "link": "/news/21706/cis-minor-qualifier-reaches-end"
+    },
+    {
+      "name": "Team Belgium win WESG Benelux qualifier",
+      "link": "/news/21702/team-belgium-win-wesg-benelux-qualifier"
+    },
+    {
+      "name": "GameAgents beat Slovakia; to WESG EU & CIS Regional LAN",
+      "link": "/news/21680/gameagents-beat-slovakia-to-wesg-eu-cis-regional-lan"
+    },
+    {
+      "name": "Endpoint secure WESG EU & CIS Regional Finals spot",
+      "link": "/news/21674/endpoint-secure-wesg-eu-cis-regional-finals-spot"
+    },
+    {
+      "name": "Nemiga win WESG Eastern Europe qualifier ",
+      "link": "/news/21666/nemiga-win-wesg-eastern-europe-qualifier"
+    },
+    {
+      "name": "SL i-League Invitational Shanghai CIS qualifier announced",
+      "link": "/news/21534/sl-i-league-invitational-shanghai-cis-qualifier-announced"
+    },
+    {
+      "name": "Kinguin & LDLC to ECS Development League",
+      "link": "/news/21305/kinguin-ldlc-to-ecs-development-league"
+    },
+    {
+      "name": "dERZKIY leaves Nemiga",
+      "link": "/news/21169/derzkiy-leaves-nemiga"
+    },
+    {
+      "name": "Vega Squadron beat Tengri to win CIS Minor",
+      "link": "/news/20676/vega-squadron-beat-tengri-to-win-cis-minor"
+    },
+    {
+      "name": "Vega and Tengri to playoffs in Moscow",
+      "link": "/news/20659/vega-and-tengri-to-playoffs-in-moscow"
+    },
+    {
+      "name": "CIS Minor preview",
+      "link": "/news/20645/cis-minor-preview"
+    },
+    {
+      "name": "CIS Minor viewer's guide",
+      "link": "/news/20653/cis-minor-viewers-guide"
+    }
+  ]
+}

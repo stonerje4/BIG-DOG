@@ -1,0 +1,345 @@
+{
+  "id": 4548,
+  "name": "CPH Wolves",
+  "logo": "https://img-cdn.hltv.org/teamlogo/YAkfXXu_VhFVsOoATpff0A.svg?ixlib=java-2.1.0&s=5803a5e72e30b6ab7a46588ea6d17778",
+  "twitter": "https://www.twitter.com/i/user/973938859",
+  "country": {
+    "name": "Europe",
+    "code": "EU"
+  },
+  "rank": 107,
+  "players": [
+    {
+      "name": "szejn",
+      "id": 17113,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 67,
+      "type": "Starter"
+    },
+    {
+      "name": "Fessor",
+      "id": 16718,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 69,
+      "type": "Starter"
+    },
+    {
+      "name": "BøghmagiC",
+      "id": 23104,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 64,
+      "type": "Starter"
+    },
+    {
+      "name": "Tapewaare",
+      "id": 22048,
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 54,
+      "type": "Starter"
+    },
+    {
+      "name": "sense",
+      "id": 17450,
+      "timeOnTeam": "18 days",
+      "mapsPlayed": 9,
+      "type": "Starter"
+    },
+    {
+      "name": "tOPZ",
+      "id": 21346,
+      "timeOnTeam": "3 months",
+      "mapsPlayed": 11,
+      "type": "Benched"
+    },
+    {
+      "id": 14246,
+      "name": "ToH1o",
+      "timeOnTeam": "2 months",
+      "mapsPlayed": 54,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    130,
+    131,
+    130,
+    136,
+    142,
+    112,
+    111,
+    110,
+    112,
+    110,
+    101,
+    101,
+    99,
+    105,
+    107
+  ],
+  "news": [
+    {
+      "name": "Revenant, TSM among Shuffle Masters invites",
+      "link": "/news/39374/revenant-tsm-among-shuffle-masters-invites"
+    },
+    {
+      "name": "trace leaves Copenhagen Wolves",
+      "link": "/news/38929/trace-leaves-copenhagen-wolves"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    },
+    {
+      "name": "trace joins CPH Wolves as coach",
+      "link": "/news/37884/trace-joins-cph-wolves-as-coach"
+    },
+    {
+      "name": "CPH Wolves return to CS with European lineup",
+      "link": "/news/37879/cph-wolves-return-to-cs-with-european-lineup"
+    },
+    {
+      "name": "Top 20 players of 2023: cadiaN (18)",
+      "link": "/news/37863/top-20-players-of-2023-cadian-18"
+    },
+    {
+      "name": "The best players to have never won a CS:GO Major before Paris",
+      "link": "/news/36186/the-best-players-to-have-never-won-a-csgo-major-before-paris"
+    },
+    {
+      "name": "The final legacy player: dupreeh's journey to 18 Majors",
+      "link": "/news/34893/the-final-legacy-player-dupreehs-journey-to-18-majors"
+    },
+    {
+      "name": "CSGO10: Global Offensive takes off after the first Major (2013)",
+      "link": "/news/34390/csgo10-global-offensive-takes-off-after-the-first-major-2013"
+    },
+    {
+      "name": "CSGO10: A successor to the Counter-Strike franchise arrives (2012)",
+      "link": "/news/34381/csgo10-a-successor-to-the-counter-strike-franchise-arrives-2012"
+    },
+    {
+      "name": "The crown that has eluded the journeyed IGL: karrigan's chance to finally claim a Major",
+      "link": "/news/33799/the-crown-that-has-eluded-the-journeyed-igl-karrigans-chance-to-finally-claim-a-major"
+    },
+    {
+      "name": " Blunders from Majors past",
+      "link": "/news/33733/blunders-from-majors-past"
+    },
+    {
+      "name": "valde: \"I've always strived to become a world champion; I don't care if people think it's overambitious\"",
+      "link": "/news/33491/valde-ive-always-strived-to-become-a-world-champion-i-dont-care-if-people-think-its-overambitious"
+    },
+    {
+      "name": "Top 20 players of 2021: device (11)",
+      "link": "/news/33096/top-20-players-of-2021-device-11"
+    },
+    {
+      "name": "Gone, but not to be forgotten: The legacy of Astralis, the greatest team of all time (Part 1)",
+      "link": "/news/33042/gone-but-not-to-be-forgotten-the-legacy-of-astralis-the-greatest-team-of-all-time-part-1"
+    },
+    {
+      "name": "The final guard: Five legacy Major players left standing",
+      "link": "/news/32611/the-final-guard-five-legacy-major-players-left-standing"
+    },
+    {
+      "name": "Top 20 players of 2020: device (3)",
+      "link": "/news/31006/top-20-players-of-2020-device-3"
+    },
+    {
+      "name": "Top 20 players of 2020: dupreeh (9)",
+      "link": "/news/30958/top-20-players-of-2020-dupreeh-9"
+    },
+    {
+      "name": "Top 20 players of 2020: HEN1 (16)",
+      "link": "/news/30913/top-20-players-of-2020-hen1-16"
+    },
+    {
+      "name": "Secret confirm smF addition",
+      "link": "/news/29949/secret-confirm-smf-addition"
+    },
+    {
+      "name": "AcilioN on his nomadic journey: \"I can see that I was way too much to handle on some of my teams\"",
+      "link": "/news/29729/acilion-on-his-nomadic-journey-i-can-see-that-i-was-way-too-much-to-handle-on-some-of-my-teams"
+    },
+    {
+      "name": "zEVES joins Copenhagen Flames as coach",
+      "link": "/news/29590/zeves-joins-copenhagen-flames-as-coach"
+    },
+    {
+      "name": "Top 20 players of 2019: device (3)",
+      "link": "/news/28864/top-20-players-of-2019-device-3"
+    },
+    {
+      "name": "Top 20 players of 2019: Xyp9x (14)",
+      "link": "/news/28786/top-20-players-of-2019-xyp9x-14"
+    },
+    {
+      "name": "Top 20 players of 2019: dupreeh (16)",
+      "link": "/news/28766/top-20-players-of-2019-dupreeh-16"
+    },
+    {
+      "name": "A year at the summit: how Astralis wrote history",
+      "link": "/news/26664/a-year-at-the-summit-how-astralis-wrote-history"
+    },
+    {
+      "name": "Top 20 players of 2018: gla1ve (8)",
+      "link": "/news/25815/top-20-players-of-2018-gla1ve-8"
+    },
+    {
+      "name": "Top 20 players of 2018: Xyp9x (13)",
+      "link": "/news/25782/top-20-players-of-2018-xyp9x-13"
+    },
+    {
+      "name": "Top 20 players of 2018: valde (20)",
+      "link": "/news/25746/top-20-players-of-2018-valde-20"
+    },
+    {
+      "name": "Leaving home to stage a comeback: cadiaN's return to the Major",
+      "link": "/news/24459/leaving-home-to-stage-a-comeback-cadians-return-to-the-major"
+    },
+    {
+      "name": "Examining mertz's relentless aggression",
+      "link": "/news/22734/examining-mertzs-relentless-aggression"
+    },
+    {
+      "name": "Top 20 players of 2017: Xyp9x (13)",
+      "link": "/news/22391/top-20-players-of-2017-xyp9x-13"
+    },
+    {
+      "name": "Top 20 players of 2017: Kjaerbye (15)",
+      "link": "/news/22371/top-20-players-of-2017-kjaerbye-15"
+    },
+    {
+      "name": "ELEAGUE Major: Veterans",
+      "link": "/news/19665/eleague-major-veterans"
+    },
+    {
+      "name": "Top 20 players of 2016: device (3)",
+      "link": "/news/19647/top-20-players-of-2016-device-3"
+    },
+    {
+      "name": "Top 20 players of 2016: Kjaerbye (16)",
+      "link": "/news/19575/top-20-players-of-2016-kjaerbye-16"
+    },
+    {
+      "name": "SK and team part ways **",
+      "link": "/news/18111/sk-and-team-part-ways"
+    },
+    {
+      "name": "MODDII: \"valde is a complete player\"",
+      "link": "/news/18080/moddii-valde-is-a-complete-player"
+    },
+    {
+      "name": "DreamHack Open Summer preview",
+      "link": "/news/18042/dreamhack-open-summer-preview"
+    },
+    {
+      "name": "Virtus.pro decline Premier spot",
+      "link": "/news/17918/virtuspro-decline-premier-spot"
+    },
+    {
+      "name": "Astralis to use gla1ve at major",
+      "link": "/news/17894/astralis-to-use-gla1ve-at-major"
+    },
+    {
+      "name": "CPH Wolves add valde & mertz",
+      "link": "/news/17866/cph-wolves-add-valde-mertz"
+    },
+    {
+      "name": "SL i-League Invitational #1 preview",
+      "link": "/news/17818/sl-i-league-invitational-1-preview"
+    },
+    {
+      "name": "Razer Rising Stars EU & SA set to start",
+      "link": "/news/17805/razer-rising-stars-eu-sa-set-to-start"
+    },
+    {
+      "name": "Alpha change three",
+      "link": "/news/17786/alpha-change-three"
+    },
+    {
+      "name": "CPH Wolves lose HUNDEN, PERCY",
+      "link": "/news/17738/cph-wolves-lose-hunden-percy"
+    },
+    {
+      "name": "DH EU Minor team list finalized",
+      "link": "/news/17702/dh-eu-minor-team-list-finalized"
+    },
+    {
+      "name": "EU Minor closed qual #2 set to start",
+      "link": "/news/17697/eu-minor-closed-qual-2-set-to-start"
+    },
+    {
+      "name": "DH EU Minor closed qual. #2 invites",
+      "link": "/news/17674/dh-eu-minor-closed-qual-2-invites"
+    },
+    {
+      "name": "Operation: Kinguin #3 starts today",
+      "link": "/news/17663/operation-kinguin-3-starts-today"
+    },
+    {
+      "name": "Four teams advance to EU Minor",
+      "link": "/news/17637/four-teams-advance-to-eu-minor"
+    },
+    {
+      "name": "DH Tours qualifier set to start",
+      "link": "/news/17632/dh-tours-qualifier-set-to-start"
+    },
+    {
+      "name": "CSGO2x sign ex-Publiclir",
+      "link": "/news/17573/csgo2x-sign-ex-publiclir"
+    },
+    {
+      "name": "DreamHack Masters Malmö preview",
+      "link": "/news/17507/dreamhack-masters-malm-preview"
+    },
+    {
+      "name": "HellRaisers win CPH Games",
+      "link": "/news/17405/hellraisers-win-cph-games"
+    },
+    {
+      "name": "CPH Games groups determined",
+      "link": "/news/17396/cph-games-groups-determined"
+    },
+    {
+      "name": "CPH Games 2016 viewer's guide",
+      "link": "/news/17386/cph-games-2016-viewers-guide"
+    },
+    {
+      "name": "CPH Games qual. groups announced",
+      "link": "/news/17384/cph-games-qual-groups-announced"
+    },
+    {
+      "name": "dignitas, Ancient to DH Malmo",
+      "link": "/news/17365/dignitas-ancient-to-dh-malmo"
+    },
+    {
+      "name": "Invites to EU DH Malmö qual. #2 out",
+      "link": "/news/17342/invites-to-eu-dh-malm-qual-2-out"
+    },
+    {
+      "name": "HellRaisers & more to CPH Games*",
+      "link": "/news/17338/hellraisers-more-to-cph-games"
+    },
+    {
+      "name": "mousesports, CSGL to DH Malmo",
+      "link": "/news/17327/mousesports-csgl-to-dh-malmo"
+    },
+    {
+      "name": "Rising Stars Europe set to start",
+      "link": "/news/17316/rising-stars-europe-set-to-start"
+    },
+    {
+      "name": "Razer Rising Stars series with $64,600",
+      "link": "/news/17195/razer-rising-stars-series-with-64600"
+    },
+    {
+      "name": "CS:GO Danmark with $3,7k league",
+      "link": "/news/17109/csgo-danmark-with-37k-league"
+    }
+  ]
+}

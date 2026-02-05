@@ -1,0 +1,176 @@
+{
+  "id": 10459,
+  "name": "ARCRED",
+  "logo": "https://img-cdn.hltv.org/teamlogo/yhrIGJ7znI853sNB7VInrU.png?ixlib=java-2.1.0&w=50&s=31e678ce4ece917537cf5f0017ee6d36",
+  "twitter": "https://www.twitter.com/i/user/1741795540210270209",
+  "instagram": "https://www.instagram.com/arcreduz",
+  "country": {
+    "name": "Europe",
+    "code": "EU"
+  },
+  "rank": 59,
+  "players": [
+    {
+      "name": "DSSj",
+      "id": 18447,
+      "timeOnTeam": "4 years6 months",
+      "mapsPlayed": 272,
+      "type": "Starter"
+    },
+    {
+      "name": "1NVISIBLEE",
+      "id": 21369,
+      "timeOnTeam": "2 years11 months",
+      "mapsPlayed": 272,
+      "type": "Starter"
+    },
+    {
+      "name": "shg",
+      "id": 21363,
+      "timeOnTeam": "1 year2 months",
+      "mapsPlayed": 230,
+      "type": "Starter"
+    },
+    {
+      "name": "synyx",
+      "id": 20402,
+      "timeOnTeam": "7 months",
+      "mapsPlayed": 81,
+      "type": "Starter"
+    },
+    {
+      "name": "Get_Jeka",
+      "id": 18671,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 81,
+      "type": "Starter"
+    },
+    {
+      "id": 16324,
+      "name": "iksou",
+      "timeOnTeam": "3 years9 months",
+      "mapsPlayed": 272,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    64,
+    76,
+    74,
+    72,
+    70,
+    65,
+    60,
+    53,
+    52,
+    49,
+    50,
+    50,
+    82,
+    72,
+    63,
+    58,
+    60,
+    62,
+    63,
+    51,
+    49,
+    51,
+    72,
+    66,
+    61,
+    57,
+    60,
+    61,
+    61,
+    56,
+    56,
+    55,
+    59,
+    77,
+    91,
+    110,
+    127,
+    125,
+    130,
+    137,
+    135,
+    133,
+    128,
+    123,
+    122,
+    116,
+    113,
+    88,
+    109,
+    95,
+    97,
+    96,
+    88,
+    82,
+    76,
+    75,
+    75,
+    75,
+    76,
+    81,
+    82,
+    82,
+    62,
+    59
+  ],
+  "news": [
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "fnatic, OG advance to IEM Rio EU closed qualifier",
+      "link": "/news/39629/fnatic-og-advance-to-iem-rio-eu-closed-qualifier"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "1WIN announce new roster with buster, neaLaN",
+      "link": "/news/38705/1win-announce-new-roster-with-buster-nealan"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "nexa leaves OG",
+      "link": "/news/37556/nexa-leaves-og"
+    },
+    {
+      "name": "69% of players going double FaZe in CS Asia Championships fantasy",
+      "link": "/news/37440/69-of-players-going-double-faze-in-cs-asia-championships-fantasy"
+    },
+    {
+      "name": "FURIA among invites for Pinnacle Cup VI",
+      "link": "/news/37107/furia-among-invites-for-pinnacle-cup-vi"
+    },
+    {
+      "name": "Movistar Riders, HEET eliminated as BLAST.tv EU RMR Open Qualifier 1 reaches Ro32",
+      "link": "/news/35603/movistar-riders-heet-eliminated-as-blasttv-eu-rmr-open-qualifier-1-reaches-ro32"
+    },
+    {
+      "name": "Europe RMR Open Qualifier 2 day one ends, 16 teams left alive",
+      "link": "/news/33360/europe-rmr-open-qualifier-2-day-one-ends-16-teams-left-alive"
+    }
+  ]
+}

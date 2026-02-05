@@ -1,0 +1,216 @@
+{
+  "id": 12426,
+  "name": "Passion UA",
+  "logo": "https://img-cdn.hltv.org/teamlogo/hg5jCb7ksX_OgKGNq3ZA_2.png?ixlib=java-2.1.0&w=50&s=2253ad043dcea2ee3753a60a88a2f732",
+  "twitter": "https://www.twitter.com/i/user/1697184725226434560",
+  "country": {
+    "name": "Ukraine",
+    "code": "UA"
+  },
+  "rank": 41,
+  "players": [
+    {
+      "name": "jackasmo",
+      "id": 23414,
+      "timeOnTeam": "1 year",
+      "mapsPlayed": 262,
+      "type": "Starter"
+    },
+    {
+      "name": "jambo",
+      "id": 23046,
+      "timeOnTeam": "1 year",
+      "mapsPlayed": 262,
+      "type": "Starter"
+    },
+    {
+      "name": "s-chilla",
+      "id": 23413,
+      "timeOnTeam": "1 year",
+      "mapsPlayed": 262,
+      "type": "Starter"
+    },
+    {
+      "name": "zeRRoFIX",
+      "id": 23415,
+      "timeOnTeam": "1 year",
+      "mapsPlayed": 261,
+      "type": "Starter"
+    },
+    {
+      "name": "fear",
+      "id": 17803,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 238,
+      "type": "Starter"
+    },
+    {
+      "id": 482,
+      "name": "Kane",
+      "timeOnTeam": "1 year",
+      "mapsPlayed": 262,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    77,
+    79,
+    71,
+    78,
+    80,
+    83,
+    84,
+    195,
+    187,
+    141,
+    118,
+    129,
+    128,
+    126,
+    126,
+    112,
+    109,
+    132,
+    128,
+    125,
+    125,
+    150,
+    146,
+    115,
+    111,
+    124,
+    126,
+    125,
+    113,
+    98,
+    87,
+    89,
+    99,
+    92,
+    79,
+    67,
+    68,
+    67,
+    63,
+    57,
+    53,
+    48,
+    49,
+    52,
+    50,
+    50,
+    49,
+    48,
+    43,
+    40,
+    40,
+    39,
+    41
+  ],
+  "news": [
+    {
+      "name": "SAW, Cloud9, SINNERS and Sangal qualify for Europe RMRs",
+      "link": "/news/39681/saw-cloud9-sinners-and-sangal-qualify-for-europe-rmrs"
+    },
+    {
+      "name": "ENCE and TSM in trouble as EU RMR CQ day 1 reaches end",
+      "link": "/news/39675/ence-and-tsm-in-trouble-as-eu-rmr-cq-day-1-reaches-end"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "Sangal secure consecutive titles with CCT S2 EU Series 7 victory",
+      "link": "/news/39539/sangal-secure-consecutive-titles-with-cct-s2-eu-series-7-victory"
+    },
+    {
+      "name": "NIP send Cloud9 packing from BLAST Groups",
+      "link": "/news/39495/nip-send-cloud9-packing-from-blast-groups"
+    },
+    {
+      "name": "Sangal take down fnatic to bag CCT S2 Europe Series 6 title",
+      "link": "/news/39467/sangal-take-down-fnatic-to-bag-cct-s2-europe-series-6-title"
+    },
+    {
+      "name": "blameF stars en route to first event win in fnatic",
+      "link": "/news/39443/blamef-stars-en-route-to-first-event-win-in-fnatic"
+    },
+    {
+      "name": "New TSM debuts with SkinClub Summer Cup win",
+      "link": "/news/39385/new-tsm-debuts-with-skinclub-summer-cup-win"
+    },
+    {
+      "name": "Sangal steal RES title from Zero Tenacity",
+      "link": "/news/39053/sangal-steal-res-title-from-zero-tenacity"
+    },
+    {
+      "name": "BB Dacha fantasy, three partner games kick off",
+      "link": "/news/38979/bb-dacha-fantasy-three-partner-games-kick-off"
+    },
+    {
+      "name": "Sashi complete 32-map campaign to qualify for YaLLa Compass 2024",
+      "link": "/news/38900/sashi-complete-32-map-campaign-to-qualify-for-yalla-compass-2024"
+    },
+    {
+      "name": "jL's golden card among most picked as EPL Groups C and D fantasy goes live",
+      "link": "/news/38867/jls-golden-card-among-most-picked-as-epl-groups-c-and-d-fantasy-goes-live"
+    },
+    {
+      "name": "BLEED qualify for Thunderpick World Championship",
+      "link": "/news/38827/bleed-qualify-for-thunderpick-world-championship"
+    },
+    {
+      "name": "HAVU add Jelo",
+      "link": "/news/38693/havu-add-jelo"
+    },
+    {
+      "name": "Banjo departs HAVU",
+      "link": "/news/38679/banjo-departs-havu"
+    },
+    {
+      "name": "Thunderpick WC EU qualifier teams revealed",
+      "link": "/news/38636/thunderpick-wc-eu-qualifier-teams-revealed"
+    },
+    {
+      "name": "kassad after near-loss to Arsenal's Zinchenko: \"Changes are coming\"",
+      "link": "/news/38169/kassad-after-near-loss-to-arsenals-zinchenko-changes-are-coming"
+    },
+    {
+      "name": "Rebels stun Cloud9 in IEM Katowice Play-In",
+      "link": "/news/38083/rebels-stun-cloud9-in-iem-katowice-play-in"
+    },
+    {
+      "name": "Compass Spring Contenders teams set",
+      "link": "/news/38051/compass-spring-contenders-teams-set"
+    },
+    {
+      "name": "PGL Major EU qualifier #4: Notable results",
+      "link": "/news/37957/pgl-major-eu-qualifier-4-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #3: Notable results",
+      "link": "/news/37944/pgl-major-eu-qualifier-3-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "Arsenal's Oleksandr Zinchenko is investing in Ukrainian CS with the dream of reaching the top of the table",
+      "link": "/news/36924/arsenals-oleksandr-zinchenko-is-investing-in-ukrainian-cs-with-the-dream-of-reaching-the-top-of-the-table"
+    }
+  ]
+}

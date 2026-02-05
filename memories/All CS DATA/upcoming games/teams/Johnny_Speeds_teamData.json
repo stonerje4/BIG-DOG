@@ -1,0 +1,177 @@
+{
+  "id": 12604,
+  "name": "Johnny Speeds",
+  "logo": "https://img-cdn.hltv.org/teamlogo/QlTGasGIoptwol2wD0I9cz.png?ixlib=java-2.1.0&w=50&s=5898c32e51f2df929bfd1067dc296e20",
+  "twitter": "https://www.twitter.com/i/user/1798112292791255040",
+  "country": {
+    "name": "Sweden",
+    "code": "SE"
+  },
+  "rank": 44,
+  "players": [
+    {
+      "name": "chawzyyy",
+      "id": 19021,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 133,
+      "type": "Starter"
+    },
+    {
+      "name": "draken",
+      "id": 9255,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 136,
+      "type": "Starter"
+    },
+    {
+      "name": "Ro1f",
+      "id": 21012,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 131,
+      "type": "Starter"
+    },
+    {
+      "name": "spooke",
+      "id": 19064,
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 142,
+      "type": "Starter"
+    },
+    {
+      "name": "bobeksde",
+      "id": 21159,
+      "timeOnTeam": "1 month",
+      "mapsPlayed": 71,
+      "type": "Starter"
+    },
+    {
+      "id": 11195,
+      "name": "chrille",
+      "timeOnTeam": "6 months",
+      "mapsPlayed": 142,
+      "type": "Coach"
+    }
+  ],
+  "rankingDevelopment": [
+    65,
+    63,
+    58,
+    75,
+    71,
+    67,
+    61,
+    67,
+    67,
+    64,
+    70,
+    57,
+    54,
+    57,
+    60,
+    59,
+    60,
+    57,
+    56,
+    59,
+    58,
+    54,
+    53,
+    89,
+    89,
+    93,
+    110,
+    110,
+    109,
+    109,
+    110,
+    110,
+    104,
+    98,
+    114,
+    78,
+    82,
+    76,
+    76,
+    68,
+    64,
+    64,
+    64,
+    61,
+    55,
+    51,
+    52,
+    49,
+    40,
+    44
+  ],
+  "news": [
+    {
+      "name": "1WIN, Enterprise, AMKAL and Zero Tenacity eliminated as EU RMR CQ day two concludes",
+      "link": "/news/39683/1win-enterprise-amkal-and-zero-tenacity-eliminated-as-eu-rmr-cq-day-two-concludes"
+    },
+    {
+      "name": "SAW, Cloud9, SINNERS and Sangal qualify for Europe RMRs",
+      "link": "/news/39681/saw-cloud9-sinners-and-sangal-qualify-for-europe-rmrs"
+    },
+    {
+      "name": "Shanghai Major qualifier super-week set to start",
+      "link": "/news/39663/shanghai-major-qualifier-super-week-set-to-start"
+    },
+    {
+      "name": "Perfect World Shanghai Major Europe RMR Closed Qualifier groups revealed",
+      "link": "/news/39624/perfect-world-shanghai-major-europe-rmr-closed-qualifier-groups-revealed"
+    },
+    {
+      "name": "Metizport sign L00m1; Plopski takes on the mantle of IGL",
+      "link": "/news/39613/metizport-sign-l00m1-plopski-takes-on-the-mantle-of-igl"
+    },
+    {
+      "name": "Perfect World announce RMR and qualifier invites",
+      "link": "/news/39564/perfect-world-announce-rmr-and-qualifier-invites"
+    },
+    {
+      "name": "Metizport to BLAST Showdown as Johnny Speeds suffer another narrow miss",
+      "link": "/news/39551/metizport-to-blast-showdown-as-johnny-speeds-suffer-another-narrow-miss"
+    },
+    {
+      "name": "Final Valve Ranking update issued ahead of Shanghai Major RMR & qualifier invites",
+      "link": "/news/39540/final-valve-ranking-update-issued-ahead-of-shanghai-major-rmr-qualifier-invites"
+    },
+    {
+      "name": "9 Pandas qualify for BetBoom Dacha Belgrade Play-In",
+      "link": "/news/39525/9-pandas-qualify-for-betboom-dacha-belgrade-play-in"
+    },
+    {
+      "name": "New TSM debuts with SkinClub Summer Cup win",
+      "link": "/news/39385/new-tsm-debuts-with-skinclub-summer-cup-win"
+    },
+    {
+      "name": "Revenant, TSM among Shuffle Masters invites",
+      "link": "/news/39374/revenant-tsm-among-shuffle-masters-invites"
+    },
+    {
+      "name": "bobeksde joins Johnny Speeds",
+      "link": "/news/39327/bobeksde-joins-johnny-speeds"
+    },
+    {
+      "name": "Lekr0 and pr1metapz complete BC.Game roster",
+      "link": "/news/39325/lekr0-and-pr1metapz-complete-bcgame-roster"
+    },
+    {
+      "name": "Johnny Speeds, Revenant compete in European Pro League playoffs",
+      "link": "/news/39297/johnny-speeds-revenant-compete-in-european-pro-league-playoffs"
+    },
+    {
+      "name": "Alliance qualify for ESL Challenger Jönköping",
+      "link": "/news/38462/alliance-qualify-for-esl-challenger-jnkping"
+    },
+    {
+      "name": "PGL Major EU qualifier #2: Notable results",
+      "link": "/news/37931/pgl-major-eu-qualifier-2-notable-results"
+    },
+    {
+      "name": "PGL Major EU qualifier #1: Notable results",
+      "link": "/news/37916/pgl-major-eu-qualifier-1-notable-results"
+    }
+  ]
+}

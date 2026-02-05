@@ -1,0 +1,277 @@
+[
+  {
+    "mapStatsId": 205733,
+    "match": "tyloo-vs-vitality",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205730,
+    "match": "vitality-vs-tyloo",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205732,
+    "match": "hanbaobao-vs-hindsight",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205729,
+    "match": "hindsight-vs-hanbaobao",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205731,
+    "match": "reason-vs-tricked",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205726,
+    "match": "reason-vs-tricked",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205721,
+    "match": "reason-vs-tricked",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205728,
+    "match": "sparta-vs-gun5",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205724,
+    "match": "gun5-vs-sparta",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205727,
+    "match": "tnl-vs-cybershoke",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205723,
+    "match": "cybershoke-vs-tnl",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205725,
+    "match": "dont-worry-vs-peekaboo",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205719,
+    "match": "peekaboo-vs-dont-worry",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205715,
+    "match": "dont-worry-vs-peekaboo",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205722,
+    "match": "overpeek-vs-lunar",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205716,
+    "match": "lunar-vs-overpeek",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205720,
+    "match": "shinigami-vs-elysium",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205717,
+    "match": "elysium-vs-shinigami",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205718,
+    "match": "3dmax-vs-the-mongolz",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205714,
+    "match": "3dmax-vs-the-mongolz",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205710,
+    "match": "the-mongolz-vs-3dmax",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205713,
+    "match": "fnatic-vs-og",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205708,
+    "match": "og-vs-fnatic",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205712,
+    "match": "500-vs-eternal-fire",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205709,
+    "match": "500-vs-eternal-fire",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205711,
+    "match": "k27-vs-betera",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205707,
+    "match": "betera-vs-k27",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205703,
+    "match": "genone-vs-eyeballers",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205699,
+    "match": "eyeballers-vs-genone",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205700,
+    "match": "spirit-academy-vs-bcgame",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205698,
+    "match": "bcgame-vs-spirit-academy",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205704,
+    "match": "betera-vs-nexus",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205696,
+    "match": "nexus-vs-betera",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205706,
+    "match": "mouz-vs-virtuspro",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205701,
+    "match": "virtuspro-vs-mouz",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205694,
+    "match": "mouz-vs-virtuspro",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205702,
+    "match": "g2-vs-falcons",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205695,
+    "match": "g2-vs-falcons",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205697,
+    "match": "big-academy-vs-brute",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205692,
+    "match": "brute-vs-big-academy",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205693,
+    "match": "alliance-vs-forze-reload",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205685,
+    "match": "alliance-vs-forze-reload",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205681,
+    "match": "forze-reload-vs-alliance",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205691,
+    "match": "betboom-vs-ecstatic",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205687,
+    "match": "ecstatic-vs-betboom",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205688,
+    "match": "1win-vs-arcred",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205680,
+    "match": "arcred-vs-1win",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205686,
+    "match": "eyeballers-vs-wildcard-academy",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205682,
+    "match": "wildcard-academy-vs-eyeballers",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205684,
+    "match": "monte-vs-favbet",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205679,
+    "match": "betboom-vs-ecstatic",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205678,
+    "match": "vix3n-vs-justwgirls",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205677,
+    "match": "justwgirls-vs-vix3n",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205676,
+    "match": "capivaras-vs-atrix",
+    "date": "2025-08-21"
+  },
+  {
+    "mapStatsId": 205675,
+    "match": "atrix-vs-capivaras",
+    "date": "2025-08-21"
+  }
+]
